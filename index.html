@@ -89,6 +89,14 @@ legend { padding: 0; font-size: 14px; font-weight: 700; color: var(--sub); margi
 .un { margin-inline-start: 6px; font-size: 12px; color: var(--sub); font-variant-numeric: tabular-nums; }
 .uchips [data-u][aria-pressed="true"] .un { color: var(--card); }
 .hint { font-size: 14px; color: var(--sub); }
+/* 作品名で探す。iPhoneで勝手に拡大されないよう文字は16px */
+.search label { display: block; font-size: 14px; font-weight: 700; color: var(--sub); margin-block-end: 8px; }
+.search input {
+  inline-size: 100%; min-block-size: 48px; padding: 8px 14px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--card);
+  font: inherit; font-size: 16px; color: var(--ink);
+}
+.search input:focus-visible { outline: 3px solid var(--leaf); outline-offset: 1px; border-color: var(--leaf); }
+.pick.searching .grades, .pick.searching .subjbox, .pick.searching .unitbox { display: none; }
 .countbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; }
 #count { font-size: 15px; color: var(--sub); }
 #count strong { font-family: var(--display); font-weight: 900; font-size: 19px; color: var(--ink); font-variant-numeric: tabular-nums; }
@@ -248,10 +256,11 @@ dialog::backdrop { background: rgb(30 42 35 / 55%); }
 <p class="lead">いま習っている単元につながる漫画・ゲーム・アニメ・映画・本を、学年ごとに集めました。表紙を押すと、見られる所や、見たあとに話したい問いが出てきます。</p>
 </section>
 
-<section class="pick wrap" id="pick" aria-label="学年と教科で絞り込む">
+<section class="pick wrap" id="pick" aria-label="作品名で探す、学年と教科で絞り込む">
+<div class="search" role="search"><label for="q">作品名で探す</label><input type="search" id="q" placeholder="例：宇宙兄弟、ハイキュー" autocomplete="off" enterkeyhint="search"></div>
 <fieldset class="grades"><legend>お子さんの学年</legend><div class="btns" id="f-stage"></div></fieldset>
-<fieldset><legend class="vh">教科</legend><div class="chips" id="f-subj"></div></fieldset>
-<fieldset><legend>単元</legend><div class="uchips" id="f-unit"></div></fieldset>
+<fieldset class="subjbox"><legend class="vh">教科</legend><div class="chips" id="f-subj"></div></fieldset>
+<fieldset class="unitbox"><legend>単元</legend><div class="uchips" id="f-unit"></div></fieldset>
 <details class="more" id="more">
 <summary id="more-sum">種類・見られる所で絞り込む</summary>
 <div class="more-body">
@@ -2432,7 +2441,10 @@ const amz = (w) => {
   return "https://www.amazon.co.jp/s?k=" + encodeURIComponent(kw) + (AMZ_TAG ? "&tag=" + encodeURIComponent(AMZ_TAG) : "");
 };
 
-const F = { stage: "すべて", subj: "すべて", kind: "すべて", home: "すべて", unit: "" };
+const F = { stage: "すべて", subj: "すべて", kind: "すべて", home: "すべて", unit: "", q: "" };
+// 検索用に、ひらがな・カタカナ、全角・半角、大文字・小文字、空白や記号の違いをそろえる
+const fold = (s) => String(s).normalize("NFKC").toLowerCase().replace(/[\u30a1-\u30f6]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/[\s|!?・:〜~\-―－\/。、,.「」『』…☆★＆&]/g, "");
+for (const th of T) for (const w of th.w) w.key = fold(w.n + " " + (w.az || ""));
 try { const g = localStorage.getItem("kyomi-grade"); if (STAGES.includes(g)) F.stage = g; } catch (e) { /* 保存できない設定のときは毎回「すべて」から */ }
 
 // 種類と見られる所の条件（単元ボタンの作品数にも使う）
@@ -2443,6 +2455,7 @@ function kindHomeOk(w) {
   return true;
 }
 function match(w) {
+  if (F.q) return w.key.includes(F.q) && kindHomeOk(w);
   if (F.unit) { if (!w.u.includes(F.unit)) return false; }
   else {
     const us = w.u.map((id) => UM[id]);
@@ -2489,15 +2502,20 @@ function render() {
       + `<div class="wrap"><button type="button" class="textbtn morebtn" aria-expanded="false" aria-controls="row-${ti}" hidden>もっと見る</button></div>`
       + `${th.memo ? `<p class="memo wrap">${wb(th.mb || th.memo)}</p>` : ""}</section>`;
   }).join("");
-  list.innerHTML = html || '<p id="empty" class="wrap">この条件に合う作品は、まだありません。<button type="button" class="textbtn" data-reset>絞り込みをやめる</button></p>';
+  list.innerHTML = html || (F.q
+    ? '<p id="empty" class="wrap">この名前の作品は、まだ載っていません。ひらがなやカタカナ、短い言葉でも試してみてください。<button type="button" class="textbtn" data-reset>検索をやめる</button></p>'
+    : '<p id="empty" class="wrap">この条件に合う作品は、まだありません。<button type="button" class="textbtn" data-reset>絞り込みをやめる</button></p>');
   clampRows();
   let scope;
-  if (F.unit) { const u = UM[F.unit]; scope = `${u[1]} ${u[2]}「${u[3]}」`; }
+  if (F.q) scope = null;
+  else if (F.unit) { const u = UM[F.unit]; scope = `${u[1]} ${u[2]}「${u[3]}」`; }
   else scope = (F.stage === "すべて" ? "小1から高校まで" : F.stage) + (F.subj === "すべて" ? "の単元" : `の${F.subj}の単元`);
   const extra = [F.kind, F.home].filter((x) => x !== "すべて");
-  document.getElementById("count").innerHTML = `${esc(scope)}につながる<span class="nowrap">作品が <strong>${n}</strong> あります</span>${extra.length ? `（${esc(extra.join("、"))}）` : ""}`;
-  const narrowed = F.subj !== "すべて" || F.kind !== "すべて" || F.home !== "すべて" || F.unit;
+  document.getElementById("count").innerHTML = (scope === null ? `「${esc(qInput.value.trim())}」に合う<span class="nowrap">作品が <strong>${n}</strong> あります</span>` : `${esc(scope)}につながる<span class="nowrap">作品が <strong>${n}</strong> あります</span>`) + (extra.length ? `（${esc(extra.join("、"))}）` : "");
+  document.getElementById("pick").classList.toggle("searching", !!F.q);
+  const narrowed = F.subj !== "すべて" || F.kind !== "すべて" || F.home !== "すべて" || F.unit || F.q;
   document.getElementById("reset").hidden = !narrowed;
+  document.getElementById("reset").textContent = F.q ? "検索をやめる" : "絞り込みをやめる";
   const moreOn = F.kind !== "すべて" || F.home !== "すべて";
   document.getElementById("more-sum").textContent = "種類・見られる所で絞り込む" + (moreOn ? "（選択中）" : "");
   for (const key of ["stage", "subj", "kind", "home"]) {
@@ -2579,10 +2597,15 @@ function pickUnit(id, scroll) {
   if (scroll) document.getElementById("count").scrollIntoView({ block: "start" });
 }
 function resetFilters() {
-  Object.assign(F, { subj: "すべて", kind: "すべて", home: "すべて", unit: "" });
+  Object.assign(F, { subj: "すべて", kind: "すべて", home: "すべて", unit: "", q: "" });
+  qInput.value = "";
   render();
 }
 document.getElementById("reset").addEventListener("click", resetFilters);
+const qInput = document.getElementById("q");
+let qt;
+qInput.addEventListener("input", () => { clearTimeout(qt); qt = setTimeout(() => { F.q = fold(qInput.value); render(); }, 200); });
+qInput.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); qInput.blur(); document.getElementById("count").scrollIntoView({ block: "start" }); } });
 document.getElementById("uidx").addEventListener("click", (e) => {
   const b = e.target.closest(".ub");
   if (b) pickUnit(b.dataset.u, true);
