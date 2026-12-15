@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kyomi-no-tane.github.io/sitemap.xml
