@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>興味のたね｜小3・小4の単元と関連作品</title>
-<meta name="description" content="小学3・4年生の単元に関連する漫画、ゲーム、アニメ、映画、本をテーマ別にまとめた一覧です。単元名からも探せます。">
+<title>興味のたね｜小学校から高校までの単元と関連作品</title>
+<meta name="description" content="小学1年生から高校までの単元に関連する漫画、ゲーム、アニメ、映画、本をテーマ別にまとめた一覧です。学年や単元名から探せます。">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#14171c);--ink:light-dark(#17202a,#e8ecf1);--sub:light-dark(#4a5562,#aab4bf);
@@ -52,8 +52,8 @@ thead th{background:var(--wash);font-size:14px}
 </head>
 <body>
 <header><div>
-<h1>興味のたね<br>小3・小4の単元と<wbr>関連作品</h1>
-<p>17テーマ、37作品。小3・小4の37単元（先取りを含む）と結び付けてあり、単元からも探せます。Netflix、Amazonプライム、Switchですぐ楽しめる作品に印を付けました。配信と年齢区分は2026年12月15日に確かめた内容です。</p>
+<h1>興味のたね<br>小学校から高校までの<wbr>単元と<wbr>関連作品</h1>
+<p>25テーマ、60作品を、小1から高校までの93単元と結び付けました。Netflix、Amazonプライム、Switchですぐ楽しめる作品に印を付けています。配信と年齢区分は2026年12月15日に確かめた内容です。</p>
 </div></header>
 <main>
 <div class="legend">
@@ -63,6 +63,7 @@ thead th{background:var(--wash);font-size:14px}
 </div>
 
 <div class="filters">
+<fieldset id="f-stage"><legend>学年</legend></fieldset>
 <fieldset id="f-subj"><legend>教科</legend></fieldset>
 <fieldset id="f-kind"><legend>種類</legend></fieldset>
 <fieldset id="f-home"><legend>入手</legend></fieldset>
@@ -74,7 +75,7 @@ thead th{background:var(--wash);font-size:14px}
 
 <section id="tangen" class="theme">
 <h2>単元から<wbr>探す</h2>
-<p class="note">単元名を押すと、その単元の作品だけを上に表示します。作品がない単元も、今後さがす候補として残しています。</p>
+<p class="note">単元名を押すと、その単元の作品だけを上に表示します。作品がない単元も、今後さがす候補として残しています。上の「学年」で選んだ学年の単元だけを表示します。</p>
 <table class="stack"><thead><tr><th scope="col">学年</th><th scope="col">単元</th><th scope="col">作品</th></tr></thead><tbody id="uidx"></tbody></table>
 </section>
 
@@ -88,85 +89,129 @@ thead th{background:var(--wash);font-size:14px}
 const AMZ_TAG="kyominotane-22";
 const amz=w=>{if(/free|school/.test(w.h)&&!/buy/.test(w.h))return "";const kw=(w.az||w.n).replace(/（[^）]*）|「|」/g," ").trim();return "https://www.amazon.co.jp/s?k="+encodeURIComponent(kw)+(AMZ_TAG?"&tag="+encodeURIComponent(AMZ_TAG):"")};
 const U=[
-["r3-mushi","小3","理科","こん虫の体と育ち方"],["r3-shokubutsu","小3","理科","植物の育ち方"],["r3-kage","小3","理科","かげと太陽"],["r3-hikari","小3","理科","光の性質"],["r3-oto","小3","理科","音の性質"],["r3-jishaku","小3","理科","じしゃくの性質"],["r3-denki","小3","理科","電気の通り道"],
-["r4-kisetsu","小4","理科","季節と生き物"],["r4-hone","小4","理科","人の体のつくりと運動"],["r4-tsuki","小4","理科","月と星"],["r4-mizu","小4","理科","水のすがたと温度"],["r4-tenki","小4","理科","天気と気温"],
-["s3-machi","小3","社会","市のようす・地図記号"],["s3-shigoto","小3","社会","店・工場・畑ではたらく人"],["s3-anzen","小3","社会","火事や事故からくらしを守る"],["s3-mukashi","小3","社会","市のうつりかわり・昔の道具"],
-["s4-ken","小4","社会","都道府県"],["s4-gomi","小4","社会","ごみと水"],["s4-saigai","小4","社会","自然災害からくらしを守る"],
-["m3-kakewari","小3","算数","かけ算・わり算"],["m3-ookii","小3","算数","大きい数・かけ算の筆算"],["m3-en","小3","算数","円と球"],["m3-graph","小3","算数","表とぼうグラフ"],["m3-shiki","小3","算数","□を使った式・文章題"],["m4-kakudo","小4","算数","角の大きさ"],
-["k3-dokusho","小3","国語","物語の読み取り・読書"],["k3-kotowaza","小3","国語","ことわざ・俳句"],["k4-tanka","小4","国語","短歌・百人一首"],
-["o34-ongaku","小3・小4","音楽","歌と楽器"],["z34-zukou","小3・小4","図工","絵と工作"],["t34-ball","小3・小4","体育","ボール運動"],["g-prog","小3〜小6","総合","プログラミング学習"],
-["r5-nagare","小5（先取り）","理科","流れる水のはたらき"],["s5-nougyou","小5（先取り）","社会","日本の農業"],["r6-karada","小6（先取り）","理科","人の体のはたらき"],["r6-kaseki","小6（先取り）","理科","土地のつくりと化石"],["r6-kankyo","小6（先取り）","理科","生物と環境"]];
-const UM=Object.fromEntries(U.map(x=>[x[0],x]));
+["e1-ikimono","小1・2","生活","生き物をそだてよう"],["e1-shokubutsu","小1・2","生活","花や野菜をそだてよう"],["e1-machi","小1・2","生活","町たんけん"],["e1-anzen","小1・2","生活","安全な登下校とマナー"],
+["e1-hanashi","小1・2","国語","昔話・お話を楽しむ"],["e1-kazu","小1・2","算数","数・たし算・ひき算"],["e1-tokei","小1・2","算数","時計"],["e2-kuku","小1・2","算数","かけ算九九"],
+["r3-mushi","小3・4","理科","こん虫の体と育ち方"],["r3-shokubutsu","小3・4","理科","植物の育ち方"],["r3-kage","小3・4","理科","かげと太陽"],["r3-hikari","小3・4","理科","光の性質"],["r3-oto","小3・4","理科","音の性質"],["r3-jishaku","小3・4","理科","じしゃくの性質"],["r3-denki","小3・4","理科","電気の通り道"],
+["r4-kisetsu","小3・4","理科","季節と生き物"],["r4-hone","小3・4","理科","人の体のつくりと運動"],["r4-tsuki","小3・4","理科","月と星"],["r4-mizu","小3・4","理科","水のすがたと温度"],["r4-tenki","小3・4","理科","天気と気温"],
+["s3-machi","小3・4","社会","市のようす・地図記号"],["s3-shigoto","小3・4","社会","店・工場・畑ではたらく人"],["s3-anzen","小3・4","社会","火事や事故からくらしを守る"],["s3-mukashi","小3・4","社会","市のうつりかわり・昔の道具"],
+["s4-ken","小3・4","社会","都道府県"],["s4-gomi","小3・4","社会","ごみと水"],["s4-saigai","小3・4","社会","自然災害からくらしを守る"],
+["m3-kakewari","小3・4","算数","かけ算・わり算"],["m3-ookii","小3・4","算数","大きい数・かけ算の筆算"],["m3-en","小3・4","算数","円と球"],["m3-graph","小3・4","算数","表とぼうグラフ"],["m3-shiki","小3・4","算数","□を使った式・文章題"],["m4-kakudo","小3・4","算数","角の大きさ"],
+["k3-dokusho","小3・4","国語","物語の読み取り・読書"],["k3-kotowaza","小3・4","国語","ことわざ・俳句"],["k4-tanka","小3・4","国語","短歌・百人一首"],["e3-eigo","小3・4","外国語","外国語活動（英語に親しむ）"],
+["o34-ongaku","小3・4","音楽","歌と楽器"],["z34-zukou","小3・4","図工","絵と工作"],["t34-ball","小3・4","体育","ボール運動"],["g-prog","小3・4","総合","プログラミング学習"],
+["r5-tenki","小5・6","理科","天気の変化"],["r5-seimei","小5・6","理科","生命のつながり（発芽・メダカ・人の誕生）"],["r5-tokekata","小5・6","理科","もののとけ方"],["r5-nagare","小5・6","理科","流れる水のはたらき"],["r5-denjishaku","小5・6","理科","電磁石"],
+["r6-nensho","小5・6","理科","ものの燃え方"],["r6-suiyoeki","小5・6","理科","水溶液の性質"],["r6-tsuki","小5・6","理科","月と太陽"],["r6-karada","小5・6","理科","人の体のはたらき"],["r6-kaseki","小5・6","理科","土地のつくりと化石"],["r6-kankyo","小5・6","理科","生物と環境"],
+["s5-kokudo","小5・6","社会","日本の国土と気候"],["s5-nougyou","小5・6","社会","日本の農業"],["s5-kougyou","小5・6","社会","工業生産"],["s6-rekishi","小5・6","社会","日本の歴史"],["s6-seiji","小5・6","社会","政治のしくみ"],
+["m5-wariai","小5・6","算数","割合・比"],["m6-data","小5・6","算数","データの活用"],["k5-koten","小5・6","国語","古典に親しむ（竹取物語・枕草子）"],["g5-eigo","小5・6","外国語","英語"],["h5-katei","小5・6","家庭","食事と調理"],
+["j-seibutsu","中学","理科","生物（分類・細胞・遺伝）"],["j-kagaku","中学","理科","化学（物質・化学変化）"],["j-butsuri","中学","理科","物理（電流・運動）"],["j-chigaku","中学","理科","地学（大地・天気・天体）"],
+["j-chiri","中学","社会","地理"],["j-rekishi","中学","社会","歴史"],["j-heiwa","中学","社会","近現代の戦争と平和"],["j-koumin","中学","社会","公民（政治・経済）"],
+["j-sugaku","中学","数学","数学"],["j-koten","中学","国語","古典（竹取物語・平家物語・漢詩）"],["j-eigo","中学","英語","英語"],["j-gijutsu","中学","技術","情報とプログラミング"],
+["j-bijutsu","中学","美術","美術"],["j-ongaku","中学","音楽","音楽"],["j-taiiku","中学","保健体育","体育・保健"],
+["h-butsuri","高校","理科","物理"],["h-kagaku","高校","理科","化学"],["h-seibutsu","高校","理科","生物"],["h-chigaku","高校","理科","地学"],["h-sugaku","高校","数学","数学"],
+["h-nihonshi","高校","地歴","日本史・歴史総合"],["h-sekaishi","高校","地歴","世界史"],["h-chiri","高校","地歴","地理総合"],["h-kokyo","高校","公民","公共・政治経済"],
+["h-koten","高校","国語","古典（古文・漢文）"],["h-eigo","高校","英語","英語"],["h-joho","高校","情報","情報"],["h-bijutsu","高校","芸術","美術"],["h-ongaku","高校","芸術","音楽"],["h-taiiku","高校","保健体育","体育"],["h-shinro","高校","総合","進路・探究"]];
 const T=[
-{t:"虫と|生き物",s:"理科",u:["r3-mushi","r4-kisetsu"],w:[
- {n:"あつまれ どうぶつの森",az:"あつまれ どうぶつの森 Switch",k:"ゲーム",h:"switch",where:"Switch",age:"CERO A",g:"小3から一人で",q:"捕まえた虫の足は何本？ 頭・むね・はらはどこ？"},
+{t:"ふしぎを|見つける",s:"生活・理科",u:["e1-ikimono","e1-shokubutsu"],w:[
+ {n:"おさるのジョージ（アニメ）",k:"アニメ",h:"netflix prime",where:"Netflix、Amazonプライム",age:"未確認",g:"小1から一人で",q:"ジョージみたいに、ためしてみたいことは？"}]},
+{t:"町と|安全",s:"生活",u:["e1-machi","e1-anzen"],w:[
+ {n:"パウ・パトロール（アニメ）",k:"アニメ",h:"netflix",where:"Netflix",age:"未確認",g:"小1から一人で（幼児向け）",q:"こまっている人を助ける仕事には何がある？"}]},
+{t:"虫と|生き物",s:"理科",u:["r3-mushi","r4-kisetsu","e1-ikimono"],w:[
+ {n:"あつまれ どうぶつの森",az:"あつまれ どうぶつの森 Switch",u:["r3-mushi","r4-kisetsu","e1-ikimono","e1-shokubutsu"],k:"ゲーム",h:"switch",where:"Switch",age:"CERO A",g:"小1から一人で",q:"捕まえた虫の足は何本？ 頭・むね・はらはどこ？"},
  {n:"なつもん！20世紀の夏休み",az:"なつもん 20世紀の夏休み Switch",k:"ゲーム",h:"switch",where:"Switch（2023年発売）",age:"CERO A",g:"小3から一人で",q:"夏休みの虫とりで、どこにどんな虫がいた？"},
  {n:"NHK for School「ものすごい図鑑」",k:"ウェブ",h:"free",where:"無料（NHKのサイト）",age:"学校向け",g:"小3から一人で",q:"トノサマバッタを回して、はねは何枚か数えよう"},
  {n:"昆虫世界のサバイバル（全3巻）",az:"昆虫世界のサバイバル",k:"学習漫画",h:"buy",where:"本（朝日新聞出版）、図書館",age:"未確認",g:"小3から一人で"},
- {n:"ざんねんないきもの事典",k:"本",h:"buy",where:"本（高橋書店、シリーズ11冊）、図書館",age:"未確認",g:"小3から一人で",q:"いちばん「ざんねん」だと思った生き物は？"}]},
-{t:"地球の|自然",s:"理科",u:["r4-kisetsu","r6-kankyo"],w:[
- {n:"OUR PLANET 私たちの地球",u:["r4-kisetsu","r6-kankyo"],k:"映像",h:"netflix",where:"Netflix",age:"未確認",g:"小3から親と一緒に",q:"どの場所の生き物がいちばん驚いた？"},
- {n:"デヴィッド・アッテンボロー: 地球に暮らす生命",u:["r6-kankyo"],k:"映像",h:"netflix",where:"Netflix",age:"未確認",g:"小5ごろから",warn:"環境破壊の重い話が中心"}]},
-{t:"恐竜と|大昔の生き物",s:"理科",u:["r6-kaseki"],w:[
- {n:"映画ドラえもん のび太の新恐竜",k:"映画",h:"netflix",where:"Netflix",age:"未確認",g:"小3から一人で",q:"恐竜と鳥はどうつながっている？"},
+ {n:"ざんねんないきもの事典",u:["r3-mushi","r4-kisetsu","e1-ikimono","j-seibutsu"],k:"本",h:"buy",where:"本（高橋書店、シリーズ11冊）、図書館",age:"未確認",g:"小2から一人で",q:"いちばん「ざんねん」だと思った生き物は？"}]},
+{t:"地球の|自然と環境",s:"理科",u:["r4-kisetsu","r6-kankyo","j-seibutsu","h-seibutsu"],w:[
+ {n:"OUR PLANET 私たちの地球",k:"映像",h:"netflix",where:"Netflix",age:"未確認",g:"小3から親と一緒に",q:"どの場所の生き物がいちばん驚いた？"},
+ {n:"デヴィッド・アッテンボロー: 地球に暮らす生命",u:["r6-kankyo","j-seibutsu","h-seibutsu"],k:"映像",h:"netflix",where:"Netflix",age:"未確認",g:"小5ごろから",warn:"環境破壊の重い話が中心"}]},
+{t:"恐竜と|進化",s:"理科",u:["r6-kaseki","j-seibutsu"],w:[
+ {n:"映画ドラえもん のび太の新恐竜",k:"映画",h:"netflix",where:"Netflix",age:"未確認",g:"小1から一人で",q:"恐竜と鳥はどうつながっている？"},
  {n:"恐竜世界のサバイバル（改訂版）",az:"恐竜世界のサバイバル",k:"学習漫画",h:"buy",where:"本（朝日新聞出版）、図書館",age:"未確認",g:"小3から一人で"}]},
-{t:"月と星と|宇宙",s:"理科",u:["r4-tsuki"],w:[
- {n:"映画ドラえもん のび太の月面探査記",k:"映画",h:"netflix",where:"Netflix",age:"未確認",g:"小3から一人で",q:"今夜の月はどんな形？ 1週間後は？"},
- {n:"映画ドラえもん のび太の宇宙小戦争（1985年）",k:"映画",h:"netflix",where:"Netflix",age:"未確認",g:"小3から一人で"},
- {n:"宇宙兄弟（アニメ）",k:"アニメ",h:"netflix prime",where:"Netflix、Amazonプライム",age:"未確認",g:"小4から親と一緒に",q:"宇宙飛行士になるには何を勉強する？"}]},
-{t:"からだの|しくみ",s:"理科",u:["r4-hone","r6-karada"],w:[
- {n:"はたらく細胞（アニメ）",u:["r4-hone","r6-karada"],k:"アニメ",h:"netflix prime",where:"Netflix、Amazonプライム",age:"G（JustWatch表示）",g:"小3から親と一緒に",q:"けがをしたとき、体の中では何が起きてる？"},
- {n:"はたらく細胞（実写映画、2024年）",u:["r6-karada"],k:"映画",h:"netflix",where:"Netflix",age:"映倫G",g:"小5ごろから",warn:"終盤に刃物で傷つける場面"},
- {n:"はたらく細胞（漫画）",k:"漫画",h:"buy",where:"本（講談社、月刊少年シリウス）",age:"未確認",g:"小3から親と一緒に"}],
+{t:"月と星と|宇宙",s:"理科",u:["r4-tsuki","r6-tsuki","j-chigaku","h-chigaku","h-butsuri"],w:[
+ {n:"映画ドラえもん のび太の月面探査記",u:["r4-tsuki","r6-tsuki"],k:"映画",h:"netflix",where:"Netflix",age:"未確認",g:"小1から一人で",q:"今夜の月はどんな形？ 1週間後は？"},
+ {n:"映画ドラえもん のび太の宇宙小戦争（1985年）",u:["r4-tsuki"],k:"映画",h:"netflix",where:"Netflix",age:"未確認",g:"小1から一人で"},
+ {n:"宇宙兄弟（アニメ）",u:["r4-tsuki","r6-tsuki","j-chigaku","h-shinro"],k:"アニメ",h:"netflix prime",where:"Netflix、Amazonプライム。漫画はモーニング",age:"未確認",g:"小4から親と一緒に",q:"宇宙飛行士になるには何を勉強する？"},
+ {n:"恋する小惑星（アニメ）",u:["j-chigaku","h-chigaku"],k:"アニメ",h:"prime",where:"Amazonプライム",age:"未確認",g:"中学から",q:"地学部では何を調べている？"},
+ {n:"プラネテス（アニメ）",u:["h-butsuri","h-shinro"],k:"アニメ",h:"prime",where:"Amazonプライム",age:"未確認",g:"高校から",warn:"大人のドラマで、死やテロの場面がある",q:"宇宙ごみが増えると何が困る？"}]},
+{t:"天気と|地震と防災",s:"理科・社会",u:["r4-tenki","r5-tenki","s4-saigai","r5-nagare","j-chigaku"],w:[
+ {n:"巨大地震のサバイバル",u:["s4-saigai","j-chigaku"],k:"学習漫画",h:"buy",where:"本（朝日新聞出版、2024年）",age:"未確認",g:"小3から一人で",q:"家で地震が来たら、どこに隠れる？"},
+ {n:"すずめの戸締まり",u:["s4-saigai","j-chigaku"],k:"映画",h:"netflix",where:"Netflix（Amazonはレンタル）",age:"未確認",g:"小4から親と一緒に",warn:"東日本大震災を思わせる場面がある"},
+ {n:"天気の子",u:["r5-tenki","j-chigaku"],k:"映画",h:"netflix",where:"Netflix（Amazonはレンタル）",age:"未確認",g:"小5から親と一緒に",warn:"家出や銃が出てくる場面がある",q:"雨が何日も続くと、町はどうなる？"}]},
+{t:"からだの|しくみ",s:"理科",u:["r4-hone","r6-karada","j-seibutsu","h-seibutsu"],w:[
+ {n:"はたらく細胞（アニメ）",k:"アニメ",h:"netflix prime",where:"Netflix、Amazonプライム",age:"G（JustWatch表示）",g:"小3から親と一緒に",q:"けがをしたとき、体の中では何が起きてる？"},
+ {n:"はたらく細胞（実写映画、2024年）",u:["r6-karada","j-seibutsu"],k:"映画",h:"netflix",where:"Netflix",age:"映倫G",g:"小5ごろから",warn:"終盤に刃物で傷つける場面"},
+ {n:"はたらく細胞（漫画）",az:"はたらく細胞 漫画",k:"漫画",h:"buy",where:"本（講談社、月刊少年シリウス）",age:"未確認",g:"小3から親と一緒に"}],
  memo:"「はたらく細胞BLACK」は16歳以上向けの表示なので外しました。"},
-{t:"ものの性質と|実験",s:"理科",u:["r3-hikari","r3-oto","r3-jishaku","r3-denki","r3-kage","r4-mizu"],w:[
+{t:"ものの性質と|化学",s:"理科",u:["r3-hikari","r3-oto","r3-jishaku","r3-denki","r3-kage","r4-mizu","r5-tokekata","r5-denjishaku","r6-nensho","r6-suiyoeki","j-kagaku","j-butsuri","h-kagaku"],w:[
  {n:"NHK for School「ふしぎエンドレス 理科3年」",u:["r3-hikari","r3-oto","r3-jishaku","r3-denki","r3-kage"],k:"番組",h:"free",where:"NHK Eテレ、NHK for School",age:"学校向け",g:"小3から一人で"},
- {n:"科学漫画サバイバルシリーズ",az:"科学漫画サバイバルシリーズ",k:"学習漫画",h:"buy",where:"本（朝日新聞出版、55テーマ以上）、図書館",age:"未確認",g:"小3から一人で"}],
- memo:"このテーマは漫画・ゲームが少なめです。小5からは「Dr.STONE」（電気や薬を手作りする話）が使えます。"},
-{t:"地震と|防災",s:"社会・理科",u:["s4-saigai","r5-nagare"],w:[
- {n:"巨大地震のサバイバル",u:["s4-saigai"],k:"学習漫画",h:"buy",where:"本（朝日新聞出版、2024年）",age:"未確認",g:"小3から一人で",q:"家で地震が来たら、どこに隠れる？"},
- {n:"すずめの戸締まり",u:["s4-saigai"],k:"映画",h:"netflix",where:"Netflix（Amazonはレンタル）",age:"未確認",g:"小4から親と一緒に",warn:"東日本大震災を思わせる場面がある"}]},
-{t:"地図と|日本の地理",s:"社会",u:["s3-machi","s4-ken"],w:[
- {n:"桃太郎電鉄2 〜あなたの町も きっとある〜",az:"桃太郎電鉄2 あなたの町も きっとある Switch",u:["s4-ken","s3-machi"],k:"ゲーム",h:"switch",where:"Switch（2025年11月発売）",age:"CERO A",g:"小3から親と一緒に",q:"止まった駅は何県？ 名物は何？"},
- {n:"桃太郎電鉄 教育版Lite",k:"ゲーム",h:"school",where:"学校向け無料（家庭では使えない）",age:"学校向け",g:"学校で導入されていれば"}]},
+ {n:"科学漫画サバイバルシリーズ",u:["r3-hikari","r3-oto","r3-jishaku","r3-denki","r4-mizu","r5-tokekata"],k:"学習漫画",h:"buy",where:"本（朝日新聞出版、55テーマ以上）、図書館",age:"未確認",g:"小3から一人で"},
+ {n:"Dr.STONE（アニメ）",u:["r5-tokekata","r5-denjishaku","r6-nensho","r6-suiyoeki","j-kagaku","j-butsuri","h-kagaku"],k:"アニメ",h:"netflix prime",where:"Netflix、Amazonプライム。漫画は週刊少年ジャンプ",age:"未確認",g:"小5から一人で",q:"石けんやガラスは何から作れる？"}]},
+{t:"地図と|日本の地理",s:"社会",u:["s3-machi","s4-ken","s5-kokudo","j-chiri","h-chiri"],w:[
+ {n:"桃太郎電鉄2 〜あなたの町も きっとある〜",az:"桃太郎電鉄2 あなたの町も きっとある Switch",u:["s4-ken","s3-machi","s5-kokudo","j-chiri"],k:"ゲーム",h:"switch",where:"Switch（2025年11月発売）",age:"CERO A",g:"小3から親と一緒に",q:"止まった駅は何県？ 名物は何？"},
+ {n:"桃太郎電鉄 教育版Lite",u:["s4-ken","s5-kokudo"],k:"ゲーム",h:"school",where:"学校向け無料（家庭では使えない）",age:"学校向け",g:"学校で導入されていれば"},
+ {n:"ゆるキャン△（アニメ）",u:["j-chiri","h-chiri"],k:"アニメ",h:"netflix prime",where:"Netflix、Amazonプライム",age:"未確認",g:"小5から一人で",q:"富士山の見える場所は何県にある？"}]},
 {t:"昔の|くらし",s:"社会",u:["s3-mukashi"],w:[
- {n:"ちびまる子ちゃん（アニメ）",k:"アニメ",h:"prime",where:"Amazonプライム（1995年のシリーズ）",age:"未確認",g:"小3から一人で",q:"まる子の家になくて、今の家にある物は？"},
- {n:"となりのトトロ",az:"となりのトトロ Blu-ray",k:"映画",h:"buy",where:"配信なし。DVD、テレビ放送",age:"未確認",g:"小3から一人で",q:"ごはんはどうやって炊いていた？"}]},
-{t:"はたらく人と|お店",s:"社会",u:["s3-shigoto","s5-nougyou"],w:[
+ {n:"ちびまる子ちゃん（アニメ）",k:"アニメ",h:"prime",where:"Amazonプライム（1995年のシリーズ）",age:"未確認",g:"小1から一人で",q:"まる子の家になくて、今の家にある物は？"},
+ {n:"となりのトトロ",az:"となりのトトロ Blu-ray",k:"映画",h:"buy",where:"配信なし。DVD、テレビ放送",age:"未確認",g:"小1から一人で",q:"ごはんはどうやって炊いていた？"}]},
+{t:"はたらく人と|お店と農業",s:"社会",u:["s3-shigoto","s5-nougyou","h5-katei"],w:[
  {n:"ドラえもんのどら焼き屋さん物語",az:"ドラえもんのどら焼き屋さん物語 Switch",u:["s3-shigoto"],k:"ゲーム",h:"switch",where:"Switch（2024年発売、2,480円）",age:"未確認",g:"小3から一人で",q:"お客さんを増やすには、店をどう並べる？"},
- {n:"銀の匙 Silver Spoon",az:"銀の匙 Silver Spoon 漫画",u:["s5-nougyou"],k:"漫画",h:"buy",where:"本（小学館、週刊少年サンデー、全15巻）。アニメはAmazonレンタル",age:"未確認",g:"小5ごろから"}]},
-{t:"かけ算・わり算と|数",s:"算数",u:["m3-kakewari","m3-ookii","m3-en","m3-graph"],w:[
- {n:"大日本図書「算数イメージ動画」",k:"動画",h:"free",where:"無料（大日本図書のサイト）",age:"学校向け",g:"小3から一人で"},
- {n:"NHK for School「さんすう犬ワン」",u:["m3-kakewari"],k:"番組",h:"free",where:"NHK for School（今の放送回は未確認）",age:"小1〜3向け",g:"小3から一人で"}],
+ {n:"銀の匙 Silver Spoon",az:"銀の匙 Silver Spoon 漫画",u:["s5-nougyou","h-seibutsu"],k:"漫画",h:"buy",where:"本（小学館、週刊少年サンデー、全15巻）。アニメはAmazonレンタル",age:"未確認",g:"小5ごろから"}]},
+{t:"日本の|歴史",s:"社会",u:["s6-rekishi","j-rekishi","h-nihonshi"],w:[
+ {n:"ねこねこ日本史（アニメ）",k:"アニメ",h:"prime",where:"Amazonプライム",age:"未確認",g:"小3から一人で",q:"いちばん好きになった歴史上の人物は？"},
+ {n:"角川まんが学習シリーズ 日本の歴史",k:"学習漫画",h:"buy",where:"本（全16巻＋別巻、2025年秋に改訂）、図書館",age:"未確認",g:"小4から一人で"}]},
+{t:"戦争と|平和",s:"社会",u:["s6-rekishi","j-heiwa","h-nihonshi"],w:[
+ {n:"この世界の（さらにいくつもの）片隅に",k:"映画",h:"netflix prime",where:"Netflix、Amazonプライム",age:"未確認",g:"小5から親と一緒に",warn:"空襲や、家族を失う場面がある",q:"戦争中、食べ物はどうやって手に入れていた？"},
+ {n:"火垂るの墓",k:"映画",h:"buy",where:"配信なし。DVD、テレビ放送",age:"未確認",g:"小5から親と一緒に",warn:"子どもが亡くなる、とてもつらい話"}]},
+{t:"世界の歴史と|科学の歴史",s:"社会・理科",u:["j-rekishi","h-sekaishi","h-koten","h-butsuri"],w:[
+ {n:"キングダム（アニメ）",u:["j-rekishi","h-sekaishi","h-koten"],k:"アニメ",h:"netflix prime",where:"Netflix、Amazonプライム。漫画は週刊ヤングジャンプ。実写映画（2019年）はNetflix",age:"未確認",g:"中学から",warn:"戦いの場面が多い",q:"始皇帝はなぜ中国を一つにしようとした？"},
+ {n:"チ。―地球の運動について―（アニメ）",u:["h-sekaishi","h-butsuri","j-chigaku"],k:"アニメ",h:"netflix prime",where:"Netflix、Amazonプライム。漫画はビッグコミックスピリッツ（全8巻）",age:"未確認",g:"中学から",warn:"拷問や処刑の場面がある",q:"地動説はなぜ受け入れられなかった？"}]},
+{t:"かけ算・わり算と|数",s:"算数",u:["e1-kazu","e1-tokei","e2-kuku","m3-kakewari","m3-ookii","m3-en","m3-graph"],w:[
+ {n:"大日本図書「算数イメージ動画」",u:["m3-kakewari","m3-ookii","m3-en","m3-graph"],k:"動画",h:"free",where:"無料（大日本図書のサイト）",age:"学校向け",g:"小3から一人で"},
+ {n:"NHK for School「さんすう犬ワン」",u:["e1-kazu","e1-tokei","e2-kuku","m3-kakewari"],k:"番組",h:"free",where:"NHK for School（今の放送回は未確認）",age:"小1〜3向け",g:"小1から一人で"}],
  memo:"算数の細かい単元に合う漫画やゲームは少なく、動画と番組が中心になります。"},
-{t:"考える力と|パズル",s:"算数",u:["m3-shiki"],w:[
- {n:"世界のアソビ大全51",az:"世界のアソビ大全51 Switch",k:"ゲーム",h:"switch",where:"Switch（2020年発売）",age:"CERO A",g:"小3から親と一緒に",q:"勝つために、どんな作戦を考えた？"},
- {n:"おしりたんてい",k:"アニメ・本",h:"prime",where:"アニメはAmazonプライム。本はポプラ社",age:"未確認",g:"小3から一人で",q:"犯人がわかった手がかりは？"}]},
-{t:"プログラミング",s:"算数・総合",u:["g-prog"],w:[
+{t:"考える力と|数学",s:"算数・数学",u:["m3-shiki","m5-wariai","j-sugaku","h-sugaku"],w:[
+ {n:"世界のアソビ大全51",az:"世界のアソビ大全51 Switch",u:["m3-shiki"],k:"ゲーム",h:"switch",where:"Switch（2020年発売）",age:"CERO A",g:"小1から親と一緒に",q:"勝つために、どんな作戦を考えた？"},
+ {n:"おしりたんてい",u:["m3-shiki","e1-hanashi"],k:"アニメ・本",h:"prime",where:"アニメはAmazonプライム。本はポプラ社",age:"未確認",g:"小1から一人で",q:"犯人がわかった手がかりは？"},
+ {n:"はじめアルゴリズム",az:"はじめアルゴリズム 漫画",u:["j-sugaku","h-sugaku"],k:"漫画",h:"buy",where:"本（講談社 モーニングKC）",age:"未確認",g:"小5から一人で",q:"身の回りで、数のきまりを見つけてみよう"}]},
+{t:"お金と|社会のしくみ",s:"社会・公民",u:["s6-seiji","j-koumin","h-kokyo","h-shinro"],w:[
+ {n:"インベスターZ",az:"インベスターZ 漫画",u:["j-koumin","h-kokyo"],k:"漫画",h:"buy",where:"本（講談社）",age:"未確認",g:"中学から",q:"会社の株を買うと、どうしてお金が増えたり減ったりする？"},
+ {n:"ドラゴン桜（ドラマ、2005年）",u:["h-shinro"],k:"ドラマ",h:"netflix prime",where:"Netflix、Amazonプライム",age:"未確認",g:"中学から",q:"自分に合う勉強のしかたはどれ？"}]},
+{t:"プログラミング",s:"総合・技術・情報",u:["g-prog","j-gijutsu","h-joho"],w:[
  {n:"ナビつき！つくってわかる はじめてゲームプログラミング",az:"はじめてゲームプログラミング Switch",k:"ゲーム",h:"switch",where:"Switch（2021年発売、3,480円）",age:"CERO 教育・データベース",g:"小3から親と一緒に",q:"作ったゲームのルールを説明してみて"}]},
-{t:"物語を|読む楽しさ",s:"国語",u:["k3-dokusho"],w:[
- {n:"ふしぎ駄菓子屋 銭天堂",k:"本・アニメ",h:"prime",where:"アニメはAmazonプライム（2020年、2024年）。本は偕成社",age:"未確認",g:"小3から一人で",q:"自分ならどのお菓子を買う？ どうなると思う？"},
- {n:"かいけつゾロリ",k:"本・アニメ",h:"prime",where:"アニメはAmazonプライム。本はポプラ社",age:"未確認",g:"小3から一人で"}]},
-{t:"百人一首と|ことば",s:"国語",u:["k4-tanka","k3-kotowaza"],w:[
- {n:"ちはやふる（アニメ）",u:["k4-tanka"],k:"アニメ",h:"netflix prime",where:"Netflix、Amazonプライム",age:"未確認",g:"小4から親と一緒に",warn:"高校生の恋愛の場面がある",q:"好きな札を1枚えらんで覚えよう"},
- {n:"ちはやふる－めぐり－（2025年）",u:["k4-tanka"],k:"ドラマ",h:"netflix",where:"Netflix",age:"未確認",g:"小5ごろから"}]},
-{t:"音楽と|図工",s:"音楽・図工",u:["o34-ongaku","z34-zukou"],w:[
- {n:"映画ドラえもん のび太の絵世界物語（2025年）",u:["z34-zukou"],k:"映画",h:"netflix",where:"Netflix",age:"未確認",g:"小3から一人で",q:"絵の中に入れるなら、どの絵に入る？"},
- {n:"映画ドラえもん のび太の地球交響楽（2024年）",u:["o34-ongaku"],k:"映画",h:"buy",where:"Netflix、Amazonでは見つからず（未確認）",age:"未確認",g:"小3から一人で"}]},
-{t:"スポーツ",s:"体育",u:["t34-ball"],w:[
- {n:"ハイキュー!!（アニメ）",k:"アニメ",h:"netflix prime",where:"Netflix、Amazonプライム。漫画は週刊少年ジャンプ",age:"未確認",g:"小4から一人で",q:"チームでいちばん大事な役は？"}]}
+{t:"物語を|読む楽しさ",s:"国語",u:["e1-hanashi","k3-dokusho"],w:[
+ {n:"ふしぎ駄菓子屋 銭天堂",k:"本・アニメ",h:"prime",where:"アニメはAmazonプライム（2020年、2024年）。本は偕成社",age:"未確認",g:"小2から一人で",q:"自分ならどのお菓子を買う？ どうなると思う？"},
+ {n:"かいけつゾロリ",k:"本・アニメ",h:"prime",where:"アニメはAmazonプライム。本はポプラ社",age:"未確認",g:"小1から一人で"}]},
+{t:"古典と|百人一首",s:"国語",u:["k3-kotowaza","k4-tanka","k5-koten","j-koten","h-koten"],w:[
+ {n:"ちはやふる（アニメ）",u:["k4-tanka","j-koten","h-koten"],k:"アニメ",h:"netflix prime",where:"Netflix、Amazonプライム",age:"未確認",g:"小4から親と一緒に",warn:"高校生の恋愛の場面がある",q:"好きな札を1枚えらんで覚えよう"},
+ {n:"ちはやふる－めぐり－（2025年）",u:["k4-tanka","j-koten"],k:"ドラマ",h:"netflix",where:"Netflix",age:"未確認",g:"小5ごろから"},
+ {n:"かぐや姫の物語",u:["k5-koten","j-koten"],k:"映画",h:"buy",where:"配信なし。DVD、テレビ放送",age:"未確認",g:"小5から一人で",q:"竹取物語の最後はどうなる？"},
+ {n:"あさきゆめみし",az:"あさきゆめみし 完全版",u:["h-koten"],k:"漫画",h:"buy",where:"本（講談社、完全版）。源氏物語を漫画にした作品",age:"未確認",g:"高校から",warn:"大人の恋愛が中心"}]},
+{t:"英語に|親しむ",s:"外国語",u:["e3-eigo","g5-eigo","j-eigo"],w:[
+ {n:"ペッパピッグ（アニメ）",k:"アニメ",h:"netflix",where:"Netflix（英語の音声で見る）",age:"未確認",g:"小1から一人で",q:"英語で聞こえた言葉をまねしてみよう"}]},
+{t:"音楽",s:"音楽",u:["o34-ongaku","j-ongaku","h-ongaku"],w:[
+ {n:"映画ドラえもん のび太の地球交響楽（2024年）",u:["o34-ongaku"],k:"映画",h:"buy",where:"Netflix、Amazonでは見つからず（未確認）",age:"未確認",g:"小1から一人で"},
+ {n:"のだめカンタービレ",u:["j-ongaku","h-ongaku"],k:"ドラマ・アニメ",h:"netflix prime",where:"ドラマ（2006年）はNetflix、アニメ（2007年）はAmazonプライム",age:"未確認",g:"中学から",q:"作品に出てきた曲を1つ聞いてみよう"}]},
+{t:"図工と|美術",s:"図工・美術",u:["z34-zukou","j-bijutsu","h-bijutsu"],w:[
+ {n:"映画ドラえもん のび太の絵世界物語（2025年）",u:["z34-zukou"],k:"映画",h:"netflix",where:"Netflix",age:"未確認",g:"小1から一人で",q:"絵の中に入れるなら、どの絵に入る？"},
+ {n:"ブルーピリオド",u:["j-bijutsu","h-bijutsu","h-shinro"],k:"アニメ・映画",h:"netflix prime",where:"アニメ（2021年）はNetflix、実写映画（2024年）はNetflix、Amazonプライム",age:"未確認",g:"中学から",q:"同じものを見ても、人によって絵が違うのはなぜ？"}]},
+{t:"スポーツ",s:"体育",u:["t34-ball","j-taiiku","h-taiiku"],w:[
+ {n:"ハイキュー!!（アニメ）",k:"アニメ",h:"netflix prime",where:"Netflix、Amazonプライム。漫画は週刊少年ジャンプ",age:"未確認",g:"小4から一人で",q:"チームでいちばん大事な役は？"},
+ {n:"SLAM DUNK（テレビアニメ、1993年）",u:["j-taiiku","h-taiiku"],k:"アニメ",h:"netflix",where:"Netflix。映画「THE FIRST SLAM DUNK」はAmazonレンタル",age:"未確認",g:"小5から一人で"},
+ {n:"Nintendo Switch Sports",az:"Nintendo Switch Sports",u:["t34-ball","j-taiiku"],k:"ゲーム",h:"switch",where:"Switch",age:"CERO A",g:"小1から一人で",q:"いちばん体を動かしたスポーツは？"}]}
 ];
+const UM=Object.fromEntries(U.map(x=>[x[0],x]));
 const HL={netflix:"Netflix",prime:"プライム",switch:"Switch",free:"無料"};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const kindGroup=k=>/ゲーム/.test(k)?"ゲーム":/漫画/.test(k)?"漫画":/本/.test(k)&&!/アニメ/.test(k)?"本":/ウェブ|番組|動画/.test(k)?"番組・動画":"アニメ・映画";
 const subjOf=s=>s.split("・");
-const F={subj:"すべて",kind:"すべて",home:"すべて",unit:""};
+const F={stage:"すべて",subj:"すべて",kind:"すべて",home:"すべて",unit:""};
 const wu=(th,w)=>w.u||th.u;
 const uname=id=>{const x=UM[id];return x?x[1]+" "+x[2]+"「"+x[3]+"」":id};
-const opts={subj:["すべて","理科","社会","算数","国語","音楽・図工・体育"],kind:["すべて","漫画","本","ゲーム","アニメ・映画","番組・動画"],home:["すべて","すぐ見られる","Netflix","プライム","Switch","無料"]};
+const opts={stage:["すべて","小1・2","小3・4","小5・6","中学","高校"],subj:["すべて","理科","社会","算数・数学","国語","英語","音楽・図工・体育"],kind:["すべて","漫画","本","ゲーム","アニメ・映画","番組・動画"],home:["すべて","すぐ見られる","Netflix","プライム","Switch","無料"]};
 const homeKeys={"Netflix":"netflix","プライム":"prime","Switch":"switch","無料":"free"};
 function match(th,w){
- if(F.subj!=="すべて"){const ss=subjOf(th.s);const want=F.subj==="音楽・図工・体育"?["音楽","図工","体育"]:[F.subj];if(!ss.some(x=>want.includes(x)))return false}
+ const us=wu(th,w).map(id=>UM[id]);
+ if(F.stage!=="すべて"&&!us.some(x=>x[1]===F.stage))return false;
+ if(F.subj!=="すべて"){const want={"理科":["理科","生活"],"社会":["社会","地歴","公民"],"算数・数学":["算数","数学"],"国語":["国語"],"英語":["外国語","英語"],"音楽・図工・体育":["音楽","図工","美術","芸術","体育","保健体育"]}[F.subj];if(!us.some(x=>want.includes(x[2])))return false}
  if(F.kind!=="すべて"){const g=kindGroup(w.k);const g2=/アニメ/.test(w.k)?"アニメ・映画":g;if(g!==F.kind&&g2!==F.kind&&!(F.kind==="本"&&/本/.test(w.k)))return false}
  if(F.unit&&!wu(th,w).includes(F.unit))return false;
  if(F.home==="すぐ見られる"&&!/netflix|prime|switch|free/.test(w.h))return false;
@@ -178,10 +223,11 @@ function render(){
   const rows=ws.map(w=>{const hk=w.h.split(" ").filter(x=>HL[x]).map(x=>`<span class="k home">${HL[x]}</span>`).join("");
    const age=w.age==="未確認"?'<span class="k">未確認</span>':esc(w.age);
    return `<tr><td><span class="name">${esc(w.n)}</span>${w.q?`<span class="q">話してみる：${esc(w.q)}</span>`:""}<span class="q">単元：${wu(th,w).map(id=>esc(UM[id][1]+" "+UM[id][3])).join("、")}</span></td><td>${esc(w.k)}<br>${hk}</td><td>${esc(w.where)}${amz(w)?`<br><a href="${esc(amz(w))}" rel="sponsored noopener" target="_blank">Amazonで探す</a>`:""}<br>年齢区分：${age}${w.warn?`<br><span class="k warn">注意</span>${esc(w.warn)}`:""}</td><td>${esc(w.g)}</td></tr>`}).join("");
-  return `<section class="theme"><p class="subj">${esc(th.s)}</p><h2>${th.t.split("|").map(esc).join("<wbr>")}</h2><p class="units">つながる単元：${th.u.map(id=>esc(uname(id))).join("、")}</p>
+  return `<section class="theme"><p class="subj">${esc(th.s)}</p><h2>${th.t.split("|").map(esc).join("<wbr>")}</h2><p class="units">つながる単元：${[...new Set(th.w.flatMap(w=>wu(th,w)))].map(id=>esc(uname(id))).join("、")}</p>
   <table class="stack"><thead><tr><th scope="col">作品</th><th scope="col">種類</th><th scope="col">入手と年齢区分</th><th scope="col">おすすめの学年</th></tr></thead><tbody>${rows}</tbody></table>${th.memo?`<p class="note">${esc(th.memo)}</p>`:""}</section>`}).join("");
  document.getElementById("list").innerHTML=html||'<p>この条件に合う作品はありません。</p>';
  document.getElementById("count").textContent=`${tn}テーマ、${n}作品を表示中`;
+ if(window.renderIdx)renderIdx();
  for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i++;c.dataset.l=c.closest('table').rows[0].cells[i].textContent}
 }
 for(const key of Object.keys(opts)){
@@ -193,7 +239,7 @@ const sel=document.getElementById("f-unit");
 const grades=[...new Set(U.map(x=>x[1]))];
 sel.innerHTML='<option value="">すべての単元</option>'+grades.map(g=>`<optgroup label="${esc(g)}">${U.filter(x=>x[1]===g).map(x=>`<option value="${x[0]}">${esc(x[2]+"　"+x[3])}</option>`).join("")}</optgroup>`).join("");
 sel.addEventListener("change",()=>{F.unit=sel.value;render()});
-document.getElementById("uidx").innerHTML=U.map(x=>{const ws=[];for(const th of T)for(const w of th.w)if(wu(th,w).includes(x[0]))ws.push(w.n);
+window.renderIdx=()=>document.getElementById("uidx").innerHTML=U.filter(x=>F.stage==="すべて"||x[1]===F.stage).map(x=>{const ws=[];for(const th of T)for(const w of th.w)if(wu(th,w).includes(x[0]))ws.push(w.n);
  return `<tr><td>${esc(x[1])}</td><td><button type="button" class="ub" data-u="${x[0]}">${esc(x[2]+"　"+x[3])}</button></td><td>${ws.length?ws.map(esc).join("、"):'<span class="k">まだ作品なし</span>'}</td></tr>`}).join("");
 document.getElementById("uidx").addEventListener("click",e=>{const b=e.target.closest(".ub");if(!b)return;F.unit=b.dataset.u;sel.value=F.unit;render();document.querySelector(".filters").scrollIntoView({behavior:"smooth"})});
 if(AMZ_TAG)document.getElementById("amznote").hidden=false;
