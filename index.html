@@ -79,10 +79,16 @@ legend { padding: 0; font-size: 14px; font-weight: 700; color: var(--sub); margi
 .more-body { display: grid; gap: 14px; padding-block: 4px 16px; }
 .more .chips { flex-wrap: wrap; overflow: visible; margin: 0; padding: 0; }
 .more label { display: block; font-size: 14px; font-weight: 700; color: var(--sub); margin-block-end: 8px; }
-select {
-  font: inherit; font-size: 16px; min-block-size: 44px; inline-size: 100%; max-inline-size: 30em;
-  padding: 0 10px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink);
+/* 単元は、学年と教科を選んだあとにボタンで並べる（多くて15ほど）。選んだら、その1つだけに縮めて作品を近くに出す */
+.uchips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.uchips [data-u] {
+  min-block-size: 44px; max-inline-size: 100%; padding: 6px 12px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--card);
+  font-size: 15px; font-weight: 700; line-height: 1.45; text-align: start; cursor: pointer;
 }
+.uchips [data-u][aria-pressed="true"] { background: var(--leaf); border-color: var(--leaf); color: var(--card); }
+.un { margin-inline-start: 6px; font-size: 12px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.uchips [data-u][aria-pressed="true"] .un { color: var(--card); }
+.hint { font-size: 14px; color: var(--sub); }
 .countbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; }
 #count { font-size: 15px; color: var(--sub); }
 #count strong { font-family: var(--display); font-weight: 900; font-size: 19px; color: var(--ink); font-variant-numeric: tabular-nums; }
@@ -148,7 +154,7 @@ select {
 .t-school { color: var(--sub); }
 /* slop-ok: JavaScriptで「注意あり」の印に付けるクラス */
 .t-warn { color: var(--warn); }
-@media (hover: hover) { .cover:not(.mini):hover .band { text-decoration: underline; } .grades button:hover, .chips button:hover { border-color: var(--leaf); } }
+@media (hover: hover) { .cover:not(.mini):hover .band { text-decoration: underline; } .grades button:hover, .chips button:hover, .uchips [data-u]:hover { border-color: var(--leaf); } }
 
 /* 単元から探す、下の説明 */
 #tangen { padding-block: 48px 8px; }
@@ -210,7 +216,7 @@ dialog::backdrop { background: rgb(30 42 35 / 55%); }
   background: var(--leaf); color: var(--card); text-decoration: none; font-family: var(--display); font-weight: 900; font-size: 16px;
 }
 
-@media (width >= 900px) {
+@media (min-width: 900px) {
   .hero { grid-template-columns: minmax(0, 44rem) auto; justify-content: space-between; align-items: center; padding-block: 28px 4px; }
   .lead { grid-column: 1; }
   .sprout { grid-column: 2; grid-row: 1 / span 2; }
@@ -240,12 +246,12 @@ dialog::backdrop { background: rgb(30 42 35 / 55%); }
 <section class="pick wrap" id="pick" aria-label="学年と教科で絞り込む">
 <fieldset class="grades"><legend>お子さんの学年</legend><div class="btns" id="f-stage"></div></fieldset>
 <fieldset><legend class="vh">教科</legend><div class="chips" id="f-subj"></div></fieldset>
+<fieldset><legend>単元</legend><div class="uchips" id="f-unit"></div></fieldset>
 <details class="more" id="more">
-<summary id="more-sum">種類・見られる所・単元で絞り込む</summary>
+<summary id="more-sum">種類・見られる所で絞り込む</summary>
 <div class="more-body">
 <fieldset><legend>種類</legend><div class="chips" id="f-kind"></div></fieldset>
 <fieldset><legend>見られる所</legend><div class="chips" id="f-home"></div></fieldset>
-<div><label for="f-unit">単元</label><select id="f-unit"></select></div>
 </div>
 </details>
 <div class="countbar"><p id="count" aria-live="polite"></p><button type="button" class="textbtn" id="reset" hidden>絞り込みをやめる</button></div>
@@ -647,6 +653,13 @@ const amz = (w) => {
 const F = { stage: "すべて", subj: "すべて", kind: "すべて", home: "すべて", unit: "" };
 try { const g = localStorage.getItem("kyomi-grade"); if (STAGES.includes(g)) F.stage = g; } catch (e) { /* 保存できない設定のときは毎回「すべて」から */ }
 
+// 種類と見られる所の条件（単元ボタンの作品数にも使う）
+function kindHomeOk(w) {
+  if (F.kind !== "すべて" && !kindMatch(F.kind, w.k)) return false;
+  if (F.home === "すぐ見られる" && !/netflix|prime|switch|free/.test(w.h)) return false;
+  if (HOME_KEY[F.home] && !w.h.split(" ").includes(HOME_KEY[F.home])) return false;
+  return true;
+}
 function match(w) {
   if (F.unit) { if (!w.u.includes(F.unit)) return false; }
   else {
@@ -654,11 +667,9 @@ function match(w) {
     if (F.stage !== "すべて" && !us.some((x) => x[1] === F.stage)) return false;
     if (F.subj !== "すべて" && !us.some((x) => (F.stage === "すべて" || x[1] === F.stage) && SUBJ[F.subj].includes(x[2]))) return false;
   }
-  if (F.kind !== "すべて" && !kindMatch(F.kind, w.k)) return false;
-  if (F.home === "すぐ見られる" && !/netflix|prime|switch|free/.test(w.h)) return false;
-  if (HOME_KEY[F.home] && !w.h.split(" ").includes(HOME_KEY[F.home])) return false;
-  return true;
+  return kindHomeOk(w);
 }
+const subjKey = (s) => Object.keys(SUBJ).find((k) => SUBJ[k].includes(s));
 const unitShown = (id) => F.unit ? id === F.unit : F.stage === "すべて" || UM[id][1] === F.stage;
 
 function cover(ti, wi, w) {
@@ -700,17 +711,52 @@ function render() {
   if (F.unit) { const u = UM[F.unit]; scope = `${u[1]} ${u[2]}「${u[3]}」`; }
   else scope = (F.stage === "すべて" ? "小1から高校まで" : F.stage) + (F.subj === "すべて" ? "の単元" : `の${F.subj}の単元`);
   const extra = [F.kind, F.home].filter((x) => x !== "すべて");
-  document.getElementById("count").innerHTML = `${esc(scope)}につながる作品が <span class="nowrap"><strong>${n}</strong> あります</span>${extra.length ? `（${esc(extra.join("、"))}）` : ""}`;
+  document.getElementById("count").innerHTML = `${esc(scope)}につながる<span class="nowrap">作品が <strong>${n}</strong> あります</span>${extra.length ? `（${esc(extra.join("、"))}）` : ""}`;
   const narrowed = F.subj !== "すべて" || F.kind !== "すべて" || F.home !== "すべて" || F.unit;
   document.getElementById("reset").hidden = !narrowed;
-  const moreOn = F.kind !== "すべて" || F.home !== "すべて" || F.unit;
-  document.getElementById("more-sum").textContent = "種類・見られる所・単元で絞り込む" + (moreOn ? "（選択中）" : "");
+  const moreOn = F.kind !== "すべて" || F.home !== "すべて";
+  document.getElementById("more-sum").textContent = "種類・見られる所で絞り込む" + (moreOn ? "（選択中）" : "");
   for (const key of ["stage", "subj", "kind", "home"]) {
     for (const b of document.querySelectorAll(`#f-${key} button`)) b.setAttribute("aria-pressed", String(b.dataset.v === F[key]));
   }
-  sel.value = F.unit;
+  renderUnits();
   renderIdx();
 }
+
+const ubox = document.getElementById("f-unit");
+let uOpen = false;
+function renderUnits() {
+  if (F.stage === "すべて" || F.subj === "すべて") {
+    ubox.innerHTML = `<p class="hint">${F.stage === "すべて" ? "学年と教科" : "教科"}を選ぶと、単元のボタンが出ます。</p>`;
+    return;
+  }
+  const num = (id) => { let n = 0; for (const th of T) for (const w of th.w) if (w.u.includes(id) && kindHomeOk(w)) n++; return n; };
+  const chip = (x) => `<button type="button" data-u="${x[0]}" aria-pressed="${F.unit === x[0]}">${wb(x[4] || x[3])}<span class="un">${num(x[0])}</span></button>`;
+  if (F.unit && !uOpen) {
+    ubox.innerHTML = chip(UM[F.unit]) + '<button type="button" class="textbtn" data-open>ほかの単元にする</button>';
+    return;
+  }
+  const us = U.filter((x) => x[1] === F.stage && SUBJ[F.subj].includes(x[2]));
+  if (!us.length) {
+    ubox.innerHTML = `<p class="hint">${F.stage === "小1・2" && F.subj === "社会" ? "小1・2は、社会のかわりに生活を習います。生活の単元は「理科」で選べます。" : `${esc(F.stage)}の${esc(F.subj)}には、まだ単元がありません。`}</p>`;
+    return;
+  }
+  ubox.innerHTML = `<button type="button" data-u="" aria-pressed="${!F.unit}">すべての単元</button>` + us.map(chip).join("");
+}
+ubox.addEventListener("click", (e) => {
+  if (e.target.closest("[data-open]")) {
+    uOpen = true;
+    renderUnits();
+    ubox.querySelector('[aria-pressed="true"]').focus();
+    return;
+  }
+  const b = e.target.closest("[data-u]");
+  if (!b) return;
+  // 選んでいる単元をもう一度押すと、選ぶのをやめて一覧にもどる
+  pickUnit(b.dataset.u === F.unit ? "" : b.dataset.u, false);
+  ubox.scrollIntoView({ block: "nearest" });
+  if (F.unit) ubox.querySelector("[data-open]").focus();
+});
 
 function renderIdx() {
   const count = {};
@@ -741,13 +787,10 @@ chips("subj", Object.keys(SUBJ));
 chips("kind", KINDS);
 chips("home", HOMES);
 
-const sel = document.getElementById("f-unit");
-sel.innerHTML = '<option value="">すべての単元</option>' + STAGES.map((g) => `<optgroup label="${esc(g)}">${U.filter((x) => x[1] === g).map((x) => `<option value="${x[0]}">${esc(x[2] + "　" + x[3])}</option>`).join("")}</optgroup>`).join("");
-sel.addEventListener("change", () => pickUnit(sel.value, false));
-
 function pickUnit(id, scroll) {
   F.unit = id;
-  if (id) { F.stage = UM[id][1]; F.subj = "すべて"; }
+  uOpen = false;
+  if (id) { F.stage = UM[id][1]; F.subj = subjKey(UM[id][2]); }
   render();
   if (scroll) document.getElementById("count").scrollIntoView({ block: "start" });
 }
