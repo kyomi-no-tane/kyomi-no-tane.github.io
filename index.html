@@ -5,89 +5,191 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>興味のたね｜小学校から高校までの単元と関連作品</title>
 <meta name="description" content="小学1年生から高校までの単元に関連する漫画、ゲーム、アニメ、映画、本をテーマ別にまとめた一覧です。学年や単元名から探せます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#14171c);--ink:light-dark(#17202a,#e8ecf1);--sub:light-dark(#4a5562,#aab4bf);
---line:light-dark(#d9dee4,#333a44);--red:light-dark(#d23a22,#ff7a62);--blue:light-dark(#1f66c9,#7fb2ff);
---wash:light-dark(#f3f6f9,#1c2129)}
+--bg:light-dark(#ffffff,#121614);--ink:light-dark(#1b2420,#e9efeb);--sub:light-dark(#4f5b55,#a9b6af);
+--line:light-dark(#dfe5e1,#2e3833);--soft:light-dark(#f4f7f5,#1a201d);
+--leaf:light-dark(#17583a,#123f2b);--leaf2:light-dark(#2f8f5b,#5cc48c);--sun:#ffd23f;
+--warn:light-dark(#b8322a,#ff8a7a);--warnbg:light-dark(#fdeeec,#2b1a18);
+--talk:light-dark(#fff6d6,#2a2716);--link:light-dark(#1d62c4,#86b6ff);
+--round:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI","Yu Gothic",sans-serif;line-break:strict;overflow-wrap:anywhere;overflow-x:clip}
-header{background:var(--red);color:#fff;padding:32px 16px 24px}
-header div,main{max-inline-size:62rem;margin-inline:auto}
-main{padding:0 16px 64px}
-header p{margin:0;max-inline-size:42em}
-h1{font-size:clamp(28px,5vw,42px);line-height:1.25;margin:0 0 10px}
-h2{font-size:22px;line-height:1.4;margin:0 0 4px}
-h1,h2,th,button,.k{word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
-p,li,td{text-wrap:pretty}
-a{color:var(--blue)}
-.filters{display:grid;gap:8px;padding:16px 0;border-bottom:1px solid var(--line)}
-fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-legend{font-size:14px;font-weight:700;padding:0;margin-bottom:4px;float:left;inline-size:100%}
-button{font:inherit;font-size:15px;min-block-size:44px;padding:0 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.sel{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;font-weight:700}
-select{font:inherit;font-size:16px;min-block-size:44px;padding:0 8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-inline-size:100%}
-.ub{font-size:15px;text-align:start;border:0;text-decoration:underline;color:var(--blue);background:none;padding:0 2px;min-block-size:44px}
-#count{font-size:15px;color:var(--sub);margin:12px 0 0}
-.theme{border-top:2px solid var(--ink);margin-top:36px;padding-top:12px}
-.units{font-size:14px;color:var(--sub);margin:0 0 8px}
-.subj{font-size:14px;font-weight:700;color:var(--red);margin:0}
-table{border-collapse:collapse;inline-size:100%;font-size:15px}
-th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:start;vertical-align:top}
-thead th{background:var(--wash);font-size:14px}
-.k{display:inline-block;font-size:13px;font-weight:700;border:1px solid currentColor;padding:0 6px;margin:2px 4px 2px 0;line-height:1.6}
-.home{color:var(--blue)}.warn{color:var(--red)}
-.q{display:block;font-size:14px;color:var(--sub);margin-top:4px}
-.name{font-weight:700}
-.note{font-size:14px;color:var(--sub)}
-.legend{background:var(--wash);padding:16px;margin-top:20px}
-.legend p{margin:0 0 6px}.legend p:last-child{margin:0}
-@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:5.5em}.stack td::before{content:attr(data-l);float:inline-start;width:5em;margin-inline-start:-5.5em;font-weight:700;font-size:13px}.stack td:empty{display:none}}
-@media not all and (max-width:600px){th:nth-child(1){width:30%}th:nth-child(2){width:24%}th:nth-child(4){width:16%}}
+h1,h2,h3,.kind,.badge,button,summary{word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+a{color:var(--link)}
+.wrap{max-inline-size:1180px;margin-inline:auto;padding-inline:16px}
+
+.hero{background:var(--leaf);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding-block:40px 28px}
+.site{font-family:var(--round);font-weight:700;color:var(--sun);font-size:20px;margin:0 0 8px}
+.hero h1{font-family:var(--round);font-weight:700;font-size:clamp(30px,4.6vw,48px);line-height:1.2;margin:0 0 16px}
+.hero p.lead{margin:0 0 20px;max-inline-size:34em;color:#e4f1e9}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;margin:0;padding:0;list-style:none}
+.stats b{display:block;font-family:var(--round);font-size:36px;line-height:1.1;color:var(--sun);font-variant-numeric:tabular-nums}
+.stats span{font-size:14px;color:#cfe5d8}
+.hero svg{inline-size:100%;block-size:auto;display:block}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-inline-size:420px;margin-inline:auto}}
+
+.howto{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin:24px 0 0;padding:0;list-style:none}
+.howto li{background:var(--soft);padding:14px 16px;font-size:15px}
+.howto b{font-family:var(--round);display:block;font-size:16px;margin-bottom:2px}
+
+.filters{margin-top:28px;border:1px solid var(--line);padding:16px;display:grid;gap:14px}
+.frow{display:grid;grid-template-columns:5em minmax(0,1fr);gap:8px;align-items:start}
+.frow>span{font-weight:700;font-size:14px;padding-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font:inherit;font-size:15px;min-block-size:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:var(--bg);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--leaf2);border-color:var(--leaf2);color:light-dark(#fff,#0b1a12);font-weight:700}
+.stage button{font-family:var(--round);font-size:16px;font-weight:700}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+select{font:inherit;font-size:16px;min-block-size:44px;padding:0 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);inline-size:100%;max-inline-size:28em}
+.countbar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px}
+#count{margin:0;font-weight:700}
+#reset{font:inherit;font-size:14px;min-block-size:44px;background:none;border:0;color:var(--link);text-decoration:underline;cursor:pointer;padding:0 4px}
+@media (max-width:600px){.frow{grid-template-columns:1fr}.frow>span{padding-top:0}}
+
+.theme{margin-top:44px}
+.thead{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;border-bottom:3px solid var(--c);padding-bottom:8px}
+.subj{font-size:14px;font-weight:700;color:#fff;background:var(--c);padding:2px 10px}
+.theme h2{font-family:var(--round);font-size:26px;line-height:1.3;margin:0}
+.units{font-size:14px;color:var(--sub);margin:8px 0 0}
+.units summary{cursor:pointer;min-block-size:44px;display:inline-flex;align-items:center}
+.units p{margin:0}
+.units details p,.units{max-inline-size:60em}
+.memo{font-size:14px;color:var(--sub);margin:12px 0 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px;margin-top:16px}
+.card{border:1px solid var(--line);padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.top{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.kind{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--sub);margin-inline-end:auto}
+.kind svg{inline-size:20px;block-size:20px;flex:none}
+.badge{font-size:13px;font-weight:700;padding:1px 8px;border:1px solid currentColor;line-height:1.6}
+.b-netflix{color:light-dark(#b20710,#ff6b72)}.b-prime{color:light-dark(#0b5aa8,#7ab8ff)}.b-switch{color:light-dark(#c4161c,#ff7a7f)}.b-free{color:var(--leaf2)}
+.card p{margin:0}
+.card h3{font-size:18px;line-height:1.45;margin:0}
+.card dl{margin:0;display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:2px 8px;font-size:14px}
+.card dt{color:var(--sub)}
+.card dd{margin:0}
+.unk{display:inline-block;font-size:12px;border:1px solid var(--line);padding:0 6px;color:var(--sub)}
+.warn{background:var(--warnbg);color:var(--warn);font-size:14px;padding:8px 10px}
+.warn b{margin-inline-end:6px}
+.talk{background:var(--talk);font-size:15px;padding:10px 12px}
+.talk b{font-family:var(--round);display:block;font-size:13px;color:var(--sub)}
+.tags{font-size:13px;color:var(--sub);margin:0}
+.amz{margin-top:auto;align-self:start;display:inline-flex;align-items:center;min-block-size:44px;padding:0 14px;border:1px solid var(--line);font-size:14px;font-weight:700;text-decoration:none;color:var(--ink)}
+@media (hover:hover){.amz:hover{border-color:var(--ink)}.chips button:hover{border-color:var(--leaf2)}}
+#empty{padding:32px 0}
+
+#tangen{margin-top:64px}
+#tangen h2{font-family:var(--round);font-size:26px;margin:0 0 4px}
+.stagebox{border-top:1px solid var(--line)}
+.stagebox>summary{font-family:var(--round);font-weight:700;font-size:18px;min-block-size:52px;display:flex;align-items:center;cursor:pointer}
+.ulist{list-style:none;margin:0 0 16px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,22em),1fr));gap:4px 24px}
+.ulist li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;border-bottom:1px solid var(--line)}
+.ub{font:inherit;font-size:15px;text-align:start;background:none;border:0;color:var(--link);text-decoration:underline;cursor:pointer;min-block-size:44px;padding:4px 0}
+.ub small{color:var(--sub);text-decoration:none;display:inline-block;margin-inline-end:6px}
+.n{font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums}
+.n.none{color:var(--warn)}
+
+footer{margin-top:64px;background:var(--soft);padding-block:28px 40px;font-size:14px;color:var(--sub)}
+footer p{max-inline-size:52em;margin:0 0 10px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<header><div>
-<h1>興味のたね<br>小学校から高校までの<wbr>単元と<wbr>関連作品</h1>
-<p>25テーマ、60作品を、小1から高校までの93単元と結び付けました。Netflix、Amazonプライム、Switchですぐ楽しめる作品に印を付けています。配信と年齢区分は2026年12月15日に確かめた内容です。</p>
-</div></header>
-<main>
-<div class="legend">
-<p><span class="k home">すぐ見られる</span>は、Netflixの見放題、Amazonプライムの見放題、Switchのソフト、無料のどれかで楽しめる作品です。Switchのソフトは購入が必要です。</p>
-<p><span class="k warn">注意</span>は、親が先に知っておきたい場面がある作品です。<span class="k">未確認</span>は、今回ウェブで確かめきれなかった項目です。</p>
-<p>「おすすめの学年」はこのサイトの目安で、公式の年齢表示ではありません。</p>
+<header class="hero">
+<div class="wrap">
+<div>
+<p class="site">興味のたね</p>
+<h1>勉強の単元から、<wbr>好きになれる<wbr>作品を探そう</h1>
+<p class="lead">小学1年生から高校までの単元に関係する、漫画・ゲーム・アニメ・映画・本の一覧です。教科書の勉強の前に、まずは楽しい作品で「おもしろそう」の種をまきます。</p>
+<ul class="stats">
+<li><b id="s-w">60</b><span>作品</span></li>
+<li><b id="s-t">25</b><span>テーマ</span></li>
+<li><b id="s-u">93</b><span>単元</span></li>
+</ul>
 </div>
+<svg viewBox="0 0 480 330" role="img" aria-label="本、ゲーム、映画の花が、土の中の種から伸びているイラスト">
+<ellipse cx="240" cy="304" rx="210" ry="30" fill="#0f3d28"/>
+<ellipse cx="240" cy="292" rx="26" ry="16" fill="#c98b4a"/>
+<path d="M226 288 q14 -10 28 0" stroke="#8a5a2b" stroke-width="3" fill="none"/>
+<g stroke="#7fd19e" stroke-width="6" fill="none" stroke-linecap="round">
+<path d="M240 280 C240 220 240 180 240 120"/>
+<path d="M240 240 C200 220 140 200 110 150"/>
+<path d="M240 230 C290 210 340 190 370 140"/>
+</g>
+<g fill="#7fd19e">
+<path d="M240 200 q-34 -6 -44 -30 q30 0 44 30z"/>
+<path d="M240 186 q34 -8 44 -32 q-30 0 -44 32z"/>
+<path d="M170 196 q-20 6 -36 -6 q18 -12 36 6z"/>
+<path d="M312 196 q20 4 34 -8 q-18 -10 -34 8z"/>
+</g>
+<g>
+<circle cx="110" cy="122" r="46" fill="#ffd23f"/>
+<path d="M84 104 h22 q6 0 6 6 v34 q-2 -6 -8 -6 h-20z M136 104 h-22 q-6 0 -6 6 v34 q2 -6 8 -6 h20z" fill="#fff" stroke="#17583a" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<g>
+<circle cx="240" cy="86" r="50" fill="#ff8a5c"/>
+<rect x="208" y="70" width="64" height="34" rx="17" fill="#fff" stroke="#17583a" stroke-width="3"/>
+<path d="M222 87 h12 M228 81 v12" stroke="#17583a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="252" cy="84" r="3.5" fill="#17583a"/><circle cx="260" cy="91" r="3.5" fill="#17583a"/>
+</g>
+<g>
+<circle cx="370" cy="112" r="46" fill="#7cc4ff"/>
+<rect x="344" y="104" width="52" height="30" fill="#fff" stroke="#17583a" stroke-width="3"/>
+<path d="M344 104 l6 -14 l50 0 l-6 14z" fill="#17583a"/>
+<path d="M356 90 l-6 14 M370 90 l-6 14 M384 90 l-6 14" stroke="#fff" stroke-width="3"/>
+</g>
+<g font-family="Zen Maru Gothic, sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">
+<text x="110" y="64">漫画・本</text><text x="240" y="24">ゲーム</text><text x="370" y="54">映画・アニメ</text>
+</g>
+</svg>
+</div>
+</header>
 
-<div class="filters">
-<fieldset id="f-stage"><legend>学年</legend></fieldset>
-<fieldset id="f-subj"><legend>教科</legend></fieldset>
-<fieldset id="f-kind"><legend>種類</legend></fieldset>
-<fieldset id="f-home"><legend>入手</legend></fieldset>
-<label class="sel">単元<select id="f-unit"></select></label>
-<p id="count" aria-live="polite"></p>
-</div>
+<main class="wrap">
+<ol class="howto">
+<li><b>1. 学年をえらぶ</b>小1・2から高校まで。お子さんの学年を押します。</li>
+<li><b>2. 作品を見る</b>テーマごとに、すぐ見られる作品やおすすめの学年がわかります。</li>
+<li><b>3. 話してみる</b>見たあとに「話してみよう」の問いで、親子で話すと単元につながります。</li>
+</ol>
+
+<section class="filters" aria-label="絞り込み">
+<div class="frow"><span>学年</span><div class="chips stage" id="f-stage"></div></div>
+<div class="frow"><span>教科</span><div class="chips" id="f-subj"></div></div>
+<div class="frow"><span>種類</span><div class="chips" id="f-kind"></div></div>
+<div class="frow"><span>見かた</span><div class="chips" id="f-home"></div></div>
+<div class="frow"><label for="f-unit"><span>単元</span></label><select id="f-unit"></select></div>
+<div class="countbar"><p id="count" aria-live="polite"></p><button type="button" id="reset">条件をもとに戻す</button></div>
+</section>
 
 <div id="list"></div>
 
-<section id="tangen" class="theme">
-<h2>単元から<wbr>探す</h2>
-<p class="note">単元名を押すと、その単元の作品だけを上に表示します。作品がない単元も、今後さがす候補として残しています。上の「学年」で選んだ学年の単元だけを表示します。</p>
-<table class="stack"><thead><tr><th scope="col">学年</th><th scope="col">単元</th><th scope="col">作品</th></tr></thead><tbody id="uidx"></tbody></table>
+<section id="tangen">
+<h2>単元から探す</h2>
+<p class="memo">単元名を押すと、その単元の作品だけを表示します。赤い「0作品」は、これから探す単元です。</p>
+<div id="uidx"></div>
 </section>
-
-<p class="note" id="amznote" style="margin-top:40px" hidden>Amazonのアソシエイトとして、興味のたねは適格販売により収入を得ています。このページの「Amazonで探す」はアソシエイトのリンクです。</p>
-<p class="note">確かめ方：配信はJustWatch（日本）の検索結果、ゲームの年齢区分は販売店とゲーム情報サイト、本と漫画は出版社と書店のページで確かめました。配信は月ごとに変わるので、見る前にアプリで検索してください。主な参照先：<a href="https://www.justwatch.com/jp">JustWatch</a>、<a href="https://www.konami.com/games/momotetsu/2/">桃太郎電鉄2 公式</a>、<a href="https://www.nintendo.co.jp/corporate/release/2021/210506.html">はじめてゲームプログラミング（任天堂）</a>、<a href="https://www.famitsu.com/news/202305/10302122.html">なつもん！（ファミ通）</a>、<a href="https://gamebiz.jp/news/391497">どら焼き屋さん物語（gamebiz）</a>、<a href="https://natalie.mu/comic/news/561320">科学漫画サバイバル（コミックナタリー）</a>、<a href="https://resemom.jp/release/prtimes/20260615/189587.html">ざんねんないきもの事典（リセマム）</a>、<a href="https://nlab.itmedia.co.jp/cont/articles/3391126/">実写映画はたらく細胞（ねとらぼ）</a>。</p>
 </main>
+
+<footer>
+<div class="wrap">
+<p>配信は2026年12月15日にJustWatch（日本）で確かめました。配信は月ごとに変わるので、見る前にアプリで検索してください。ゲームの年齢区分は販売店とゲーム情報サイト、本と漫画は出版社と書店のページで確かめています。「未確認」は、公式の年齢区分を確かめきれなかった項目です。</p>
+<p>「おすすめの学年」はこのサイトの目安で、公式の年齢表示ではありません。「注意」がある作品は、保護者の方が先に内容を確かめてください。</p>
+<p id="amznote" hidden>Amazonのアソシエイトとして、興味のたねは適格販売により収入を得ています。「Amazonで探す」はアソシエイトのリンクです。</p>
+<p>主な参照先：<a href="https://www.justwatch.com/jp">JustWatch</a>、<a href="https://www.konami.com/games/momotetsu/2/">桃太郎電鉄2 公式</a>、<a href="https://www.nintendo.co.jp/corporate/release/2021/210506.html">はじめてゲームプログラミング（任天堂）</a>、<a href="https://natalie.mu/comic/news/561320">科学漫画サバイバル（コミックナタリー）</a>、<a href="https://www.kadokawa.co.jp/product/322405000610/">角川まんが学習シリーズ 日本の歴史</a>、<a href="https://www.kodansha.co.jp/book/products/0000190130">あさきゆめみし 完全版（講談社）</a>。</p>
+</div>
+</footer>
 
 <script>
 {
-// Amazonアソシエイトのトラッキング ID（例 "xxxx-22"）。空なら普通のリンクになる。
 const AMZ_TAG="kyominotane-22";
-const amz=w=>{if(/free|school/.test(w.h)&&!/buy/.test(w.h))return "";const kw=(w.az||w.n).replace(/（[^）]*）|「|」/g," ").trim();return "https://www.amazon.co.jp/s?k="+encodeURIComponent(kw)+(AMZ_TAG?"&tag="+encodeURIComponent(AMZ_TAG):"")};
 const U=[
 ["e1-ikimono","小1・2","生活","生き物をそだてよう"],["e1-shokubutsu","小1・2","生活","花や野菜をそだてよう"],["e1-machi","小1・2","生活","町たんけん"],["e1-anzen","小1・2","生活","安全な登下校とマナー"],
 ["e1-hanashi","小1・2","国語","昔話・お話を楽しむ"],["e1-kazu","小1・2","算数","数・たし算・ひき算"],["e1-tokei","小1・2","算数","時計"],["e2-kuku","小1・2","算数","かけ算九九"],
@@ -198,50 +300,68 @@ const T=[
  {n:"SLAM DUNK（テレビアニメ、1993年）",u:["j-taiiku","h-taiiku"],k:"アニメ",h:"netflix",where:"Netflix。映画「THE FIRST SLAM DUNK」はAmazonレンタル",age:"未確認",g:"小5から一人で"},
  {n:"Nintendo Switch Sports",az:"Nintendo Switch Sports",u:["t34-ball","j-taiiku"],k:"ゲーム",h:"switch",where:"Switch",age:"CERO A",g:"小1から一人で",q:"いちばん体を動かしたスポーツは？"}]}
 ];
+
 const UM=Object.fromEntries(U.map(x=>[x[0],x]));
-const HL={netflix:"Netflix",prime:"プライム",switch:"Switch",free:"無料"};
+const STAGES=["小1・2","小3・4","小5・6","中学","高校"];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const kindGroup=k=>/ゲーム/.test(k)?"ゲーム":/漫画/.test(k)?"漫画":/本/.test(k)&&!/アニメ/.test(k)?"本":/ウェブ|番組|動画/.test(k)?"番組・動画":"アニメ・映画";
-const subjOf=s=>s.split("・");
-const F={stage:"すべて",subj:"すべて",kind:"すべて",home:"すべて",unit:""};
 const wu=(th,w)=>w.u||th.u;
-const uname=id=>{const x=UM[id];return x?x[1]+" "+x[2]+"「"+x[3]+"」":id};
-const opts={stage:["すべて","小1・2","小3・4","小5・6","中学","高校"],subj:["すべて","理科","社会","算数・数学","国語","英語","音楽・図工・体育"],kind:["すべて","漫画","本","ゲーム","アニメ・映画","番組・動画"],home:["すべて","すぐ見られる","Netflix","プライム","Switch","無料"]};
+const SUBJ={"理科":["理科","生活"],"社会":["社会","地歴","公民"],"算数・数学":["算数","数学"],"国語":["国語"],"英語":["外国語","英語"],"芸術・体育":["音楽","図工","美術","芸術","体育","保健体育"],"情報":["総合","技術","情報"]};
+const COLOR={"理科":"#2f8f5b","生活":"#2f8f5b","社会":"#c4621c","算数":"#2f6fd0","算数・数学":"#2f6fd0","国語":"#c0392b","外国語":"#7a52c7","音楽":"#0e8282","図工・美術":"#0e8282","体育":"#0e8282","総合・技術・情報":"#5a6472","生活・理科":"#2f8f5b","理科・社会":"#2f8f5b","社会・理科":"#c4621c","社会・公民":"#c4621c"};
+const kindGroup=k=>/ゲーム/.test(k)?"ゲーム":/漫画|本/.test(k)&&!/アニメ/.test(k)?"漫画・本":/ウェブ|番組|動画/.test(k)?"番組・動画":/アニメ|映画|映像|ドラマ/.test(k)?"アニメ・映画":"漫画・本";
+const ICON={"ゲーム":'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 10v5M4.5 12.5h5" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="11.5" r="1.3" fill="currentColor"/><circle cx="18.5" cy="14" r="1.3" fill="currentColor"/></svg>',
+"漫画・本":'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h7a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
+"アニメ・映画":'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="11" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9l2-5h16l-2 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 4l-2 5M15 4l-2 5" stroke="currentColor" stroke-width="2"/></svg>',
+"番組・動画":'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8v5l4-2.5z" fill="currentColor"/><path d="M8 21h8" stroke="currentColor" stroke-width="2"/></svg>'};
+const HL={netflix:"Netflix",prime:"プライム",switch:"Switch",free:"無料"};
+const amz=w=>{if(/free|school/.test(w.h)&&!/buy/.test(w.h))return "";const kw=(w.az||w.n).replace(/（[^）]*）|「|」/g," ").trim();return "https://www.amazon.co.jp/s?k="+encodeURIComponent(kw)+(AMZ_TAG?"&tag="+encodeURIComponent(AMZ_TAG):"")};
+const opts={stage:["すべて",...STAGES],subj:["すべて",...Object.keys(SUBJ)],kind:["すべて","漫画・本","ゲーム","アニメ・映画","番組・動画"],home:["すべて","すぐ見られる","Netflix","プライム","Switch","無料"]};
 const homeKeys={"Netflix":"netflix","プライム":"prime","Switch":"switch","無料":"free"};
+const F={stage:"すべて",subj:"すべて",kind:"すべて",home:"すべて",unit:""};
+let total=0;for(const th of T)total+=th.w.length;
+document.getElementById("s-w").textContent=total;document.getElementById("s-t").textContent=T.length;document.getElementById("s-u").textContent=U.length;
 function match(th,w){
  const us=wu(th,w).map(id=>UM[id]);
- if(F.stage!=="すべて"&&!us.some(x=>x[1]===F.stage))return false;
- if(F.subj!=="すべて"){const want={"理科":["理科","生活"],"社会":["社会","地歴","公民"],"算数・数学":["算数","数学"],"国語":["国語"],"英語":["外国語","英語"],"音楽・図工・体育":["音楽","図工","美術","芸術","体育","保健体育"]}[F.subj];if(!us.some(x=>want.includes(x[2])))return false}
- if(F.kind!=="すべて"){const g=kindGroup(w.k);const g2=/アニメ/.test(w.k)?"アニメ・映画":g;if(g!==F.kind&&g2!==F.kind&&!(F.kind==="本"&&/本/.test(w.k)))return false}
  if(F.unit&&!wu(th,w).includes(F.unit))return false;
+ if(F.stage!=="すべて"&&!us.some(x=>x[1]===F.stage))return false;
+ if(F.subj!=="すべて"&&!us.some(x=>SUBJ[F.subj].includes(x[2])))return false;
+ if(F.kind!=="すべて"&&kindGroup(w.k)!==F.kind&&!(F.kind==="漫画・本"&&/本|漫画/.test(w.k)))return false;
  if(F.home==="すぐ見られる"&&!/netflix|prime|switch|free/.test(w.h))return false;
  if(homeKeys[F.home]&&!w.h.split(" ").includes(homeKeys[F.home]))return false;
  return true}
+const card=(th,w)=>{const g=kindGroup(w.k);const badges=w.h.split(" ").filter(x=>HL[x]).map(x=>`<span class="badge b-${x}">${HL[x]}</span>`).join("");
+ const age=w.age==="未確認"?'<span class="unk">未確認</span>':esc(w.age);const a=amz(w);
+ const us=wu(th,w).filter(id=>F.stage==="すべて"||UM[id][1]===F.stage).map(id=>esc(UM[id][1]+" "+UM[id][3])).join("、");
+ return `<article class="card"><div class="top"><span class="kind">${ICON[g]}${esc(w.k)}</span>${badges}</div><h3>${esc(w.n)}</h3>
+ <dl><dt>入手</dt><dd>${esc(w.where)}</dd><dt>年齢区分</dt><dd>${age}</dd><dt>おすすめ</dt><dd>${esc(w.g)}</dd></dl>
+ ${w.warn?`<p class="warn"><b>注意</b>${esc(w.warn)}</p>`:""}${w.q?`<p class="talk"><b>話してみよう</b>${esc(w.q)}</p>`:""}
+ <p class="tags">単元：${us}</p>${a?`<a class="amz" href="${esc(a)}" rel="sponsored noopener" target="_blank">Amazonで探す</a>`:""}</article>`};
 function render(){
  let n=0,tn=0;
  const html=T.map(th=>{const ws=th.w.filter(w=>match(th,w));if(!ws.length)return"";tn++;n+=ws.length;
-  const rows=ws.map(w=>{const hk=w.h.split(" ").filter(x=>HL[x]).map(x=>`<span class="k home">${HL[x]}</span>`).join("");
-   const age=w.age==="未確認"?'<span class="k">未確認</span>':esc(w.age);
-   return `<tr><td><span class="name">${esc(w.n)}</span>${w.q?`<span class="q">話してみる：${esc(w.q)}</span>`:""}<span class="q">単元：${wu(th,w).map(id=>esc(UM[id][1]+" "+UM[id][3])).join("、")}</span></td><td>${esc(w.k)}<br>${hk}</td><td>${esc(w.where)}${amz(w)?`<br><a href="${esc(amz(w))}" rel="sponsored noopener" target="_blank">Amazonで探す</a>`:""}<br>年齢区分：${age}${w.warn?`<br><span class="k warn">注意</span>${esc(w.warn)}`:""}</td><td>${esc(w.g)}</td></tr>`}).join("");
-  return `<section class="theme"><p class="subj">${esc(th.s)}</p><h2>${th.t.split("|").map(esc).join("<wbr>")}</h2><p class="units">つながる単元：${[...new Set(th.w.flatMap(w=>wu(th,w)))].map(id=>esc(uname(id))).join("、")}</p>
-  <table class="stack"><thead><tr><th scope="col">作品</th><th scope="col">種類</th><th scope="col">入手と年齢区分</th><th scope="col">おすすめの学年</th></tr></thead><tbody>${rows}</tbody></table>${th.memo?`<p class="note">${esc(th.memo)}</p>`:""}</section>`}).join("");
- document.getElementById("list").innerHTML=html||'<p>この条件に合う作品はありません。</p>';
- document.getElementById("count").textContent=`${tn}テーマ、${n}作品を表示中`;
- if(window.renderIdx)renderIdx();
- for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i++;c.dataset.l=c.closest('table').rows[0].cells[i].textContent}
-}
-for(const key of Object.keys(opts)){
- const fs=document.getElementById("f-"+key);
- fs.insertAdjacentHTML("beforeend",opts[key].map(o=>`<button type="button" data-v="${esc(o)}" aria-pressed="${o==="すべて"}">${esc(o)}</button>`).join(""));
- fs.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;F[key]=b.dataset.v;for(const x of fs.querySelectorAll("button"))x.setAttribute("aria-pressed",x===b);render()});
+  const c=COLOR[th.s]||"#5a6472";const units=[...new Set(ws.flatMap(w=>wu(th,w)))].filter(id=>F.stage==="すべて"||UM[id][1]===F.stage);
+  const ul=units.map(id=>esc(UM[id][1]+" "+UM[id][2]+"「"+UM[id][3]+"」")).join("、");
+  return `<section class="theme" style="--c:${c}"><div class="thead"><span class="subj">${esc(th.s)}</span><h2>${th.t.split("|").map(esc).join("<wbr>")}</h2></div>
+  ${units.length>3?`<details class="units"><summary>つながる単元（${units.length}）</summary><p>${ul}</p></details>`:`<p class="units">つながる単元：${ul}</p>`}
+  <div class="cards">${ws.map(w=>card(th,w)).join("")}</div>${th.memo?`<p class="memo">${esc(th.memo)}</p>`:""}</section>`}).join("");
+ document.getElementById("list").innerHTML=html||'<p id="empty">この条件に合う作品はまだありません。条件を変えてみてください。</p>';
+ document.getElementById("count").textContent=`${tn}テーマ、${n}作品`;
+ for(const k of ["stage","subj","kind","home"])for(const b of document.querySelectorAll(`#f-${k} button`))b.setAttribute("aria-pressed",b.dataset.v===F[k]);
+ sel.value=F.unit;renderIdx()}
+function renderIdx(){
+ document.getElementById("uidx").innerHTML=STAGES.filter(s=>F.stage==="すべて"||s===F.stage).map(s=>{
+  const items=U.filter(x=>x[1]===s).map(x=>{let c=0;for(const th of T)for(const w of th.w)if(wu(th,w).includes(x[0]))c++;
+   return `<li><button type="button" class="ub" data-u="${x[0]}"><small>${esc(x[2])}</small>${esc(x[3])}</button><span class="n${c?"":" none"}">${c}作品</span></li>`}).join("");
+  return `<details class="stagebox"${F.stage!=="すべて"?" open":""}><summary>${esc(s)}</summary><ul class="ulist">${items}</ul></details>`}).join("")}
+for(const key of ["stage","subj","kind","home"]){
+ const box=document.getElementById("f-"+key);
+ box.innerHTML=opts[key].map(o=>`<button type="button" data-v="${esc(o)}" aria-pressed="false">${esc(o)}</button>`).join("");
+ box.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;F[key]=b.dataset.v;if(key==="stage")F.unit="";render()});
 }
 const sel=document.getElementById("f-unit");
-const grades=[...new Set(U.map(x=>x[1]))];
-sel.innerHTML='<option value="">すべての単元</option>'+grades.map(g=>`<optgroup label="${esc(g)}">${U.filter(x=>x[1]===g).map(x=>`<option value="${x[0]}">${esc(x[2]+"　"+x[3])}</option>`).join("")}</optgroup>`).join("");
+sel.innerHTML='<option value="">すべての単元</option>'+STAGES.map(g=>`<optgroup label="${esc(g)}">${U.filter(x=>x[1]===g).map(x=>`<option value="${x[0]}">${esc(x[2]+"　"+x[3])}</option>`).join("")}</optgroup>`).join("");
 sel.addEventListener("change",()=>{F.unit=sel.value;render()});
-window.renderIdx=()=>document.getElementById("uidx").innerHTML=U.filter(x=>F.stage==="すべて"||x[1]===F.stage).map(x=>{const ws=[];for(const th of T)for(const w of th.w)if(wu(th,w).includes(x[0]))ws.push(w.n);
- return `<tr><td>${esc(x[1])}</td><td><button type="button" class="ub" data-u="${x[0]}">${esc(x[2]+"　"+x[3])}</button></td><td>${ws.length?ws.map(esc).join("、"):'<span class="k">まだ作品なし</span>'}</td></tr>`}).join("");
-document.getElementById("uidx").addEventListener("click",e=>{const b=e.target.closest(".ub");if(!b)return;F.unit=b.dataset.u;sel.value=F.unit;render();document.querySelector(".filters").scrollIntoView({behavior:"smooth"})});
+document.getElementById("reset").addEventListener("click",()=>{Object.assign(F,{stage:"すべて",subj:"すべて",kind:"すべて",home:"すべて",unit:""});render()});
+document.getElementById("uidx").addEventListener("click",e=>{const b=e.target.closest(".ub");if(!b)return;F.unit=b.dataset.u;render();document.querySelector(".filters").scrollIntoView({behavior:"smooth"})});
 if(AMZ_TAG)document.getElementById("amznote").hidden=false;
 render();
 }
