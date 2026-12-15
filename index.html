@@ -113,6 +113,8 @@ legend { padding: 0; font-size: 14px; font-weight: 700; color: var(--sub); margi
 .row > li { flex: none; scroll-snap-align: start; display: flex; }
 .row.open { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); overflow: visible; }
 .row.open > li > .cover { inline-size: 100%; }
+.morebtn { display: none; }
+.row > li.over { display: none; }
 .memo { font-size: 13px; color: var(--sub); word-break: keep-all; }
 
 /* 表紙（種の袋の形） */
@@ -225,6 +227,8 @@ dialog::backdrop { background: rgb(30 42 35 / 55%); }
   .row { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); overflow: visible; max-inline-size: 1180px; margin-inline: auto; }
   .row > li > .cover { inline-size: 100%; }
   .spread { display: none; }
+  .morebtn { display: block; margin: 0 auto 8px; padding-inline: 22px; border: 1.5px solid var(--leaf); border-radius: 22px; background: var(--card); text-decoration: none; }
+  .morebtn:hover { background: var(--leaf); color: var(--card); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
@@ -1542,9 +1546,11 @@ function render() {
     return `<section class="shelf" aria-labelledby="th-${ti}"><div class="shelf-head wrap"><span class="subj">${esc(th.s)}</span>`
       + `<h2 id="th-${ti}">${wb(th.t)}</h2><span class="cnt">${ws.length}作品</span></div><div class="shelf-sub wrap">${units}${spread}</div>`
       + `<ul class="row" id="row-${ti}">${ws.map(([w, wi]) => cover(ti, wi, w)).join("")}</ul>`
+      + `<div class="wrap"><button type="button" class="textbtn morebtn" aria-expanded="false" aria-controls="row-${ti}" hidden>もっと見る</button></div>`
       + `${th.memo ? `<p class="memo wrap">${wb(th.mb || th.memo)}</p>` : ""}</section>`;
   }).join("");
   list.innerHTML = html || '<p id="empty" class="wrap">この条件に合う作品は、まだありません。<button type="button" class="textbtn" data-reset>絞り込みをやめる</button></p>';
+  clampRows();
   let scope;
   if (F.unit) { const u = UM[F.unit]; scope = `${u[1]} ${u[2]}「${u[3]}」`; }
   else scope = (F.stage === "すべて" ? "小1から高校まで" : F.stage) + (F.subj === "すべて" ? "の単元" : `の${F.subj}の単元`);
@@ -1642,6 +1648,24 @@ document.getElementById("uidx").addEventListener("click", (e) => {
   if (b) pickUnit(b.dataset.u, true);
 });
 
+// パソコン幅では、棚を2段までにして「もっと見る」で残りを出す
+const wide = matchMedia("(min-width: 900px)");
+function clampRow(btn) {
+  const row = document.getElementById(btn.getAttribute("aria-controls"));
+  const items = [...row.children];
+  const full = btn.getAttribute("aria-expanded") === "true";
+  const cols = wide.matches ? getComputedStyle(row).gridTemplateColumns.split(" ").length : Infinity;
+  let lim = cols * 2;
+  if (items.length - lim <= 2) lim = items.length; // 残りが1〜2作品なら全部出す
+  items.forEach((li, i) => li.classList.toggle("over", !full && i >= lim));
+  btn.hidden = items.length <= lim;
+  btn.textContent = full ? "たたむ" : `もっと見る（あと${items.length - lim}作品）`;
+}
+function clampRows() { list.querySelectorAll(".morebtn").forEach(clampRow); }
+wide.addEventListener("change", clampRows);
+let rz;
+addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(clampRows, 150); });
+
 // 棚：表紙を押すと小窓、「ならべる」で折り返し、左右キーで隣の表紙へ
 list.addEventListener("click", (e) => {
   if (e.target.closest("[data-reset]")) { resetFilters(); return; }
@@ -1652,6 +1676,14 @@ list.addEventListener("click", (e) => {
     row.classList.toggle("open", open);
     sp.setAttribute("aria-expanded", String(open));
     sp.textContent = open ? "横1列にもどす" : `全${row.children.length}作品をならべる`;
+    return;
+  }
+  const mb = e.target.closest(".morebtn");
+  if (mb) {
+    const full = mb.getAttribute("aria-expanded") !== "true";
+    mb.setAttribute("aria-expanded", String(full));
+    clampRow(mb);
+    if (!full) mb.closest(".shelf").scrollIntoView({ block: "start" });
     return;
   }
   const c = e.target.closest(".cover");
