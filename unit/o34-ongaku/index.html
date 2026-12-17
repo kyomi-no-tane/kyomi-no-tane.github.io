@@ -37,6 +37,7 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; }
 .w { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; display: grid; gap: 4px; align-content: start; font-size: .9375rem; }
 .k-game { --c: #2f5f9e; } .k-manga { --c: #a8521a; } .k-book { --c: #3f7d3a; } .k-film { --c: #6b4a9a; } .k-tv { --c: #1f7d7a; }
 .w h3 { font-size: 1.0625rem; }
+.w h3 a { color: var(--ink); text-decoration-color: var(--line); }
 .w p { word-break: keep-all; overflow-wrap: anywhere; }
 .meta { color: var(--sub); font-size: .875rem; }
 .kd { font-weight: 700; color: #fff; background: var(--c, var(--leaf)); border-radius: 4px; padding: 1px 8px; margin-inline-end: .6em; }
@@ -50,7 +51,8 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; }
 .chips a:hover { border-color: var(--leaf); }
 .rel p { margin-block-end: 8px; max-inline-size: 42em; }
 footer { margin-block-start: 48px; border-block-start: 1px solid var(--line); padding-block: 20px 40px; font-size: .875rem; color: var(--sub); }
-footer p { margin-block-end: 6px; }
+footer p { margin-block-end: 6px; word-break: keep-all; overflow-wrap: anywhere; }
+footer a { display: inline-block; }
 @media (min-width: 720px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } h1 { font-size: 1.9rem; } }
 @media (min-width: 1000px) { .works { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 </style>
@@ -63,7 +65,7 @@ footer p { margin-block-end: 6px; }
 <p class="lead">小3・4の音楽で習う「歌と楽器」に興味を持つ入口になりそうな作品です。<a href="/?unit=o34-ongaku">トップページで種類や見られる所を絞り込む</a></p><section class="kg"><h2>漫画<span class="n">1作品</span></h2>
 <ul class="works">
 <li class="w k-manga">
-<h3>ピアノの<wbr>森<wbr>（漫画）</h3>
+<h3><a href="/work/piano-no-mori/">ピアノの<wbr>森<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（講談社、<wbr>ヤングマガジンアッパーズ→モーニング、<wbr>全26巻）</p>
 <p class="q"><span class="lb">話してみよう</span>ショパンの<wbr>曲を<wbr>1つ<wbr>聞いてみよう</p>
@@ -73,13 +75,13 @@ footer p { margin-block-end: 6px; }
 <section class="kg"><h2>アニメ・映画・ドラマ<span class="n">6作品</span></h2>
 <ul class="works">
 <li class="w k-film">
-<h3>映画ドラえもん の<wbr>び太の<wbr>地球交響楽<wbr>（2024年）</h3>
+<h3><a href="/work/eiga-dora-emon-nobi-ta-no-chikyuu-koukyo/">映画ドラえもん の<wbr>び太の<wbr>地球交響楽<wbr>（2024年）</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小1から一人で</span></p>
 <p><span class="lb">見られる所</span>Netflix、<wbr>Amazonでは<wbr>見つから<wbr>ず<wbr>（未確認）</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%98%A0%E7%94%BB%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%20%E3%81%AE%E3%81%B3%E5%A4%AA%E3%81%AE%E5%9C%B0%E7%90%83%E4%BA%A4%E9%9F%BF%E6%A5%BD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>リメンバー・ミー</h3>
+<h3><a href="/work/rimenbaa-mii/">リメンバー・ミー</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>ディズニー／ピクサー 2017年<wbr>（ディズニープラスほか）</p>
 <p class="warn"><span class="lb">注意</span>死者の<wbr>国が<wbr>舞台で、<wbr>ガイコツや<wbr>少し<wbr>こわい<wbr>場面が<wbr>ある</p>
@@ -87,28 +89,28 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%AA%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%83%BB%E3%83%9F%E3%83%BC%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>ファンタジア</h3>
+<h3><a href="/work/fantajia/">ファンタジア</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小1から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>ディズニー、<wbr>1940年<wbr>（Disney+）</p>
 <p class="q"><span class="lb">話してみよう</span>「魔法使いの<wbr>弟子」の<wbr>曲、<wbr>どの<wbr>楽器が<wbr>箒を<wbr>表している？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%82%A2%20%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>サウンド・オブ・ミュージック</h3>
+<h3><a href="/work/saundo-obu-myuujikku/">サウンド・オブ・ミュージック</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>20世紀フォックス、<wbr>1965年</p>
 <p class="q"><span class="lb">話してみよう</span>「ドレミの<wbr>歌」、<wbr>英語の<wbr>歌詞では<wbr>何にたとえてる？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>ピアノの<wbr>森<wbr>（アニメ）</h3>
+<h3><a href="/work/piano-no-mori/">ピアノの<wbr>森<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>配信は<wbr>時期で<wbr>変わります。<wbr>テレビアニメ<wbr>（2018年、<wbr>NHK総合）</p>
 <p class="q"><span class="lb">話してみよう</span>ショパンの<wbr>曲を<wbr>1つ<wbr>聞いてみよう</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%94%E3%82%A2%E3%83%8E%E3%81%AE%E6%A3%AE%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>ピアノの<wbr>森<wbr>（アニメ映画）</h3>
+<h3><a href="/work/piano-no-mori/">ピアノの<wbr>森<wbr>（アニメ映画）</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>配信は<wbr>時期で<wbr>変わります。<wbr>アニメ映画<wbr>（2007年）</p>
 <p class="q"><span class="lb">話してみよう</span>ショパンの<wbr>曲を<wbr>1つ<wbr>聞いてみよう</p>
@@ -118,35 +120,35 @@ footer p { margin-block-end: 6px; }
 <section class="kg"><h2>本・小説<span class="n">5作品</span></h2>
 <ul class="works">
 <li class="w k-book">
-<h3>楽しい<wbr>オーケストラ図鑑</h3>
+<h3><a href="/work/tanoshii-ookesutora-zukan/">楽しい<wbr>オーケストラ図鑑</a></h3>
 <p class="meta"><span class="kd">本</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>東京フィルハーモニー交響楽団監修の<wbr>図鑑</p>
 <p class="q"><span class="lb">話してみよう</span>同じ<wbr>曲でも、<wbr>楽器が<wbr>かわると<wbr>感じ方は<wbr>どうかわる？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%A5%BD%E3%81%97%E3%81%84%E3%82%AA%E3%83%BC%E3%82%B1%E3%82%B9%E3%83%88%E3%83%A9%E5%9B%B3%E9%91%91&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>セロ弾きの<wbr>ゴーシュ</h3>
+<h3><a href="/work/sero-hiki-no-gooshu/">セロ弾きの<wbr>ゴーシュ</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>宮沢賢治の<wbr>童話<wbr>（各社文庫・全集）<wbr>／1982年アニメ映画<wbr>（高畑勲監督・オープロダクション）</p>
 <p class="q"><span class="lb">話してみよう</span>動物たちとの<wbr>夜の<wbr>練習で<wbr>ゴーシュの<wbr>チェロは<wbr>どう<wbr>変わった？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%BB%E3%83%AD%E5%BC%BE%E3%81%8D%E3%81%AE%E3%82%B4%E3%83%BC%E3%82%B7%E3%83%A5%20%E5%AE%AE%E6%B2%A2%E8%B3%A2%E6%B2%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>白鳥の<wbr>トランペット</h3>
+<h3><a href="/work/hakuchou-no-toranpetto/">白鳥の<wbr>トランペット</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>E.B.ホワイト<wbr>（福音館書店）</p>
 <p class="q"><span class="lb">話してみよう</span>声が<wbr>出ない<wbr>白鳥は<wbr>トランペットで<wbr>何を<wbr>伝えようとした？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%99%BD%E9%B3%A5%E3%81%AE%E3%83%88%E3%83%A9%E3%83%B3%E3%83%9A%E3%83%83%E3%83%88%20E.B.%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>天才コオロギニューヨークへ</h3>
+<h3><a href="/work/tensai-kooroginyuuyooku-he/">天才コオロギニューヨークへ</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>ジョージ・セルデン<wbr>（あすなろ<wbr>書房）、<wbr>原題 The Cricket in Times Square</p>
 <p class="q"><span class="lb">話してみよう</span>虫の<wbr>鳴き声と<wbr>楽器の<wbr>音、<wbr>似ている<wbr>ところは<wbr>あるかな？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%A9%E6%89%8D%E3%82%B3%E3%82%AA%E3%83%AD%E3%82%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A8%E3%83%BC%E3%82%AF%E3%81%B8%20%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%BB%E3%82%BB%E3%83%AB%E3%83%87%E3%83%B3&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>ピアノはともだち 奇跡の<wbr>ピアニスト辻井伸行の<wbr>秘密</h3>
+<h3><a href="/work/piano-hatomodachi-kiseki-no-pianisuto-ts/">ピアノはともだち 奇跡の<wbr>ピアニスト辻井伸行の<wbr>秘密</a></h3>
 <p class="meta"><span class="kd">本</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>講談社、<wbr>こうやまのりお</p>
 <p class="q"><span class="lb">話してみよう</span>目で<wbr>楽譜を<wbr>見ずに、<wbr>どうやって<wbr>曲を<wbr>覚えるのだろう？</p>
@@ -156,7 +158,7 @@ footer p { margin-block-end: 6px; }
 <section class="kg"><h2>ゲーム<span class="n">6作品</span></h2>
 <ul class="works">
 <li class="w k-game">
-<h3>太鼓の<wbr>達人 ドンダフルフェスティバル</h3>
+<h3><a href="/work/taiko-no-tatsujin-dondafurufesuteibaru/">太鼓の<wbr>達人 ドンダフルフェスティバル</a></h3>
 <p class="meta"><span class="kd">ゲーム</span> <span>おすすめ：小1から一人で</span></p>
 <p><span class="lb">遊べる所</span>Nintendo Switch 2022年<wbr>（バンダイナムコ、<wbr>CERO A）</p>
 <p><span class="lb">年齢区分</span>CERO A</p>
@@ -164,7 +166,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%AA%E9%BC%93%E3%81%AE%E9%81%94%E4%BA%BA%20%E3%83%89%E3%83%B3%E3%83%80%E3%83%95%E3%83%AB%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-game">
-<h3>リズム天国 ミラクルスターズ</h3>
+<h3><a href="/work/rizumu-tengoku-mirakurusutaazu/">リズム天国 ミラクルスターズ</a></h3>
 <p class="meta"><span class="kd">ゲーム</span> <span>おすすめ：小1から一人で</span></p>
 <p><span class="lb">遊べる所</span>Nintendo Switch<wbr>（任天堂、<wbr>2026年）</p>
 <p><span class="lb">年齢区分</span>CERO A</p>
@@ -172,7 +174,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%AA%E3%82%BA%E3%83%A0%E5%A4%A9%E5%9B%BD%20%E3%83%9F%E3%83%A9%E3%82%AF%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-game">
-<h3>太鼓の<wbr>達人 Nintendo Switchば<wbr>～じょん!</h3>
+<h3><a href="/work/taiko-no-tatsujin-nintendo-switch-ba-jon/">太鼓の<wbr>達人 Nintendo Switchば<wbr>～じょん!</a></h3>
 <p class="meta"><span class="kd">ゲーム</span> <span>おすすめ：小1から一人で</span></p>
 <p><span class="lb">遊べる所</span>Nintendo Switch<wbr>（バンダイナムコ、<wbr>2018年）</p>
 <p><span class="lb">年齢区分</span>CERO A</p>
@@ -180,21 +182,21 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%AA%E9%BC%93%E3%81%AE%E9%81%94%E4%BA%BA%20Nintendo%20Switch%E3%81%B0%EF%BD%9E%E3%81%98%E3%82%87%E3%82%93%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-game">
-<h3>大合奏!バンドブラザーズ</h3>
+<h3><a href="/work/dai-gassou-bandoburazaazu/">大合奏!バンドブラザーズ</a></h3>
 <p class="meta"><span class="kd">ゲーム</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">遊べる所</span>ニンテンドーDS、<wbr>任天堂、<wbr>2004年</p>
 <p class="q"><span class="lb">話してみよう</span>合奏で<wbr>自分の<wbr>パートだけ<wbr>聴くと、<wbr>曲は<wbr>どう<wbr>聴こえる？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%A7%E5%90%88%E5%A5%8F%21%E3%83%90%E3%83%B3%E3%83%89%E3%83%96%E3%83%A9%E3%82%B6%E3%83%BC%E3%82%BA&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-game">
-<h3>Wii Music</h3>
+<h3><a href="/work/wii-music/">Wii Music</a></h3>
 <p class="meta"><span class="kd">ゲーム</span> <span>おすすめ：小1から親と</span></p>
 <p><span class="lb">遊べる所</span>Wii、<wbr>任天堂、<wbr>2008年</p>
 <p class="q"><span class="lb">話してみよう</span>楽器の<wbr>構え方を<wbr>変えると、<wbr>音の<wbr>出し方は<wbr>どう<wbr>変わる？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=Wii%20Music&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-game">
-<h3>パラッパラッパー</h3>
+<h3><a href="/work/parapparappaa/">パラッパラッパー</a></h3>
 <p class="meta"><span class="kd">ゲーム</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">遊べる所</span>PlayStation、<wbr>ソニー・コンピュータエンタテインメント、<wbr>1996年<wbr>（PS4リマスター版あり）</p>
 <p class="q"><span class="lb">話してみよう</span>リズムに<wbr>乗るって、<wbr>どんな<wbr>感じの<wbr>ことだろう？</p>
@@ -204,22 +206,22 @@ footer p { margin-block-end: 6px; }
 <section class="kg"><h2>番組・動画<span class="n">3作品</span></h2>
 <ul class="works">
 <li class="w k-tv">
-<h3>NHK for School<wbr>「おんが<wbr>く<wbr>ブラボー」</h3>
+<h3><a href="/work/nhk-for-school-ongaku-buraboo/">NHK for School<wbr>「おんが<wbr>く<wbr>ブラボー」</a></h3>
 <p class="meta"><span class="kd">番組</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">見られる所</span>NHK Eテレ、<wbr>NHK for School<wbr>（無料）</p>
 <p><span class="lb">年齢区分</span>学校向け</p>
 </li>
 <li class="w k-tv">
-<h3>ムジカ・ピッコリーノ</h3>
+<h3><a href="/work/mujika-pikkoriino/">ムジカ・ピッコリーノ</a></h3>
 <p class="meta"><span class="kd">番組</span> <span>おすすめ：小1から一人で</span></p>
-<p><span class="lb">見られる所</span>NHK Eテレ 2013年〜</p>
+<p><span class="lb">見られる所</span>NHK Eテレ 2013〜2023年</p>
 <p class="q"><span class="lb">話してみよう</span>きょう<wbr>聞いた<wbr>楽器は、<wbr>どうやって<wbr>音を<wbr>出していた？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%A0%E3%82%B8%E3%82%AB%E3%83%BB%E3%83%94%E3%83%83%E3%82%B3%E3%83%AA%E3%83%BC%E3%83%8E%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-tv">
-<h3>ハッチポッチステーション</h3>
+<h3><a href="/work/hatchipotchisuteeshon/">ハッチポッチステーション</a></h3>
 <p class="meta"><span class="kd">番組</span> <span>おすすめ：小1から親と</span></p>
-<p><span class="lb">見られる所</span>1996〜2005年、<wbr>NHK教育テレビ</p>
+<p><span class="lb">見られる所</span>1995〜2005年、<wbr>NHK教育テレビ</p>
 <p class="q"><span class="lb">話してみよう</span>童謡と<wbr>ロックの<wbr>曲を<wbr>まぜると、<wbr>どんな<wbr>感じに<wbr>なる？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%8F%E3%83%83%E3%83%81%E3%83%9D%E3%83%83%E3%83%81%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
@@ -227,7 +229,7 @@ footer p { margin-block-end: 6px; }
 </main>
 <footer><div class="wrap">
 <p><a href="/">トップページ</a>　<a href="/list/">テーマと学年から探す</a>　<a href="/about/">このサイトについて</a></p>
-<p>配信の状況は時期で変わります。見る前にアプリで確かめてください。</p>
+<p>配信の状況は時期で変わります。<wbr>見る前に<wbr>アプリで<wbr>確かめてください。</p>
 <p class="amznote">Amazonのアソシエイトとして、興味のたねは適格販売により収入を得ています。「Amazonで探す」はアソシエイトのリンクです。</p>
 </div></footer>
 </body>

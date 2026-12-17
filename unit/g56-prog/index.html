@@ -37,6 +37,7 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; }
 .w { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; display: grid; gap: 4px; align-content: start; font-size: .9375rem; }
 .k-game { --c: #2f5f9e; } .k-manga { --c: #a8521a; } .k-book { --c: #3f7d3a; } .k-film { --c: #6b4a9a; } .k-tv { --c: #1f7d7a; }
 .w h3 { font-size: 1.0625rem; }
+.w h3 a { color: var(--ink); text-decoration-color: var(--line); }
 .w p { word-break: keep-all; overflow-wrap: anywhere; }
 .meta { color: var(--sub); font-size: .875rem; }
 .kd { font-weight: 700; color: #fff; background: var(--c, var(--leaf)); border-radius: 4px; padding: 1px 8px; margin-inline-end: .6em; }
@@ -50,7 +51,8 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; }
 .chips a:hover { border-color: var(--leaf); }
 .rel p { margin-block-end: 8px; max-inline-size: 42em; }
 footer { margin-block-start: 48px; border-block-start: 1px solid var(--line); padding-block: 20px 40px; font-size: .875rem; color: var(--sub); }
-footer p { margin-block-end: 6px; }
+footer p { margin-block-end: 6px; word-break: keep-all; overflow-wrap: anywhere; }
+footer a { display: inline-block; }
 @media (min-width: 720px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } h1 { font-size: 1.9rem; } }
 @media (min-width: 1000px) { .works { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 </style>
@@ -63,21 +65,21 @@ footer p { margin-block-end: 6px; }
 <p class="lead">小5・6の総合で習う「プログラミング・情報」に興味を持つ入口になりそうな作品です。<a href="/?unit=g56-prog">トップページで種類や見られる所を絞り込む</a></p><section class="kg"><h2>漫画<span class="n">26作品</span></h2>
 <ul class="works">
 <li class="w k-manga">
-<h3>キテレツ大百科<wbr>（漫画）</h3>
+<h3><a href="/work/kiteretsu-daihyakka/">キテレツ大百科<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小1から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（家の<wbr>光協会、<wbr>こどもの<wbr>光、<wbr>全3巻）。<wbr>作：藤子不二雄</p>
 <p class="q"><span class="lb">話してみよう</span>からくりロボットは<wbr>どんな<wbr>しくみで<wbr>動く？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%86%E3%83%AC%E3%83%84%E5%A4%A7%E7%99%BE%E7%A7%91%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>発明対決 ヒラメキ勝負! 2<wbr>（雨の<wbr>日の<wbr>発明）</h3>
+<h3><a href="/work/hatsumei-taiketsu-hirameki-shoubu-2-ame/">発明対決 ヒラメキ勝負! 2<wbr>（雨の<wbr>日の<wbr>発明）</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>かが<wbr>くる<wbr>BOOK 発明対決シリーズ、<wbr>2014年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>雨の<wbr>日に<wbr>困る<wbr>ことを、<wbr>発明で<wbr>どう<wbr>解決する？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%99%BA%E6%98%8E%E5%AF%BE%E6%B1%BA%20%E3%83%92%E3%83%A9%E3%83%A1%E3%82%AD%E5%8B%9D%E8%B2%A0%21%202&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>わたしは<wbr>真悟</h3>
+<h3><a href="/work/watashiha-shingo/">わたしは<wbr>真悟</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から一人で</span></p>
 <p><span class="lb">読める所</span>小学館<wbr>（ビッグコミックスピリッツ）、<wbr>楳図かず<wbr>お</p>
 <p class="warn"><span class="lb">注意</span>こわい<wbr>場面が<wbr>ある<wbr>（楳図かず<wbr>お）</p>
@@ -85,14 +87,14 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AF%E7%9C%9F%E6%82%9F%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>NEW GAME!</h3>
+<h3><a href="/work/new-game/">NEW GAME!</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から一人で</span></p>
 <p><span class="lb">読める所</span>芳文社<wbr>（まんが<wbr>タイムきらら）、<wbr>全13巻、<wbr>得能正太郎、<wbr>2016年アニメ化</p>
 <p class="q"><span class="lb">話してみよう</span>ゲーム1本を<wbr>作るのに、<wbr>どんな<wbr>仕事の<wbr>人が<wbr>要る？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=NEW%20GAME%21%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>ドラゴンクエストへの<wbr>道</h3>
+<h3><a href="/work/doragonkuesuto-heno-michi/">ドラゴンクエストへの<wbr>道</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>エニックス<wbr>（1990年）、<wbr>ドラゴンクエスト誕生の<wbr>実話</p>
 <p class="warn"><span class="lb">注意</span>絶版。<wbr>中古か<wbr>図書館で</p>
@@ -100,7 +102,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%81%B8%E3%81%AE%E9%81%93%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>16bitセンセーション</h3>
+<h3><a href="/work/16bit-senseeshon/">16bitセンセーション</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>KADOKAWA、<wbr>みつみ美里・甘露樹ほか</p>
 <p class="warn"><span class="lb">注意</span>1990年代の<wbr>美少女ゲーム業界が<wbr>舞台で、<wbr>大人向けゲームの<wbr>話題が<wbr>出る</p>
@@ -108,7 +110,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=16bit%E3%82%BB%E3%83%B3%E3%82%BB%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>ハイスコアガール<wbr>（漫画）</h3>
+<h3><a href="/work/haisukoagaaru/">ハイスコアガール<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>スクウェア・エニックス<wbr>「月刊ビッグガンガン」、<wbr>押切蓮介、<wbr>全10巻</p>
 <p class="warn"><span class="lb">注意</span>けんかや<wbr>乱暴な<wbr>描写が<wbr>少し<wbr>ある</p>
@@ -116,35 +118,35 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%8F%E3%82%A4%E3%82%B9%E3%82%B3%E3%82%A2%E3%82%AC%E3%83%BC%E3%83%AB%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>ゲームセンターあらし<wbr>（漫画）</h3>
+<h3><a href="/work/geemusentaa-arashi/">ゲームセンターあらし<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>小学館<wbr>「月刊コロコロコミック」、<wbr>すが<wbr>や<wbr>みつる</p>
 <p class="q"><span class="lb">話してみよう</span>ゲームの<wbr>得点やしくみは、<wbr>どうやって<wbr>決められている？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%82%E3%82%89%E3%81%97%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>ファミコンロッキー</h3>
+<h3><a href="/work/famikonrokkii/">ファミコンロッキー</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>小学館<wbr>「月刊コロコロコミック」、<wbr>あさいもと<wbr>ゆき</p>
 <p class="q"><span class="lb">話してみよう</span>ゲームの<wbr>裏ワザは、<wbr>なぜ<wbr>プログラムの<wbr>中に<wbr>あるの？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3%E3%83%AD%E3%83%83%E3%82%AD%E3%83%BC%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>ぼくらの<wbr>よあけ<wbr>（漫画）</h3>
+<h3><a href="/work/bokuranoyoake/">ぼくらの<wbr>よあけ<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>講談社<wbr>「月刊アフタヌーン」、<wbr>今井哲也、<wbr>全2巻</p>
 <p class="q"><span class="lb">話してみよう</span>人の<wbr>言葉を<wbr>話すロボットは、<wbr>どうやって<wbr>気持ちを<wbr>考える？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%BC%E3%81%8F%E3%82%89%E3%81%AE%E3%82%88%E3%81%82%E3%81%91%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>鉄腕アトム</h3>
+<h3><a href="/work/tetsuwan-atomu/">鉄腕アトム</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>光文社<wbr>「少年」、<wbr>手塚治虫</p>
 <p class="q"><span class="lb">話してみよう</span>心を<wbr>持つロボットが<wbr>できたら、<wbr>人間と<wbr>同じ<wbr>権利は<wbr>いる？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%89%84%E8%85%95%E3%82%A2%E3%83%88%E3%83%A0%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>鉄人28号</h3>
+<h3><a href="/work/tetsujin-28-gou/">鉄人28号</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>光文社<wbr>「少年」、<wbr>横山光輝</p>
 <p class="warn"><span class="lb">注意</span>ロボットどうしの<wbr>戦いの<wbr>場面が<wbr>多い</p>
@@ -152,28 +154,28 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%89%84%E4%BA%BA28%E5%8F%B7%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>ドラえもん</h3>
+<h3><a href="/work/dora-emon/">ドラえもん</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小1から一人で</span></p>
 <p><span class="lb">読める所</span>小学館<wbr>「小学○年生」<wbr>「コロコロコミック」<wbr>ほか、<wbr>藤子・F・<wbr>不二雄、<wbr>全45巻</p>
 <p class="q"><span class="lb">話してみよう</span>ひみつ道具の<wbr>中で、<wbr>本当に<wbr>作れそうな<wbr>ものは<wbr>どれ？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>カラクリ オデット</h3>
+<h3><a href="/work/karakuri-odetto/">カラクリ オデット</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>白泉社<wbr>「花と<wbr>ゆめ」、<wbr>鈴木ジュリエッタ、<wbr>全6巻</p>
 <p class="q"><span class="lb">話してみよう</span>アンドロイドが<wbr>人間らしくなるには、<wbr>何を<wbr>学べばいい？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%A9%E3%82%AF%E3%83%AA%20%E3%82%AA%E3%83%87%E3%83%83%E3%83%88%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>21エモン<wbr>（漫画）</h3>
+<h3><a href="/work/21-emon/">21エモン<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>小学館<wbr>「週刊少年サンデー」、<wbr>藤子・F・<wbr>不二雄</p>
 <p class="q"><span class="lb">話してみよう</span>いも<wbr>ほり用ロボット・ゴンスケは、<wbr>なぜ<wbr>思い通りに<wbr>動かない？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=21%E3%82%A8%E3%83%A2%E3%83%B3%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>メダロット</h3>
+<h3><a href="/work/medarotto/">メダロット</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>講談社<wbr>「コミックボンボン」、<wbr>ほる<wbr>まりん</p>
 <p class="warn"><span class="lb">注意</span>ロボットどうしの<wbr>対戦の<wbr>場面が<wbr>ある</p>
@@ -181,7 +183,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%A1%E3%83%80%E3%83%AD%E3%83%83%E3%83%88%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>ジャイアントロボ</h3>
+<h3><a href="/work/jaiantorobo/">ジャイアントロボ</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>秋田書店<wbr>「週刊少年サンデー」<wbr>掲載、<wbr>横山光輝</p>
 <p class="warn"><span class="lb">注意</span>戦いの<wbr>場面が<wbr>多い</p>
@@ -189,14 +191,14 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%B8%E3%83%A3%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%83%AD%E3%83%9C%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>大東京トイボックス<wbr>（漫画）</h3>
+<h3><a href="/work/daitoukyou-toibokkusu/">大東京トイボックス<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：高校から</span></p>
 <p><span class="lb">読める所</span>幻冬舎コミックス<wbr>「コミックバーズ」、<wbr>うめ、<wbr>全10巻<wbr>（マンガ大賞ノミネート）</p>
 <p class="q"><span class="lb">話してみよう</span>ゲームを<wbr>作る<wbr>会社では、<wbr>どんな<wbr>人が<wbr>働いている？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%A7%E6%9D%B1%E4%BA%AC%E3%83%88%E3%82%A4%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>PLUTO<wbr>（漫画）</h3>
+<h3><a href="/work/pluto/">PLUTO<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から親と一緒に</span></p>
 <p><span class="lb">読める所</span>本<wbr>（小学館、<wbr>ビッグコミックオリジナル、<wbr>全8巻）。<wbr>作：浦沢直樹×手塚治虫</p>
 <p class="warn"><span class="lb">注意</span>殺人事件・戦争の<wbr>描写が<wbr>ある</p>
@@ -204,49 +206,49 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=PLUTO%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>アトム ザ・ビギニング<wbr>（漫画）</h3>
+<h3><a href="/work/atomu-za-biginingu/">アトム ザ・ビギニング<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（ヒーローズ、<wbr>月刊ヒーローズ、<wbr>既刊27巻）。<wbr>作：手塚治虫<wbr>（原案）、<wbr>ゆう<wbr>きまさみ、<wbr>カサハラテツロー</p>
 <p class="q"><span class="lb">話してみよう</span>ロボットが<wbr>自分で<wbr>判断するには、<wbr>何が<wbr>必要？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%88%E3%83%A0%20%E3%82%B6%E3%83%BB%E3%83%93%E3%82%AE%E3%83%8B%E3%83%B3%E3%82%B0%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>ロボット世界の<wbr>サバイバル</h3>
+<h3><a href="/work/robotto-sekai-no-sabaibaru/">ロボット世界の<wbr>サバイバル</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>科学漫画サバイバル、<wbr>2012年、<wbr>全3巻）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>ロボットは、<wbr>どうやって<wbr>動いているの？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E4%B8%96%E7%95%8C%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>AIの<wbr>サバイバル</h3>
+<h3><a href="/work/ai-no-sabaibaru/">AIの<wbr>サバイバル</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>科学漫画サバイバル、<wbr>2018年、<wbr>全2巻）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>AIは、<wbr>どうやって<wbr>考えているの？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=AI%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>AIロボット世界の<wbr>サバイバル</h3>
+<h3><a href="/work/ai-robotto-sekai-no-sabaibaru/">AIロボット世界の<wbr>サバイバル</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>科学漫画サバイバル、<wbr>2025年、<wbr>全2巻）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>AIロボットと<wbr>人は、<wbr>どうやってくらしていく？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=AI%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E4%B8%96%E7%95%8C%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>つかめ!理科ダマン 11 みんなが<wbr>ロボットに<wbr>夢中!編</h3>
+<h3><a href="/work/tsukame-rika-daman-11-minnaga-robotto-ni/">つかめ!理科ダマン 11 みんなが<wbr>ロボットに<wbr>夢中!編</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（マガジンハウス、<wbr>シン・テフン作・ナ・スンフン絵、<wbr>2026年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>自分なら<wbr>どんな<wbr>ロボットを<wbr>作りたい？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%A4%E3%81%8B%E3%82%81%21%E7%90%86%E7%A7%91%E3%83%80%E3%83%9E%E3%83%B3%2011&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>つかめ!理科ダマン 12 最強ロボット決戦!編</h3>
+<h3><a href="/work/tsukame-rika-daman-12-saikyou-robotto-ke/">つかめ!理科ダマン 12 最強ロボット決戦!編</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（マガジンハウス、<wbr>シン・テフン作・ナ・スンフン絵、<wbr>2026年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>強い<wbr>ロボットには、<wbr>どんな<wbr>しくみが<wbr>必要？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%A4%E3%81%8B%E3%82%81%21%E7%90%86%E7%A7%91%E3%83%80%E3%83%9E%E3%83%B3%2012&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>実験キング 実験対決シーズン2 2<wbr>（SNSと<wbr>メタバース）</h3>
+<h3><a href="/work/jikken-kingu-jikken-taiketsu-shiizun-2-2/">実験キング 実験対決シーズン2 2<wbr>（SNSと<wbr>メタバース）</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>かが<wbr>くる<wbr>BOOK 実験対決シリーズ、<wbr>2025年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>SNSを<wbr>使う<wbr>とき、<wbr>気を<wbr>つける<wbr>ことは？</p>
@@ -256,35 +258,35 @@ footer p { margin-block-end: 6px; }
 <section class="kg"><h2>アニメ・映画・ドラマ<span class="n">18作品</span></h2>
 <ul class="works">
 <li class="w k-film">
-<h3>キテレツ大百科<wbr>（アニメ）</h3>
+<h3><a href="/work/kiteretsu-daihyakka/">キテレツ大百科<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：小1から一人で</span></p>
 <p><span class="lb">見られる所</span>フジテレビ<wbr>（1988〜1996年）、<wbr>原作 藤子・F・<wbr>不二雄</p>
 <p class="q"><span class="lb">話してみよう</span>からくりロボットは<wbr>どんな<wbr>しくみで<wbr>動く？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%86%E3%83%AC%E3%83%84%E5%A4%A7%E7%99%BE%E7%A7%91%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>キテレツ<wbr>（ドラマ）</h3>
+<h3><a href="/work/kiteretsu/">キテレツ<wbr>（ドラマ）</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：小1から一人で</span></p>
 <p><span class="lb">見られる所</span>配信は<wbr>時期で<wbr>変わります。<wbr>テレビドラマ<wbr>（2002年、<wbr>NHK教育テレビジョン）</p>
 <p class="q"><span class="lb">話してみよう</span>からくりロボットは<wbr>どんな<wbr>しくみで<wbr>動く？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%86%E3%83%AC%E3%83%84%E5%A4%A7%E7%99%BE%E7%A7%91%20%E3%83%89%E3%83%A9%E3%83%9E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>ミッチェル家と<wbr>マシンの<wbr>反乱</h3>
+<h3><a href="/work/mitchieru-ie-to-mashin-no-hanran/">ミッチェル家と<wbr>マシンの<wbr>反乱</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小3から親と一緒に</span></p>
 <p><span class="lb">見られる所</span>Netflix。<wbr>Netflix<wbr>（ソニー・ピクチャーズ アニメーション、<wbr>2021年）</p>
 <p class="q"><span class="lb">話してみよう</span>スマホの<wbr>AIが<wbr>命令を<wbr>聞かなくなったら、<wbr>どう<wbr>止める？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%83%E3%83%81%E3%82%A7%E3%83%AB%E5%AE%B6%E3%81%A8%E3%83%9E%E3%82%B7%E3%83%B3%E3%81%AE%E5%8F%8D%E4%B9%B1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>アイの<wbr>歌声を<wbr>聴かせて</h3>
+<h3><a href="/work/ai-no-utagoe-wo-kika-sete/">アイの<wbr>歌声を<wbr>聴かせて</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>アニメ映画<wbr>（吉浦康裕監督、<wbr>J.C.STAFF、<wbr>2021年）</p>
 <p class="q"><span class="lb">話してみよう</span>AIの<wbr>「しあわせに<wbr>する」と<wbr>いう<wbr>命令は、<wbr>どう<wbr>決めればいい？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%A2%E3%82%A4%E3%81%AE%E6%AD%8C%E5%A3%B0%E3%82%92%E8%81%B4%E3%81%8B%E3%81%9B%E3%81%A6%20Blu-ray&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>ベイマックス</h3>
+<h3><a href="/work/beimakkusu/">ベイマックス</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>ディズニー映画<wbr>（2014年）</p>
 <p class="warn"><span class="lb">注意</span>戦いの<wbr>場面や<wbr>兄の<wbr>死が<wbr>ある</p>
@@ -292,7 +294,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%99%E3%82%A4%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>電脳コイル</h3>
+<h3><a href="/work/dennou-koiru/">電脳コイル</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>NHK教育<wbr>（マッドハウス、<wbr>2007年、<wbr>全26話）</p>
 <p class="warn"><span class="lb">注意</span>後半は<wbr>やや<wbr>怖い<wbr>場面が<wbr>ある</p>
@@ -300,7 +302,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%9B%BB%E8%84%B3%E3%82%B3%E3%82%A4%E3%83%AB%20Blu-ray&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>野生の<wbr>島の<wbr>ロズ</h3>
+<h3><a href="/work/yasei-no-shima-no-rozu/">野生の<wbr>島の<wbr>ロズ</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小1から親と一緒に</span></p>
 <p><span class="lb">見られる所</span>Netflix、<wbr>Amazonプライム。<wbr>ドリームワークス映画<wbr>（2024年、<wbr>原作ピーター・<wbr>ブラウン『野生の<wbr>ロボット』）。<wbr>日本題は<wbr>『野生の<wbr>島の<wbr>ロズ』</p>
 <p class="warn"><span class="lb">注意</span>動物が<wbr>食べられる<wbr>・死ぬ<wbr>場面が<wbr>ある</p>
@@ -308,7 +310,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%87%8E%E7%94%9F%E3%81%AE%E5%B3%B6%E3%81%AE%E3%83%AD%E3%82%BA%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>PLUTO<wbr>（アニメ）</h3>
+<h3><a href="/work/pluto/">PLUTO<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から親と一緒に</span></p>
 <p><span class="lb">見られる所</span>Netflix。<wbr>Netflix独占配信<wbr>（2023年）、<wbr>原作 浦沢直樹×手塚治虫</p>
 <p class="warn"><span class="lb">注意</span>殺人事件・戦争の<wbr>描写が<wbr>ある</p>
@@ -316,21 +318,21 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=PLUTO%20%E3%82%A2%E3%83%8B%E3%83%A1%20Netflix&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>ROBOTICS;NOTES<wbr>（アニメ）</h3>
+<h3><a href="/work/robotics-notes/">ROBOTICS;NOTES<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>フジテレビ ノイタミナ<wbr>（2012年）、<wbr>原作 5pb.<wbr>（ゲーム）</p>
 <p class="q"><span class="lb">話してみよう</span>巨大ロボットを<wbr>作るには、<wbr>どんな<wbr>技術が<wbr>要る？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=ROBOTICS%3BNOTES%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>アトム ザ・ビギニング<wbr>（アニメ）</h3>
+<h3><a href="/work/atomu-za-biginingu/">アトム ザ・ビギニング<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>Amazonプライム。<wbr>Amazonプライム見放題、<wbr>NHK総合<wbr>（2017年）</p>
 <p class="q"><span class="lb">話してみよう</span>ロボットが<wbr>自分で<wbr>判断するには、<wbr>何が<wbr>必要？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%88%E3%83%A0%20%E3%82%B6%E3%83%BB%E3%83%93%E3%82%AE%E3%83%8B%E3%83%B3%E3%82%B0%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>16bitセンセーション ANOTHER LAYER<wbr>（アニメ）</h3>
+<h3><a href="/work/16bit-senseeshon-another-layer/">16bitセンセーション ANOTHER LAYER<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>配信は<wbr>時期で<wbr>変わります。<wbr>テレビアニメ<wbr>（2023年、<wbr>TOKYO MXほか）</p>
 <p class="warn"><span class="lb">注意</span>1990年代の<wbr>美少女ゲーム業界が<wbr>舞台で、<wbr>大人向けゲームの<wbr>話題が<wbr>出る</p>
@@ -338,7 +340,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=16bit%E3%82%BB%E3%83%B3%E3%82%BB%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>ハイスコアガール<wbr>（アニメ）</h3>
+<h3><a href="/work/haisukoagaaru/">ハイスコアガール<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>Netflix。<wbr>テレビアニメ<wbr>（2018年、<wbr>TOKYO MXほか）</p>
 <p class="warn"><span class="lb">注意</span>けんかや<wbr>乱暴な<wbr>描写が<wbr>少し<wbr>ある</p>
@@ -346,42 +348,42 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%8F%E3%82%A4%E3%82%B9%E3%82%B3%E3%82%A2%E3%82%AC%E3%83%BC%E3%83%AB%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>ゲームセンターあらし<wbr>（アニメ）</h3>
+<h3><a href="/work/geemusentaa-arashi/">ゲームセンターあらし<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">見られる所</span>配信は<wbr>時期で<wbr>変わります。<wbr>テレビアニメ<wbr>（1982年、<wbr>日本テレビ）</p>
 <p class="q"><span class="lb">話してみよう</span>ゲームの<wbr>得点やしくみは、<wbr>どうやって<wbr>決められている？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%82%E3%82%89%E3%81%97%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>ぼくらの<wbr>よあけ<wbr>（アニメ映画）</h3>
+<h3><a href="/work/bokuranoyoake/">ぼくらの<wbr>よあけ<wbr>（アニメ映画）</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>アニメ映画<wbr>（2022年）</p>
 <p class="q"><span class="lb">話してみよう</span>人の<wbr>言葉を<wbr>話すロボットは、<wbr>どうやって<wbr>気持ちを<wbr>考える？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%BC%E3%81%8F%E3%82%89%E3%81%AE%E3%82%88%E3%81%82%E3%81%91%20%E6%98%A0%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>21エモン<wbr>（アニメ）</h3>
+<h3><a href="/work/21-emon/">21エモン<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>テレビアニメ<wbr>（1991年、<wbr>テレビ朝日系列）</p>
 <p class="q"><span class="lb">話してみよう</span>いも<wbr>ほり用ロボット・ゴンスケは、<wbr>なぜ<wbr>思い通りに<wbr>動かない？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=21%E3%82%A8%E3%83%A2%E3%83%B3%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>大東京トイボックス<wbr>（ドラマ）</h3>
+<h3><a href="/work/daitoukyou-toibokkusu/">大東京トイボックス<wbr>（ドラマ）</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：高校から</span></p>
 <p><span class="lb">見られる所</span>配信は<wbr>時期で<wbr>変わります。<wbr>テレビドラマ<wbr>（2014年、<wbr>テレビ東京系列）</p>
 <p class="q"><span class="lb">話してみよう</span>ゲームを<wbr>作る<wbr>会社では、<wbr>どんな<wbr>人が<wbr>働いている？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%A7%E6%9D%B1%E4%BA%AC%E3%83%88%E3%82%A4%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%20%E3%83%89%E3%83%A9%E3%83%9E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>デジモンアドベンチャー ぼくらの<wbr>ウォーゲーム!</h3>
+<h3><a href="/work/dejimon-adobenchaa-bokurano-uoogeemu/">デジモンアドベンチャー ぼくらの<wbr>ウォーゲーム!</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>2000年東映アニメーション。<wbr>細田守監督。<wbr>約40分</p>
 <p class="q"><span class="lb">話してみよう</span>ネットの<wbr>中の<wbr>ウイルスは、<wbr>どうやって<wbr>世界に<wbr>広がる？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%BC%E3%81%8F%E3%82%89%E3%81%AE%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>シュガー・ラッシュ:オンライン</h3>
+<h3><a href="/work/shugaa-rasshu-onrain/">シュガー・ラッシュ:オンライン</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>2018年ディズニー・アニメーション映画。<wbr>リッチ・ムーア、<wbr>フィル・ジョンストン監督</p>
 <p class="q"><span class="lb">話してみよう</span>インターネットの<wbr>中には、<wbr>どんな<wbr>しくみが<wbr>あった？</p>
@@ -391,63 +393,63 @@ footer p { margin-block-end: 6px; }
 <section class="kg"><h2>本・小説<span class="n">9作品</span></h2>
 <ul class="works">
 <li class="w k-book">
-<h3>夏への<wbr>扉</h3>
+<h3><a href="/work/natsu-heno-tobira/">夏への<wbr>扉</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>早川書房<wbr>（ハヤカワ文庫SF）、<wbr>ロバート・A・ハインライン作</p>
 <p class="q"><span class="lb">話してみよう</span>家事を<wbr>楽に<wbr>する<wbr>発明、<wbr>きみなら<wbr>何を<wbr>つくる？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%8F%E3%81%B8%E3%81%AE%E6%89%89%20%E3%83%8F%E3%82%A4%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>われは<wbr>ロボット</h3>
+<h3><a href="/work/wareha-robotto/">われは<wbr>ロボット</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>アイザック・アシモフ作、<wbr>小尾芙佐訳。<wbr>早川書房<wbr>（ハヤカワ文庫SF）。<wbr>短編集</p>
 <p class="q"><span class="lb">話してみよう</span>ロボット三原則どうしが<wbr>ぶつかったら、<wbr>どう<wbr>動く？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%8F%E3%82%8C%E3%81%AF%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%20%E3%82%A2%E3%82%B7%E3%83%A2%E3%83%95&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>パスワードシリーズ</h3>
+<h3><a href="/work/pasuwaadoshiriizu/">パスワードシリーズ</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>松原秀行作、<wbr>梶山直美絵。<wbr>講談社青い<wbr>鳥文庫。<wbr>『パスワードは、<wbr>ひ・み・つ』ほか<wbr>多数</p>
 <p class="q"><span class="lb">話してみよう</span>パソコン通信の<wbr>暗号や<wbr>パズル、<wbr>自分なら<wbr>どう<wbr>解く？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%20%E6%9D%BE%E5%8E%9F%E7%A7%80%E8%A1%8C%20%E9%9D%92%E3%81%84%E9%B3%A5%E6%96%87%E5%BA%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>ボッコちゃん</h3>
+<h3><a href="/work/bokko-chan/">ボッコちゃん</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>星新一作。<wbr>新潮社<wbr>（新潮文庫）。<wbr>ショートショート集</p>
 <p class="q"><span class="lb">話してみよう</span>決まった<wbr>答えしか<wbr>返さない<wbr>ロボットは、<wbr>人の<wbr>役に<wbr>立つ？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%9C%E3%83%83%E3%82%B3%E3%81%A1%E3%82%83%E3%82%93%20%E6%98%9F%E6%96%B0%E4%B8%80&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>二銭銅貨</h3>
+<h3><a href="/work/ni-sen-douka/">二銭銅貨</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>江戸川乱歩作。<wbr>創元推理文庫・春陽文庫などの<wbr>短編集に<wbr>所収</p>
 <p class="q"><span class="lb">話してみよう</span>点字のように、<wbr>文字を<wbr>「ある・ない」の<wbr>組で<wbr>表せる？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%BA%8C%E9%8A%AD%E9%8A%85%E8%B2%A8%20%E6%B1%9F%E6%88%B8%E5%B7%9D%E4%B9%B1%E6%AD%A9&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>怪盗レッド</h3>
+<h3><a href="/work/kaitou-reddo/">怪盗レッド</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>秋木真作、<wbr>しゅー絵。<wbr>KADOKAWA<wbr>（角川つばさ文庫）。<wbr>シリーズ</p>
 <p class="q"><span class="lb">話してみよう</span>ハッキングが<wbr>得意な<wbr>ケイ、<wbr>その<wbr>力を<wbr>何に<wbr>使うべき？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%80%AA%E7%9B%97%E3%83%AC%E3%83%83%E3%83%89%20%E7%A7%8B%E6%9C%A8%E7%9C%9F&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>アルゴリズム図鑑</h3>
+<h3><a href="/work/arugorizumu-zukan/">アルゴリズム図鑑</a></h3>
 <p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>石田保輝・宮崎修一著。<wbr>翔泳社</p>
 <p class="q"><span class="lb">話してみよう</span>並べかえの<wbr>やり方で、<wbr>いちばん<wbr>速いのは<wbr>どれ？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%AB%E3%82%B4%E3%83%AA%E3%82%BA%E3%83%A0%E5%9B%B3%E9%91%91%20%E7%BF%94%E6%B3%B3%E7%A4%BE&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>小学生から<wbr>はじめる<wbr>わく<wbr>わく<wbr>プログラミング</h3>
+<h3><a href="/work/shougakusei-karahajimeruwakuwaku-purogur/">小学生から<wbr>はじめる<wbr>わく<wbr>わく<wbr>プログラミング</a></h3>
 <p class="meta"><span class="kd">本</span> <span>おすすめ：小3から親と</span></p>
 <p><span class="lb">読める所</span>阿部和広著。<wbr>日経BP。<wbr>Scratchの<wbr>入門書。<wbr>続編あり</p>
 <p class="q"><span class="lb">話してみよう</span>ねこを<wbr>思いどおりに<wbr>動かす<wbr>命令は、<wbr>どう<wbr>並べる？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%81%8B%E3%82%89%E3%81%AF%E3%81%98%E3%82%81%E3%82%8B%E3%82%8F%E3%81%8F%E3%82%8F%E3%81%8F%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>10才から<wbr>はじめる<wbr>ゲーム<wbr>プログラミング図鑑</h3>
+<h3><a href="/work/10-sai-karahajimeru-geemupuroguramingu-z/">10才から<wbr>はじめる<wbr>ゲーム<wbr>プログラミング図鑑</a></h3>
 <p class="meta"><span class="kd">本</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>キャロル・ヴォーダマンほか<wbr>著、<wbr>山崎正浩訳。<wbr>創元社。<wbr>Scratch・Python</p>
 <p class="q"><span class="lb">話してみよう</span>ゲームの<wbr>ルールを<wbr>命令に<wbr>直すと、<wbr>どうなる？</p>
@@ -457,7 +459,7 @@ footer p { margin-block-end: 6px; }
 <section class="kg"><h2>ゲーム<span class="n">3作品</span></h2>
 <ul class="works">
 <li class="w k-game">
-<h3>プチコン4 SmileBASIC</h3>
+<h3><a href="/work/puchikon-4-smilebasic/">プチコン4 SmileBASIC</a></h3>
 <p class="meta"><span class="kd">ゲーム</span> <span>おすすめ：小5から親と一緒に</span></p>
 <p><span class="lb">遊べる所</span>Nintendo Switch<wbr>（スマイルブーム）</p>
 <p><span class="lb">年齢区分</span>教育・データベース</p>
@@ -465,7 +467,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%97%E3%83%81%E3%82%B3%E3%83%B34%20SmileBASIC%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-game">
-<h3>スーパーマリオメーカー 2</h3>
+<h3><a href="/work/suupaamariomeekaa-2/">スーパーマリオメーカー 2</a></h3>
 <p class="meta"><span class="kd">ゲーム</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">遊べる所</span>Nintendo Switch<wbr>（任天堂、<wbr>2019年）</p>
 <p><span class="lb">年齢区分</span>CERO A</p>
@@ -473,7 +475,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%9E%E3%83%AA%E3%82%AA%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC2%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-game">
-<h3>RPGツクール</h3>
+<h3><a href="/work/rpg-tsukuuru/">RPGツクール</a></h3>
 <p class="meta"><span class="kd">ゲーム</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">遊べる所</span>アスキー<wbr>（の<wbr>ちKADOKAWA）。<wbr>PC・家庭用機。<wbr>最新作『RPGツクールMZ』<wbr>（PC）など</p>
 <p class="q"><span class="lb">話してみよう</span>イベントの<wbr>「もし〜なら」は、<wbr>どう<wbr>組み立てる？</p>
@@ -483,25 +485,25 @@ footer p { margin-block-end: 6px; }
 <section class="kg"><h2>番組・動画<span class="n">4作品</span></h2>
 <ul class="works">
 <li class="w k-tv">
-<h3>NHK for School<wbr>「Why!?<wbr>プログラミング」</h3>
+<h3><a href="/work/nhk-for-school-why-puroguramingu/">NHK for School<wbr>「Why!?<wbr>プログラミング」</a></h3>
 <p class="meta"><span class="kd">番組</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">見られる所</span>NHK Eテレ、<wbr>NHK for School<wbr>（無料）</p>
 <p><span class="lb">年齢区分</span>学校向け</p>
 </li>
 <li class="w k-tv">
-<h3>NHK for School<wbr>「テキシコー」</h3>
+<h3><a href="/work/nhk-for-school-tekishikoo/">NHK for School<wbr>「テキシコー」</a></h3>
 <p class="meta"><span class="kd">番組</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">見られる所</span>NHK Eテレ、<wbr>NHK for School<wbr>（無料）</p>
 <p><span class="lb">年齢区分</span>学校向け</p>
 </li>
 <li class="w k-tv">
-<h3>NHK for School<wbr>「アッ!と<wbr>メディア〜@media〜」</h3>
+<h3><a href="/work/nhk-for-school-atsu-to-media-media/">NHK for School<wbr>「アッ!と<wbr>メディア〜@media〜」</a></h3>
 <p class="meta"><span class="kd">番組</span> <span>おすすめ：小4から一人で</span></p>
 <p><span class="lb">見られる所</span>NHK Eテレ、<wbr>NHK for School<wbr>（無料）</p>
 <p><span class="lb">年齢区分</span>学校向け</p>
 </li>
 <li class="w k-tv">
-<h3>NHK for School<wbr>「しまった<wbr>!〜情報活用スキルアップ〜」</h3>
+<h3><a href="/work/nhk-for-school-shimatta-jouhou-katsuyou/">NHK for School<wbr>「しまった<wbr>!〜情報活用スキルアップ〜」</a></h3>
 <p class="meta"><span class="kd">番組</span> <span>おすすめ：小4から一人で</span></p>
 <p><span class="lb">見られる所</span>NHK Eテレ、<wbr>NHK for School<wbr>（無料）</p>
 <p><span class="lb">年齢区分</span>学校向け</p>
@@ -510,7 +512,7 @@ footer p { margin-block-end: 6px; }
 </main>
 <footer><div class="wrap">
 <p><a href="/">トップページ</a>　<a href="/list/">テーマと学年から探す</a>　<a href="/about/">このサイトについて</a></p>
-<p>配信の状況は時期で変わります。見る前にアプリで確かめてください。</p>
+<p>配信の状況は時期で変わります。<wbr>見る前に<wbr>アプリで<wbr>確かめてください。</p>
 <p class="amznote">Amazonのアソシエイトとして、興味のたねは適格販売により収入を得ています。「Amazonで探す」はアソシエイトのリンクです。</p>
 </div></footer>
 </body>

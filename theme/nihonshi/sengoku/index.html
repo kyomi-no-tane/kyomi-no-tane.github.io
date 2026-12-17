@@ -37,6 +37,7 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; }
 .w { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; display: grid; gap: 4px; align-content: start; font-size: .9375rem; }
 .k-game { --c: #2f5f9e; } .k-manga { --c: #a8521a; } .k-book { --c: #3f7d3a; } .k-film { --c: #6b4a9a; } .k-tv { --c: #1f7d7a; }
 .w h3 { font-size: 1.0625rem; }
+.w h3 a { color: var(--ink); text-decoration-color: var(--line); }
 .w p { word-break: keep-all; overflow-wrap: anywhere; }
 .meta { color: var(--sub); font-size: .875rem; }
 .kd { font-weight: 700; color: #fff; background: var(--c, var(--leaf)); border-radius: 4px; padding: 1px 8px; margin-inline-end: .6em; }
@@ -50,7 +51,8 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; }
 .chips a:hover { border-color: var(--leaf); }
 .rel p { margin-block-end: 8px; max-inline-size: 42em; }
 footer { margin-block-start: 48px; border-block-start: 1px solid var(--line); padding-block: 20px 40px; font-size: .875rem; color: var(--sub); }
-footer p { margin-block-end: 6px; }
+footer p { margin-block-end: 6px; word-break: keep-all; overflow-wrap: anywhere; }
+footer a { display: inline-block; }
 @media (min-width: 720px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } h1 { font-size: 1.9rem; } }
 @media (min-width: 1000px) { .works { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 </style>
@@ -63,20 +65,20 @@ footer p { margin-block-end: 6px; }
 <p class="lead">「日本の歴史」のテーマのうち、「戦国」につながる作品です。</p><section class="kg"><h2>漫画<span class="n">32作品</span></h2>
 <ul class="works">
 <li class="w k-manga">
-<h3>へうげもの<wbr>（漫画）</h3>
+<h3><a href="/work/heugemono/">へうげもの<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：高校から</span></p>
 <p><span class="lb">読める所</span>本<wbr>（講談社、<wbr>モーニング、<wbr>全25巻）。<wbr>戦国〜安土桃山の<wbr>茶の<wbr>湯と<wbr>焼き物</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%B8%E3%81%86%E3%81%92%E3%82%82%E3%81%AE&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>センゴク</h3>
+<h3><a href="/work/sengoku/">センゴク</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：高校から</span></p>
 <p><span class="lb">読める所</span>本<wbr>（講談社、<wbr>週刊ヤングマガジン、<wbr>全15巻）。<wbr>戦国時代</p>
 <p class="warn"><span class="lb">注意</span>戦場の<wbr>残酷な<wbr>描写が<wbr>ある</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%BB%E3%83%B3%E3%82%B4%E3%82%AF&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>信長協奏曲<wbr>（漫画）</h3>
+<h3><a href="/work/nobunaga-kyousoukyoku/">信長協奏曲<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>小学館 ゲッサン、<wbr>石井あゆみ<wbr>（アニメ・フジテレビドラマ・映画化）</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>場面あり</p>
@@ -84,7 +86,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%BF%A1%E9%95%B7%E5%8D%94%E5%A5%8F%E6%9B%B2%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>信長の<wbr>シェフ</h3>
+<h3><a href="/work/nobunaga-no-shiefu/">信長の<wbr>シェフ</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>芳文社 週刊漫画TIMES、<wbr>梶川卓郎、<wbr>全37巻<wbr>（テレビ朝日で<wbr>ドラマ化）</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>場面あり</p>
@@ -92,7 +94,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%BF%A1%E9%95%B7%E3%81%AE%E3%82%B7%E3%82%A7%E3%83%95%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>信長の<wbr>忍び<wbr>（漫画）</h3>
+<h3><a href="/work/nobunaga-no-shinobi/">信長の<wbr>忍び<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>白泉社 ヤングアニマル連載、<wbr>重野な<wbr>おき。<wbr>TVアニメ化あり</p>
 <p class="warn"><span class="lb">注意</span>戦の<wbr>場面は<wbr>あるが<wbr>ギャグ4コマで<wbr>描写は<wbr>軽め</p>
@@ -100,14 +102,14 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%BF%A1%E9%95%B7%E3%81%AE%E5%BF%8D%E3%81%B3%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>雪花の<wbr>虎</h3>
+<h3><a href="/work/sekka-no-tora/">雪花の<wbr>虎</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>小学館、<wbr>東村アキコ<wbr>（全10巻）</p>
 <p class="q"><span class="lb">話してみよう</span>上杉謙信が<wbr>女性だったと<wbr>いう<wbr>説、<wbr>何が<wbr>根拠かな？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%9B%AA%E8%8A%B1%E3%81%AE%E8%99%8E%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>信長を<wbr>殺した<wbr>男〜本能寺の<wbr>変 431年目の<wbr>真実〜</h3>
+<h3><a href="/work/nobunaga-wo-koroshi-ta-otoko-honnouji-no/">信長を<wbr>殺した<wbr>男〜本能寺の<wbr>変 431年目の<wbr>真実〜</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>秋田書店、<wbr>原案 明智憲三郎・漫画 藤堂裕</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>流血描写あり</p>
@@ -115,7 +117,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%BF%A1%E9%95%B7%E3%82%92%E6%AE%BA%E3%81%97%E3%81%9F%E7%94%B7%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>花の<wbr>慶次 -雲のかなたに<wbr>-</h3>
+<h3><a href="/work/hana-no-keiji-kumo-nokanatani/">花の<wbr>慶次 -雲のかなたに<wbr>-</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>集英社<wbr>「週刊少年ジャンプ」、<wbr>原哲夫・隆慶一郎原作、<wbr>全18巻</p>
 <p class="warn"><span class="lb">注意</span>合戦・斬り合いの<wbr>場面が<wbr>多い</p>
@@ -123,7 +125,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E8%8A%B1%E3%81%AE%E6%85%B6%E6%AC%A1%20-%E9%9B%B2%E3%81%AE%E3%81%8B%E3%81%AA%E3%81%9F%E3%81%AB-%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>バガボンド</h3>
+<h3><a href="/work/bagabondo/">バガボンド</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>講談社<wbr>「モーニング」、<wbr>井上雄彦、<wbr>既刊37巻<wbr>（休載中）</p>
 <p class="warn"><span class="lb">注意</span>斬り合いの<wbr>流血場面が<wbr>多い</p>
@@ -131,7 +133,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%90%E3%82%AC%E3%83%9C%E3%83%B3%E3%83%89%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>群青戦記 グンジョーセンキ</h3>
+<h3><a href="/work/gunjou-senki-gunjoosenki/">群青戦記 グンジョーセンキ</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>集英社<wbr>「週刊ヤングジャンプ」、<wbr>笠原真樹、<wbr>全17巻</p>
 <p class="warn"><span class="lb">注意</span>戦闘で<wbr>人が<wbr>死ぬ<wbr>場面が<wbr>多い</p>
@@ -139,14 +141,14 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%BE%A4%E9%9D%92%E6%88%A6%E8%A8%98%20%E3%82%B0%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%AD%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>殿と<wbr>いっしょ<wbr>（漫画）</h3>
+<h3><a href="/work/dono-toissho/">殿と<wbr>いっしょ<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>メディアファクトリー<wbr>「月刊コミックフラッパー」、<wbr>大羽快</p>
 <p class="q"><span class="lb">話してみよう</span>戦国武将の<wbr>性格は、<wbr>どんな<wbr>記録から<wbr>分かるのだろう？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%AE%BF%E3%81%A8%E3%81%84%E3%81%A3%E3%81%97%E3%82%87%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>いくさの<wbr>子 -織田三郎信長伝-</h3>
+<h3><a href="/work/ikusano-ko-oda-saburou-nobunaga-den/">いくさの<wbr>子 -織田三郎信長伝-</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>コアミックス<wbr>「月刊コミックゼノン」、<wbr>原哲夫作画・北原星望原作</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>場面が<wbr>多い</p>
@@ -154,14 +156,14 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%84%E3%81%8F%E3%81%95%E3%81%AE%E5%AD%90%20-%E7%B9%94%E7%94%B0%E4%B8%89%E9%83%8E%E4%BF%A1%E9%95%B7%E4%BC%9D-%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>イシュタルの<wbr>娘〜小野於通伝〜</h3>
+<h3><a href="/work/ishutaru-no-musume-ono-o-toori-den/">イシュタルの<wbr>娘〜小野於通伝〜</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>講談社<wbr>「BE・LOVE」、<wbr>大和和紀、<wbr>全16巻</p>
 <p class="q"><span class="lb">話してみよう</span>戦国から<wbr>江戸へ、<wbr>女性の<wbr>生き方は<wbr>どう<wbr>変わったの？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%A4%E3%82%B7%E3%83%A5%E3%82%BF%E3%83%AB%E3%81%AE%E5%A8%98%E3%80%9C%E5%B0%8F%E9%87%8E%E6%96%BC%E9%80%9A%E4%BC%9D%E3%80%9C%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>アシガール<wbr>（漫画）</h3>
+<h3><a href="/work/ashigaaru/">アシガール<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>集英社<wbr>「ココハナ」、<wbr>森本梢子</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>場面が<wbr>ある</p>
@@ -169,7 +171,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%A2%E3%82%B7%E3%82%AC%E3%83%BC%E3%83%AB%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>修羅の<wbr>刻<wbr>（漫画）</h3>
+<h3><a href="/work/shura-no-koku/">修羅の<wbr>刻<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>講談社<wbr>「月刊少年マガジン」、<wbr>川原正敏</p>
 <p class="warn"><span class="lb">注意</span>格闘・斬り合いの<wbr>場面が<wbr>多い</p>
@@ -177,7 +179,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%BF%AE%E7%BE%85%E3%81%AE%E5%88%BB%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>義風堂々<wbr>!! 直江兼続 -前田慶次月語り-</h3>
+<h3><a href="/work/gi-kaze-doudou-naoe-kanetsugu-maeda-keij/">義風堂々<wbr>!! 直江兼続 -前田慶次月語り-</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>新潮社<wbr>「週刊コミックバンチ」、<wbr>原哲夫・堀江信彦原作、<wbr>武村勇治作画</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>場面が<wbr>多い</p>
@@ -185,7 +187,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%BE%A9%E9%A2%A8%E5%A0%82%E3%80%85%21%21%20%E7%9B%B4%E6%B1%9F%E5%85%BC%E7%B6%9A%20-%E5%89%8D%E7%94%B0%E6%85%B6%E6%AC%A1%E6%9C%88%E8%AA%9E%E3%82%8A-%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>戦国八咫烏</h3>
+<h3><a href="/work/sengoku-yatagarasu/">戦国八咫烏</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>小学館<wbr>「週刊少年サンデー」、<wbr>小林裕和</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>場面が<wbr>多い</p>
@@ -193,105 +195,105 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%88%A6%E5%9B%BD%E5%85%AB%E5%92%AB%E7%83%8F%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>織田シナモン信長<wbr>（漫画）</h3>
+<h3><a href="/work/oda-shinamon-nobunaga/">織田シナモン信長<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>徳間書店→コアミックス<wbr>「月刊コミックゼノン」、<wbr>目黒川うな</p>
 <p class="q"><span class="lb">話してみよう</span>犬に<wbr>なった<wbr>武将たちの<wbr>性格は、<wbr>史実の<wbr>どこから<wbr>きているの？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%B9%94%E7%94%B0%E3%82%B7%E3%83%8A%E3%83%A2%E3%83%B3%E4%BF%A1%E9%95%B7%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>戦国時代へ<wbr>タイムワープ</h3>
+<h3><a href="/work/sengokujidai-he-taimuwaapu/">戦国時代へ<wbr>タイムワープ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>歴史漫画タイムワープシリーズ、<wbr>2018年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>戦国大名は、<wbr>なぜ<wbr>戦い続けたの？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%88%A6%E5%9B%BD%E6%99%82%E4%BB%A3%E3%81%B8%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>戦国合戦へ<wbr>タイムワープ</h3>
+<h3><a href="/work/sengoku-kassen-he-taimuwaapu/">戦国合戦へ<wbr>タイムワープ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>歴史漫画タイムワープシリーズ、<wbr>2018年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>合戦の<wbr>勝ち負けは、<wbr>何で<wbr>決まった？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%88%A6%E5%9B%BD%E5%90%88%E6%88%A6%E3%81%B8%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>大坂城へ<wbr>タイムワープ</h3>
+<h3><a href="/work/oosaka-shiro-he-taimuwaapu/">大坂城へ<wbr>タイムワープ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>歴史漫画タイムワープシリーズ、<wbr>2018年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>大坂城は、<wbr>だれが<wbr>何の<wbr>ために<wbr>建てた？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%A7%E5%9D%82%E5%9F%8E%E3%81%B8%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>本能寺の<wbr>変へ<wbr>タイムワープ</h3>
+<h3><a href="/work/honnouji-no-hen-he-taimuwaapu/">本能寺の<wbr>変へ<wbr>タイムワープ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>歴史漫画タイムワープシリーズ、<wbr>2020年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>明智光秀は、<wbr>なぜ<wbr>信長を<wbr>おそったの？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%9C%AC%E8%83%BD%E5%AF%BA%E3%81%AE%E5%A4%89%E3%81%B8%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>関ケ原の<wbr>戦いへ<wbr>タイムワープ</h3>
+<h3><a href="/work/sekigahara-no-tatakai-he-taimuwaapu/">関ケ原の<wbr>戦いへ<wbr>タイムワープ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>歴史漫画タイムワープシリーズ、<wbr>2020年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>関ケ原で、<wbr>東軍が<wbr>勝てたのは<wbr>なぜ？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%96%A2%E3%82%B1%E5%8E%9F%E3%81%AE%E6%88%A6%E3%81%84%E3%81%B8%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>戦国最強武将へ<wbr>タイムワープ</h3>
+<h3><a href="/work/sengoku-saikyou-bushou-he-taimuwaapu/">戦国最強武将へ<wbr>タイムワープ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>歴史漫画タイムワープシリーズ、<wbr>2020年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>いちばん強い<wbr>武将は、<wbr>だれだと<wbr>思う？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%88%A6%E5%9B%BD%E6%9C%80%E5%BC%B7%E6%AD%A6%E5%B0%86%E3%81%B8%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>最強の<wbr>剣豪へ<wbr>タイムワープ</h3>
+<h3><a href="/work/saikyou-no-kengou-he-taimuwaapu/">最強の<wbr>剣豪へ<wbr>タイムワープ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>歴史漫画タイムワープシリーズ、<wbr>2021年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>剣の<wbr>達人は、<wbr>どんな<wbr>修行を<wbr>した？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%9C%80%E5%BC%B7%E3%81%AE%E5%89%A3%E8%B1%AA%E3%81%B8%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>最強の<wbr>城へ<wbr>タイムワープ</h3>
+<h3><a href="/work/saikyou-no-shiro-he-taimuwaapu/">最強の<wbr>城へ<wbr>タイムワープ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>歴史漫画タイムワープシリーズ、<wbr>2022年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>攻められに<wbr>くい城には、<wbr>どんな<wbr>工夫が<wbr>ある？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%9C%80%E5%BC%B7%E3%81%AE%E5%9F%8E%E3%81%B8%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>忍者世界へ<wbr>タイムワープ</h3>
+<h3><a href="/work/ninja-sekai-he-taimuwaapu/">忍者世界へ<wbr>タイムワープ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>歴史漫画タイムワープシリーズ、<wbr>2017年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>忍者は、<wbr>本当は<wbr>どんな<wbr>仕事を<wbr>していた？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%BF%8D%E8%80%85%E4%B8%96%E7%95%8C%E3%81%B8%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>徳川家康へ<wbr>タイムワープ</h3>
+<h3><a href="/work/tokugawaieyasu-he-taimuwaapu/">徳川家康へ<wbr>タイムワープ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>歴史漫画タイムワープシリーズ、<wbr>2022年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>家康が<wbr>天下を<wbr>取れたのは、<wbr>なぜ？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%BA%B7%E3%81%B8%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>豊臣秀吉へ<wbr>タイムワープ</h3>
+<h3><a href="/work/toyotomi-hidekichi-he-taimuwaapu/">豊臣秀吉へ<wbr>タイムワープ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>歴史漫画タイムワープシリーズ、<wbr>2023年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>秀吉は、<wbr>どうやって<wbr>天下統一した？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E8%B1%8A%E8%87%A3%E7%A7%80%E5%90%89%E3%81%B8%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>織田信長へ<wbr>タイムワープ</h3>
+<h3><a href="/work/odanobunaga-he-taimuwaapu/">織田信長へ<wbr>タイムワープ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>歴史漫画タイムワープシリーズ、<wbr>2024年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>信長の<wbr>新しかった<wbr>ところは？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%B9%94%E7%94%B0%E4%BF%A1%E9%95%B7%E3%81%B8%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>伊達政宗へ<wbr>タイムワープ</h3>
+<h3><a href="/work/datemasamune-he-taimuwaapu/">伊達政宗へ<wbr>タイムワープ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>歴史漫画タイムワープシリーズ、<wbr>2023年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>政宗は、<wbr>なぜ<wbr>「独眼竜」と<wbr>呼ばれた？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%BC%8A%E9%81%94%E6%94%BF%E5%AE%97%E3%81%B8%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-manga">
-<h3>戦国の<wbr>姫 浅井三姉妹へ<wbr>タイムワープ</h3>
+<h3><a href="/work/sengoku-no-hime-asai-sanshimai-he-taimuw/">戦国の<wbr>姫 浅井三姉妹へ<wbr>タイムワープ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本<wbr>（朝日新聞出版、<wbr>歴史漫画タイムワープシリーズ、<wbr>2025年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>戦国の<wbr>姫たちは、<wbr>どんな<wbr>人生を<wbr>送った？</p>
@@ -301,7 +303,7 @@ footer p { margin-block-end: 6px; }
 <section class="kg"><h2>アニメ・映画・ドラマ<span class="n">36作品</span></h2>
 <ul class="works">
 <li class="w k-film">
-<h3>どうする<wbr>家康</h3>
+<h3><a href="/work/dousuru-ieyasu/">どうする<wbr>家康</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：中学から親と一緒に</span></p>
 <p><span class="lb">見られる所</span>Netflix。<wbr>NHK大河ドラマ<wbr>（2023年、<wbr>松本潤主演）</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>場面が<wbr>ある</p>
@@ -309,7 +311,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%A9%E3%81%86%E3%81%99%E3%82%8B%E5%AE%B6%E5%BA%B7%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>豊臣兄弟!</h3>
+<h3><a href="/work/toyotomi-kyoudai/">豊臣兄弟!</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：小5から親と一緒に</span></p>
 <p><span class="lb">見られる所</span>NHK大河ドラマ<wbr>（2026年、<wbr>主演 仲野太賀）、<wbr>NHKオンデマンド</p>
 <p class="warn"><span class="lb">注意</span>合戦場面あり</p>
@@ -317,7 +319,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E8%B1%8A%E8%87%A3%E5%85%84%E5%BC%9F%20%E5%A4%A7%E6%B2%B3%E3%83%89%E3%83%A9%E3%83%9E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>の<wbr>ぼうの<wbr>城</h3>
+<h3><a href="/work/nobouno-shiro/">の<wbr>ぼうの<wbr>城</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小5から親と一緒に</span></p>
 <p><span class="lb">見られる所</span>Amazonプライム。<wbr>映画<wbr>（2012年、<wbr>東宝・アスミック・<wbr>エース、<wbr>野村萬斎主演）</p>
 <p class="warn"><span class="lb">注意</span>合戦場面あり</p>
@@ -325,14 +327,14 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%AE%E3%81%BC%E3%81%86%E3%81%AE%E5%9F%8E%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>清須会議</h3>
+<h3><a href="/work/kiyosu-kaigi/">清須会議</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小5から親と一緒に</span></p>
 <p><span class="lb">見られる所</span>Netflix。<wbr>映画<wbr>（2013年、<wbr>東宝、<wbr>三谷幸喜監督）</p>
 <p class="q"><span class="lb">話してみよう</span>信長が<wbr>死んだ<wbr>あと、<wbr>だれが<wbr>跡つぎを<wbr>決めた？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%B8%85%E9%A0%88%E4%BC%9A%E8%AD%B0%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>関ヶ<wbr>原<wbr>（映画）</h3>
+<h3><a href="/work/kan-ke-hara/">関ヶ<wbr>原<wbr>（映画）</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>Netflix。<wbr>映画<wbr>（2017年、<wbr>東宝・アスミック・<wbr>エース、<wbr>岡田准一主演、<wbr>司馬遼太郎原作）</p>
 <p class="warn"><span class="lb">注意</span>合戦・切腹などの<wbr>場面あり</p>
@@ -340,7 +342,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%96%A2%E3%83%B6%E5%8E%9F%20%E6%98%A0%E7%94%BB%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>風林火山<wbr>（大河ドラマ）</h3>
+<h3><a href="/work/fuurinkazan/">風林火山<wbr>（大河ドラマ）</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>Amazonプライム。<wbr>NHK大河ドラマ<wbr>（2007年）</p>
 <p class="warn"><span class="lb">注意</span>合戦場面あり。<wbr>NHKオンデマンドの<wbr>配信は<wbr>終了と<wbr>報道<wbr>（DVDで）</p>
@@ -348,7 +350,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%A2%A8%E6%9E%97%E7%81%AB%E5%B1%B1%20%E5%A4%A7%E6%B2%B3%E3%83%89%E3%83%A9%E3%83%9E%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>真田丸</h3>
+<h3><a href="/work/sanada-maru/">真田丸</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：小5から親と一緒に</span></p>
 <p><span class="lb">見られる所</span>Amazonプライム。<wbr>NHK大河ドラマ<wbr>（2016年）、<wbr>脚本 三谷幸喜、<wbr>主演 堺雅人。<wbr>NHKオンデマンド</p>
 <p class="warn"><span class="lb">注意</span>合戦場面あり</p>
@@ -356,7 +358,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%9C%9F%E7%94%B0%E4%B8%B8%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>麒麟が<wbr>くる</h3>
+<h3><a href="/work/kirin-gakuru/">麒麟が<wbr>くる</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>Amazonプライム。<wbr>NHK大河ドラマ<wbr>（2020年）、<wbr>主演 長谷川博己。<wbr>NHKオンデマンド</p>
 <p class="warn"><span class="lb">注意</span>合戦・殺害の<wbr>場面あり</p>
@@ -364,28 +366,28 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%BA%92%E9%BA%9F%E3%81%8C%E3%81%8F%E3%82%8B%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>戦国鳥獣戯画<wbr>（アニメ）</h3>
+<h3><a href="/work/sengoku-choujuugiga/">戦国鳥獣戯画<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>Amazonプライム。<wbr>ショートアニメ、<wbr>2017年〜<wbr>（Amazonプライム表示あり）</p>
 <p class="q"><span class="lb">話してみよう</span>動物に<wbr>たとえられた<wbr>武将、<wbr>本当は<wbr>どんな<wbr>人だった？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%88%A6%E5%9B%BD%E9%B3%A5%E7%8D%A3%E6%88%AF%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>火天の<wbr>城</h3>
+<h3><a href="/work/katen-no-shiro/">火天の<wbr>城</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小5から親と一緒に</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>2009年 田中光敏監督、<wbr>西田敏行主演</p>
 <p class="q"><span class="lb">話してみよう</span>信長は<wbr>なぜ<wbr>安土に<wbr>あんな<wbr>大きな<wbr>城を<wbr>建てたの？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%81%AB%E5%A4%A9%E3%81%AE%E5%9F%8E%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>本能寺ホテル</h3>
+<h3><a href="/work/honnouji-hoteru/">本能寺ホテル</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>東宝 2017年</p>
 <p class="q"><span class="lb">話してみよう</span>本能寺の<wbr>変で、<wbr>信長は<wbr>なぜ<wbr>家来に<wbr>うたれたの？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%9C%AC%E8%83%BD%E5%AF%BA%E3%83%9B%E3%83%86%E3%83%AB%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>花戦さ</h3>
+<h3><a href="/work/hana-sen-sa/">花戦さ</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小5から親と一緒に</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>東映 2017年 野村萬斎主演</p>
 <p class="warn"><span class="lb">注意</span>処刑など<wbr>重い<wbr>場面が<wbr>ある</p>
@@ -393,13 +395,13 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E8%8A%B1%E6%88%A6%E3%81%95%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>へうげもの<wbr>（アニメ）</h3>
+<h3><a href="/work/heugemono/">へうげもの<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：高校から</span></p>
 <p><span class="lb">見られる所</span>配信は<wbr>時期で<wbr>変わります。<wbr>テレビアニメ<wbr>（2011年、<wbr>NHK BSプレミアム）</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%B8%E3%81%86%E3%81%92%E3%82%82%E3%81%AE%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>信長協奏曲<wbr>（アニメ）</h3>
+<h3><a href="/work/nobunaga-kyousoukyoku/">信長協奏曲<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>テレビアニメ<wbr>（2014年、<wbr>フジテレビほか）</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>場面あり</p>
@@ -407,7 +409,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%BF%A1%E9%95%B7%E5%8D%94%E5%A5%8F%E6%9B%B2%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>信長協奏曲<wbr>（ドラマ）</h3>
+<h3><a href="/work/nobunaga-kyousoukyoku/">信長協奏曲<wbr>（ドラマ）</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>テレビドラマ<wbr>（2014年、<wbr>フジテレビ）</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>場面あり</p>
@@ -415,7 +417,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%BF%A1%E9%95%B7%E5%8D%94%E5%A5%8F%E6%9B%B2%20%E3%83%89%E3%83%A9%E3%83%9E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>信長協奏曲<wbr>（実写映画）</h3>
+<h3><a href="/work/nobunaga-kyousoukyoku/">信長協奏曲<wbr>（実写映画）</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>Netflix、<wbr>Amazonプライム。<wbr>実写映画<wbr>（2016年）</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>場面あり</p>
@@ -423,7 +425,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%BF%A1%E9%95%B7%E5%8D%94%E5%A5%8F%E6%9B%B2%20%E6%98%A0%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>信長の<wbr>忍び<wbr>（アニメ）</h3>
+<h3><a href="/work/nobunaga-no-shinobi/">信長の<wbr>忍び<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>テレビアニメ<wbr>（2016年、<wbr>TOKYO MXほか）</p>
 <p class="warn"><span class="lb">注意</span>戦の<wbr>場面は<wbr>あるが<wbr>ギャグ4コマで<wbr>描写は<wbr>軽め</p>
@@ -431,14 +433,14 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%BF%A1%E9%95%B7%E3%81%AE%E5%BF%8D%E3%81%B3%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>殿と<wbr>いっしょ<wbr>（アニメ）</h3>
+<h3><a href="/work/dono-toissho/">殿と<wbr>いっしょ<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>配信は<wbr>時期で<wbr>変わります。<wbr>テレビアニメ<wbr>（2010年）</p>
 <p class="q"><span class="lb">話してみよう</span>戦国武将の<wbr>性格は、<wbr>どんな<wbr>記録から<wbr>分かるのだろう？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%AE%BF%E3%81%A8%E3%81%84%E3%81%A3%E3%81%97%E3%82%87%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>アシガール<wbr>（ドラマ）</h3>
+<h3><a href="/work/ashigaaru/">アシガール<wbr>（ドラマ）</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>配信は<wbr>時期で<wbr>変わります。<wbr>テレビドラマ<wbr>（2017年、<wbr>NHK総合）</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>場面が<wbr>ある</p>
@@ -446,7 +448,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%A2%E3%82%B7%E3%82%AC%E3%83%BC%E3%83%AB%20%E3%83%89%E3%83%A9%E3%83%9E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>修羅の<wbr>刻<wbr>（アニメ）</h3>
+<h3><a href="/work/shura-no-koku/">修羅の<wbr>刻<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>配信は<wbr>時期で<wbr>変わります。<wbr>テレビアニメ<wbr>（2004年、<wbr>テレビ東京系）</p>
 <p class="warn"><span class="lb">注意</span>格闘・斬り合いの<wbr>場面が<wbr>多い</p>
@@ -454,14 +456,14 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%BF%AE%E7%BE%85%E3%81%AE%E5%88%BB%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>織田シナモン信長<wbr>（アニメ）</h3>
+<h3><a href="/work/oda-shinamon-nobunaga/">織田シナモン信長<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">見られる所</span>Amazonプライム。<wbr>テレビアニメ<wbr>（2020年、<wbr>テレビ東京ほか）</p>
 <p class="q"><span class="lb">話してみよう</span>犬に<wbr>なった<wbr>武将たちの<wbr>性格は、<wbr>史実の<wbr>どこから<wbr>きているの？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%B9%94%E7%94%B0%E3%82%B7%E3%83%8A%E3%83%A2%E3%83%B3%E4%BF%A1%E9%95%B7%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>七人の<wbr>侍</h3>
+<h3><a href="/work/shichinin-no-samurai/">七人の<wbr>侍</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>1954年、<wbr>黒澤明監督、<wbr>東宝</p>
 <p class="warn"><span class="lb">注意</span>斬り合いの<wbr>場面あり</p>
@@ -469,7 +471,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%B8%83%E4%BA%BA%E3%81%AE%E4%BE%8D%20%E9%BB%92%E6%BE%A4%E6%98%8E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>レジェンド&amp;バタフライ</h3>
+<h3><a href="/work/rejiendo-batafurai/">レジェンド&amp;バタフライ</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>Amazonプライム。<wbr>2023年、<wbr>大友啓史監督、<wbr>東映</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>場面あり</p>
@@ -477,56 +479,56 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%AC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%89%26%E3%83%90%E3%82%BF%E3%83%95%E3%83%A9%E3%82%A4&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>隠し砦の<wbr>三悪人</h3>
+<h3><a href="/work/kakushi-toride-no-san-akunin/">隠し砦の<wbr>三悪人</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>1958年、<wbr>黒澤明監督、<wbr>東宝</p>
 <p class="q"><span class="lb">話してみよう</span>戦国の<wbr>国境を<wbr>越えるのは<wbr>なぜ<wbr>難しかったの？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%9A%A0%E3%81%97%E7%A0%A6%E3%81%AE%E4%B8%89%E6%82%AA%E4%BA%BA%20%E9%BB%92%E6%BE%A4%E6%98%8E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>おんな<wbr>城主 直虎</h3>
+<h3><a href="/work/onna-joushu-naotora/">おんな<wbr>城主 直虎</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>2017年、<wbr>NHK大河ドラマ</p>
 <p class="q"><span class="lb">話してみよう</span>女性が<wbr>城主と<wbr>して<wbr>家を<wbr>守るとは<wbr>どういう<wbr>こと？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%8A%E3%82%93%E3%81%AA%E5%9F%8E%E4%B8%BB%E7%9B%B4%E8%99%8E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>軍師官兵衛</h3>
+<h3><a href="/work/gunshi-kanbee/">軍師官兵衛</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>Netflix。<wbr>2014年、<wbr>NHK大河ドラマ</p>
 <p class="q"><span class="lb">話してみよう</span>軍師の<wbr>仕事は<wbr>戦国大名に<wbr>とって<wbr>何が<wbr>大事だった？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E8%BB%8D%E5%B8%AB%E5%AE%98%E5%85%B5%E8%A1%9B&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>天地人</h3>
+<h3><a href="/work/tenchi-nin/">天地人</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>2009年、<wbr>NHK大河ドラマ、<wbr>原作火坂雅志</p>
 <p class="q"><span class="lb">話してみよう</span>直江兼続の<wbr>「愛」のかぶとには<wbr>どんな<wbr>意味が？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%A9%E5%9C%B0%E4%BA%BA%20%E5%A4%A7%E6%B2%B3%E3%83%89%E3%83%A9%E3%83%9E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>功名が<wbr>辻</h3>
+<h3><a href="/work/koumyou-ga-tsuji/">功名が<wbr>辻</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>2006年、<wbr>NHK大河ドラマ、<wbr>原作司馬遼太郎</p>
 <p class="q"><span class="lb">話してみよう</span>山内一豊の<wbr>妻千代は<wbr>夫の<wbr>出世を<wbr>どう<wbr>支えた？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%8A%9F%E5%90%8D%E3%81%8C%E8%BE%BB%20%E5%A4%A7%E6%B2%B3%E3%83%89%E3%83%A9%E3%83%9E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>独眼竜政宗</h3>
+<h3><a href="/work/dokuganryuumasamune/">独眼竜政宗</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>1987年、<wbr>NHK大河ドラマ</p>
 <p class="q"><span class="lb">話してみよう</span>遅れて<wbr>生まれた<wbr>政宗は<wbr>天下と<wbr>どう<wbr>向き合った？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%8B%AC%E7%9C%BC%E7%AB%9C%E6%94%BF%E5%AE%97&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>江〜姫たちの<wbr>戦国〜</h3>
+<h3><a href="/work/kou-hime-tachino-sengoku/">江〜姫たちの<wbr>戦国〜</a></h3>
 <p class="meta"><span class="kd">ドラマ</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>2011年、<wbr>NHK大河ドラマ</p>
 <p class="q"><span class="lb">話してみよう</span>浅井三姉妹は<wbr>戦国の<wbr>世を<wbr>どう<wbr>生き抜いたの？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%B1%9F%20%E5%A7%AB%E3%81%9F%E3%81%A1%E3%81%AE%E6%88%A6%E5%9B%BD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>影武者</h3>
+<h3><a href="/work/kagemusha/">影武者</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>1980年の<wbr>映画</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>死の<wbr>場面が<wbr>多い</p>
@@ -534,7 +536,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%BD%B1%E6%AD%A6%E8%80%85%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>乱</h3>
+<h3><a href="/work/ran/">乱</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：高校から</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>1985年の<wbr>映画</p>
 <p class="warn"><span class="lb">注意</span>合戦や<wbr>流血の<wbr>場面が<wbr>多い</p>
@@ -542,7 +544,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%B9%B1%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>天と<wbr>地と<wbr>（実写映画）</h3>
+<h3><a href="/work/ten-to-chi-to/">天と<wbr>地と<wbr>（実写映画）</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>1990年の<wbr>映画</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>場面が<wbr>多い</p>
@@ -550,7 +552,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%A9%E3%81%A8%E5%9C%B0%E3%81%A8%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>忍びの<wbr>国</h3>
+<h3><a href="/work/shinobi-no-kuni/">忍びの<wbr>国</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>Amazonプライム。<wbr>2017年の<wbr>映画</p>
 <p class="warn"><span class="lb">注意</span>戦いや死の<wbr>場面が<wbr>多い</p>
@@ -558,7 +560,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%BF%8D%E3%81%B3%E3%81%AE%E5%9B%BD%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>クレヨンしんちゃん 嵐を<wbr>呼ぶ<wbr> アッパレ!戦国大合戦</h3>
+<h3><a href="/work/kureyon-shinchan-arashi-wo-yobu-appare-s/">クレヨンしんちゃん 嵐を<wbr>呼ぶ<wbr> アッパレ!戦国大合戦</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">見られる所</span>Netflix、<wbr>Amazonプライム。<wbr>2002年の<wbr>アニメ映画</p>
 <p class="warn"><span class="lb">注意</span>人が<wbr>死ぬ<wbr>場面が<wbr>ある</p>
@@ -566,7 +568,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93%20%E5%B5%90%E3%82%92%E5%91%BC%E3%81%B6%20%E3%82%A2%E3%83%83%E3%83%91%E3%83%AC%21%E6%88%A6%E5%9B%BD%E5%A4%A7%E5%90%88%E6%88%A6%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-film">
-<h3>真田十勇士<wbr>（実写映画）</h3>
+<h3><a href="/work/sanada-juu-yuushi/">真田十勇士<wbr>（実写映画）</a></h3>
 <p class="meta"><span class="kd">映画</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（Amazonなど）。<wbr>2016年の<wbr>映画</p>
 <p class="warn"><span class="lb">注意</span>戦いの<wbr>場面が<wbr>多い</p>
@@ -577,7 +579,7 @@ footer p { margin-block-end: 6px; }
 <section class="kg"><h2>本・小説<span class="n">17作品</span></h2>
 <ul class="works">
 <li class="w k-book">
-<h3>国盗り物語</h3>
+<h3><a href="/work/kuni-tori-monogatari/">国盗り物語</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>新潮文庫、<wbr>司馬遼太郎、<wbr>全4巻</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>描写あり</p>
@@ -585,14 +587,14 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%9B%BD%E7%9B%97%E3%82%8A%E7%89%A9%E8%AA%9E%20%E5%8F%B8%E9%A6%AC%E9%81%BC%E5%A4%AA%E9%83%8E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>新史太閤記</h3>
+<h3><a href="/work/shinshi-taikouki/">新史太閤記</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>新潮文庫、<wbr>司馬遼太郎、<wbr>全2巻</p>
 <p class="q"><span class="lb">話してみよう</span>農民の<wbr>子の<wbr>秀吉が<wbr>天下を<wbr>取れた<wbr>理由は<wbr>何だろう？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%96%B0%E5%8F%B2%E5%A4%AA%E9%96%A4%E8%A8%98%20%E5%8F%B8%E9%A6%AC%E9%81%BC%E5%A4%AA%E9%83%8E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>宮本武蔵<wbr>（吉川英治）</h3>
+<h3><a href="/work/miyamotomusashi-yoshikawa-eiji/">宮本武蔵<wbr>（吉川英治）</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>講談社 吉川英治歴史時代文庫、<wbr>吉川英治、<wbr>全8巻</p>
 <p class="warn"><span class="lb">注意</span>斬り合いの<wbr>描写あり</p>
@@ -600,7 +602,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%AE%AE%E6%9C%AC%E6%AD%A6%E8%94%B5%20%E5%90%89%E5%B7%9D%E8%8B%B1%E6%B2%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>徳川家康<wbr>（山岡荘八）</h3>
+<h3><a href="/work/tokugawaieyasu-yamaoka-souhachi/">徳川家康<wbr>（山岡荘八）</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：高校から</span></p>
 <p><span class="lb">読める所</span>講談社 山岡荘八歴史文庫、<wbr>山岡荘八、<wbr>全26巻</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>描写あり</p>
@@ -608,7 +610,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%BA%B7%20%E5%B1%B1%E5%B2%A1%E8%8D%98%E5%85%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>天と<wbr>地と</h3>
+<h3><a href="/work/ten-to-chi-to/">天と<wbr>地と</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>文春文庫、<wbr>海音寺潮五郎、<wbr>全3巻</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>描写あり</p>
@@ -616,7 +618,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%A9%E3%81%A8%E5%9C%B0%E3%81%A8%20%E6%B5%B7%E9%9F%B3%E5%AF%BA%E6%BD%AE%E4%BA%94%E9%83%8E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>真田太平記</h3>
+<h3><a href="/work/sanadataiheiki/">真田太平記</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>新潮文庫、<wbr>池波正太郎、<wbr>全12巻</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>描写あり</p>
@@ -624,7 +626,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%9C%9F%E7%94%B0%E5%A4%AA%E5%B9%B3%E8%A8%98%20%E6%B1%A0%E6%B3%A2%E6%AD%A3%E5%A4%AA%E9%83%8E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>村上海賊の<wbr>娘</h3>
+<h3><a href="/work/murakami-kaizoku-no-musume/">村上海賊の<wbr>娘</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>新潮文庫、<wbr>和田竜、<wbr>全4巻</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>残酷な<wbr>描写あり</p>
@@ -632,7 +634,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%9D%91%E4%B8%8A%E6%B5%B7%E8%B3%8A%E3%81%AE%E5%A8%98%20%E5%92%8C%E7%94%B0%E7%AB%9C&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>利休に<wbr>たずねよ</h3>
+<h3><a href="/work/rikyuu-nitazuneyo/">利休に<wbr>たずねよ</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>PHP文芸文庫、<wbr>山本兼一</p>
 <p class="warn"><span class="lb">注意</span>切腹が<wbr>題材</p>
@@ -640,21 +642,21 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%88%A9%E4%BC%91%E3%81%AB%E3%81%9F%E3%81%9A%E3%81%AD%E3%82%88%20%E5%B1%B1%E6%9C%AC%E5%85%BC%E4%B8%80&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>戦国ベースボール</h3>
+<h3><a href="/work/sengoku-beesubooru/">戦国ベースボール</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>集英社みらい<wbr>文庫、りょくち真太、<wbr>トリバタケハルノブ絵</p>
 <p class="q"><span class="lb">話してみよう</span>信長や<wbr>秀吉が<wbr>チームを<wbr>組んだら<wbr>誰が<wbr>監督に<wbr>向く？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%88%A6%E5%9B%BD%E3%83%99%E3%83%BC%E3%82%B9%E3%83%9C%E3%83%BC%E3%83%AB%20%E3%82%8A%E3%82%87%E3%81%8F%E3%81%A1%E7%9C%9F%E5%A4%AA&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>時空忍者おとめ組！</h3>
+<h3><a href="/work/jikuu-ninja-otome-kumi/">時空忍者おとめ組！</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>講談社青い<wbr>鳥文庫、<wbr>越水利江子</p>
 <p class="q"><span class="lb">話してみよう</span>戦国時代に<wbr>行ったら<wbr>今の<wbr>何が<wbr>いちばん困る？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%99%82%E7%A9%BA%E5%BF%8D%E8%80%85%E3%81%8A%E3%81%A8%E3%82%81%E7%B5%84%20%E8%B6%8A%E6%B0%B4%E5%88%A9%E6%B1%9F%E5%AD%90&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>黒牢城</h3>
+<h3><a href="/work/kuro-rou-shiro/">黒牢城</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：高校から</span></p>
 <p><span class="lb">読める所</span>角川文庫、<wbr>米澤穂信</p>
 <p class="warn"><span class="lb">注意</span>戦死・処刑の<wbr>描写あり</p>
@@ -662,7 +664,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%BB%92%E7%89%A2%E5%9F%8E%20%E7%B1%B3%E6%BE%A4%E7%A9%82%E4%BF%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>塞王の<wbr>楯</h3>
+<h3><a href="/work/sai-ou-no-tate/">塞王の<wbr>楯</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>集英社文庫、<wbr>今村翔吾</p>
 <p class="warn"><span class="lb">注意</span>合戦の<wbr>描写あり</p>
@@ -670,14 +672,14 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A1%9E%E7%8E%8B%E3%81%AE%E6%A5%AF%20%E4%BB%8A%E6%9D%91%E7%BF%94%E5%90%BE&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>戦国姫</h3>
+<h3><a href="/work/sengoku-hime/">戦国姫</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>集英社みらい<wbr>文庫、<wbr>藤咲あゆな</p>
 <p class="q"><span class="lb">話してみよう</span>戦国の<wbr>姫たちは<wbr>家の<wbr>ために<wbr>どう<wbr>生きたのだろう？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%88%A6%E5%9B%BD%E5%A7%AB%20%E8%97%A4%E5%92%B2%E3%81%82%E3%82%86%E3%81%AA&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>しろがねの<wbr>葉</h3>
+<h3><a href="/work/shiroganeno-ha/">しろがねの<wbr>葉</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：高校から</span></p>
 <p><span class="lb">読める所</span>本・図書館<wbr>（2022年直木賞）。<wbr>作：千早茜</p>
 <p class="warn"><span class="lb">注意</span>性的な<wbr>場面や<wbr>死の<wbr>描写が<wbr>ある</p>
@@ -685,7 +687,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%97%E3%82%8D%E3%81%8C%E3%81%AD%E3%81%AE%E8%91%89%20%E5%8D%83%E6%97%A9%E8%8C%9C&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>梟の<wbr>城</h3>
+<h3><a href="/work/fukurou-no-shiro/">梟の<wbr>城</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>本・図書館<wbr>（1959年直木賞）。<wbr>作：司馬遼太郎</p>
 <p class="warn"><span class="lb">注意</span>暗殺や<wbr>戦いの<wbr>場面が<wbr>ある</p>
@@ -693,7 +695,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%A2%9F%E3%81%AE%E5%9F%8E%20%E5%8F%B8%E9%A6%AC%E9%81%BC%E5%A4%AA%E9%83%8E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>海狼伝</h3>
+<h3><a href="/work/kairou-den/">海狼伝</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>本・図書館<wbr>（1987年直木賞）。<wbr>作：白石一郎</p>
 <p class="warn"><span class="lb">注意</span>戦いの<wbr>場面が<wbr>ある</p>
@@ -701,7 +703,7 @@ footer p { margin-block-end: 6px; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%B5%B7%E7%8B%BC%E4%BC%9D%20%E7%99%BD%E7%9F%B3%E4%B8%80%E9%83%8E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-book">
-<h3>とっぴん<wbr>ぱらりの<wbr>風太郎</h3>
+<h3><a href="/work/toppinpararino-fuutarou/">とっぴん<wbr>ぱらりの<wbr>風太郎</a></h3>
 <p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">読める所</span>本・図書館<wbr>（2014年本屋大賞5位）。<wbr>作：万城目学</p>
 <p class="warn"><span class="lb">注意</span>戦いや死の<wbr>場面が<wbr>ある</p>
@@ -712,14 +714,14 @@ footer p { margin-block-end: 6px; }
 <section class="kg"><h2>ゲーム<span class="n">2作品</span></h2>
 <ul class="works">
 <li class="w k-game">
-<h3>SUPER信長の<wbr>野望 武将風雲録<wbr>（スーパーファミコン Nintendo Switch Online）</h3>
+<h3><a href="/work/super-nobunaga-no-yabou-bushou-fuuun-rok/">SUPER信長の<wbr>野望 武将風雲録<wbr>（スーパーファミコン Nintendo Switch Online）</a></h3>
 <p class="meta"><span class="kd">ゲーム</span> <span>おすすめ：小5から親と一緒に</span></p>
 <p><span class="lb">遊べる所</span>Nintendo Switch Online加入で<wbr>遊べる<wbr>（コーエーテクモ、<wbr>2025年3月配信）</p>
 <p class="q"><span class="lb">話してみよう</span>国を<wbr>強く<wbr>するには<wbr>戦より<wbr>先に<wbr>何を<wbr>する？</p>
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=Nintendo%20Switch%20Online%20%E5%88%A9%E7%94%A8%E5%88%B8&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す</a></p>
 </li>
 <li class="w k-game">
-<h3>太閤立志伝V DX</h3>
+<h3><a href="/work/taikou-risshi-den-v-dx/">太閤立志伝V DX</a></h3>
 <p class="meta"><span class="kd">ゲーム</span> <span>おすすめ：中学から</span></p>
 <p><span class="lb">遊べる所</span>2022年、<wbr>コーエーテクモゲームス、<wbr>Nintendo Switch・PS4・PC</p>
 <p class="q"><span class="lb">話してみよう</span>商人や<wbr>忍者と<wbr>して<wbr>生きる<wbr>戦国は<wbr>どう<wbr>見えた？</p>
@@ -729,7 +731,7 @@ footer p { margin-block-end: 6px; }
 </main>
 <footer><div class="wrap">
 <p><a href="/">トップページ</a>　<a href="/list/">テーマと学年から探す</a>　<a href="/about/">このサイトについて</a></p>
-<p>配信の状況は時期で変わります。見る前にアプリで確かめてください。</p>
+<p>配信の状況は時期で変わります。<wbr>見る前に<wbr>アプリで<wbr>確かめてください。</p>
 <p class="amznote">Amazonのアソシエイトとして、興味のたねは適格販売により収入を得ています。「Amazonで探す」はアソシエイトのリンクです。</p>
 </div></footer>
 </body>

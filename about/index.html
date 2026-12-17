@@ -37,6 +37,7 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; }
 .w { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; display: grid; gap: 4px; align-content: start; font-size: .9375rem; }
 .k-game { --c: #2f5f9e; } .k-manga { --c: #a8521a; } .k-book { --c: #3f7d3a; } .k-film { --c: #6b4a9a; } .k-tv { --c: #1f7d7a; }
 .w h3 { font-size: 1.0625rem; }
+.w h3 a { color: var(--ink); text-decoration-color: var(--line); }
 .w p { word-break: keep-all; overflow-wrap: anywhere; }
 .meta { color: var(--sub); font-size: .875rem; }
 .kd { font-weight: 700; color: #fff; background: var(--c, var(--leaf)); border-radius: 4px; padding: 1px 8px; margin-inline-end: .6em; }
@@ -50,7 +51,8 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; }
 .chips a:hover { border-color: var(--leaf); }
 .rel p { margin-block-end: 8px; max-inline-size: 42em; }
 footer { margin-block-start: 48px; border-block-start: 1px solid var(--line); padding-block: 20px 40px; font-size: .875rem; color: var(--sub); }
-footer p { margin-block-end: 6px; }
+footer p { margin-block-end: 6px; word-break: keep-all; overflow-wrap: anywhere; }
+footer a { display: inline-block; }
 @media (min-width: 720px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } h1 { font-size: 1.9rem; } }
 @media (min-width: 1000px) { .works { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 </style>
@@ -60,7 +62,7 @@ footer p { margin-block-end: 6px; }
 <main class="wrap">
 <nav class="crumb"><a href="/">トップ</a> › <span>このサイトについて</span></nav>
 <h1>このサイトについて</h1>
-<p class="lead">興味のたねは、小学1年生から高校までの単元ごとに、その分野へ興味を持つ入口になりそうな漫画・アニメ・映画・ドラマ・本・小説・ゲーム・番組を集めた一覧です。いまは32のテーマ、130の単元に、3339の作品があります。</p>
+<p class="lead">興味のたねは、小学1年生から高校までの単元ごとに、その分野へ興味を持つ入口になりそうな漫画・アニメ・映画・ドラマ・本・小説・ゲーム・番組を集めた一覧です。いまは32のテーマ、130の単元に、3338の作品があります。</p>
 <section class="rel"><h2>作品の選び方</h2>
 <p>学習漫画だけでなく、少年漫画・青年漫画、映画、小説も入れています。ゲームは主にCERO A・B、映画は映倫Gを目安にしています。戦いや重い場面がある作品は、「中学から」などの学年の目安と注意を書いたうえで載せています。</p>
 <p>「おすすめ」の学年はこのサイトの目安で、公式の年齢表示ではありません。「注意」がある作品は、保護者の方が先に内容を確かめてください。</p></section>
@@ -72,7 +74,7 @@ footer p { margin-block-end: 6px; }
 </main>
 <footer><div class="wrap">
 <p><a href="/">トップページ</a>　<a href="/list/">テーマと学年から探す</a>　<a href="/about/">このサイトについて</a></p>
-<p>配信の状況は時期で変わります。見る前にアプリで確かめてください。</p>
+<p>配信の状況は時期で変わります。<wbr>見る前に<wbr>アプリで<wbr>確かめてください。</p>
 <p class="amznote">Amazonのアソシエイトとして、興味のたねは適格販売により収入を得ています。「Amazonで探す」はアソシエイトのリンクです。</p>
 </div></footer>
 </body>
