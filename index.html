@@ -19,14 +19,18 @@
 <link rel="preload" href="/fonts/zmg-900.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:"Zen Maru Gothic";font-weight:700;font-display:swap;src:url(/fonts/zmg-700.woff2) format("woff2")}@font-face{font-family:"Zen Maru Gothic";font-weight:900;font-display:swap;src:url(/fonts/zmg-900.woff2) format("woff2")}</style>
 <style>
-/* 生成りの紙に、種の袋のような表紙をテーマごとの棚に並べる。スマホは横に流れる棚、広い画面は折り返して全部見せる */
+/* 白い地に細い線。上に特集の帯、左に学年と教科、まん中に作品の行、右に季節とことば（PC）。スマホは縦に1列 */
 :root {
   color-scheme: light;
-  --paper: #f4f1e8;
-  --card: #fffdf7;
-  --ink: #1e2a23;
-  --sub: #3f4b43;
-  --line: #d5cfbe;
+  --paper: #ffffff;
+  --card: #ffffff;
+  --tint: #f5f3ee;
+  --ink: #333333;
+  --sub: #666666;
+  --line: #e4e1da;
+  --accent: #e8892b;
+  --soft: #fde9cf;
+  --soft-ink: #7a4205;
   --leaf: #1f6b4a;
   --sun: #f0c24b;
   --warn: #9a2a1e;
@@ -60,7 +64,6 @@ button { font: inherit; color: inherit; }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 12px 8px; padding-block: 14px 0; }
 .hero h1 { font-family: var(--display); font-weight: 900; font-size: clamp(24px, 6.6vw, 46px); line-height: 1.4; font-feature-settings: "palt"; }
 .lead { grid-column: 1 / -1; color: var(--sub); font-size: 15px; max-inline-size: 36em; }
-.sprout { flex: none; inline-size: clamp(64px, 18vw, 168px); block-size: auto; }
 
 /* 学年と教科 */
 .pick { margin: 16px 10px 0; padding: 16px 14px 14px; display: grid; gap: 12px; background: #ebe5d6; border-radius: 18px; }
@@ -146,8 +149,8 @@ legend { padding: 0; font-size: 14px; font-weight: 700; color: var(--sub); margi
 .season .subj { background: var(--sun); border-color: var(--sun); }
 #printlist { display: none; }
 @media print {
-  body > *, main > * { display: none !important; }
-  body > main, main > #printlist { display: block !important; }
+  body > *, main > *, .center > * { display: none !important; }
+  body > main, main > .center, .center > #printlist { display: block !important; }
   #printlist { padding: 0; font-size: 11pt; line-height: 1.6; color: #000; }
   #printlist h2 { font-size: 15pt; margin-block-end: 8pt; }
   #printlist li { margin-block-end: 6pt; break-inside: avoid; }
@@ -316,9 +319,6 @@ dialog::backdrop { background: rgb(30 42 35 / 55%); }
 .amz small { font-weight: 400; font-size: 13px; margin-inline-start: 6px; }
 
 @media (min-width: 900px) {
-  .hero { grid-template-columns: minmax(0, 44rem) auto; justify-content: space-between; align-items: center; padding-block: 28px 4px; }
-  .lead { grid-column: 1; }
-  .sprout { grid-column: 2; grid-row: 1 / span 2; }
   .grades .btns { grid-template-columns: repeat(6, minmax(0, 1fr)); max-inline-size: 720px; }
   .chips { flex-wrap: wrap; overflow: visible; margin-inline: 0; padding-inline: 0; }
   .row { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); overflow: visible; max-inline-size: 1180px; margin-inline: auto; }
@@ -328,27 +328,177 @@ dialog::backdrop { background: rgb(30 42 35 / 55%); }
   .morebtn { display: block; margin: 0 auto 8px; padding-inline: 22px; border: 1.5px solid var(--leaf); border-radius: 22px; background: var(--card); text-decoration: none; }
   .morebtn:hover { background: var(--leaf); color: var(--card); }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ===== 配置（絵本ナビスタイルを参考にした、白い地と3つの列） ===== */
+body { font-size: 15px; line-height: 1.7; }
+.top { position: relative; border-block-end: 1px solid var(--line); background: var(--paper); padding: 0; }
+.topin { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px 16px; padding-block: 8px; }
+.top .search { grid-column: 1 / -1; grid-row: 2; }
+.top .search input { min-block-size: 44px; border-radius: 22px; border: 1px solid var(--line); background: var(--tint); padding-inline: 18px; }
+.top .logo { grid-column: 1; font-size: 19px; color: var(--ink); }
+.topnav { grid-column: 3; justify-content: end; }
+.mine button { border: 1px solid var(--line); }
+.mine button[aria-pressed="true"] { background: var(--soft); color: var(--soft-ink); border-color: var(--accent); }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; padding-block-start: 4px; }
+.layout > * { min-inline-size: 0; }
+.tagline { font-family: var(--body); font-weight: 700; font-size: 14px; color: var(--sub); padding-block: 10px 8px; text-wrap: balance; }
+/* 特集の帯（横にすべらせる。自動では動かさない） */
+.hero { position: relative; display: block; padding: 0; margin-inline: -20px; }
+.slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+.slides::-webkit-scrollbar { display: none; }
+.slide {
+  flex: 0 0 100%; scroll-snap-align: start; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px;
+  min-block-size: 220px; padding: 22px 22px 34px; color: var(--ink); text-decoration: none; background: #fbefdc;
+}
+/* slop-ok: JavaScriptで特集の帯に「c番号」として付けるクラス */
+.slide.c1 { background: #e6f2ea; } .slide.c2 { background: #e8eef8; } .slide.c3 { background: #f7e7ee; }
+.stext { display: grid; gap: 8px; align-content: center; min-inline-size: 0; }
+.sbadge { justify-self: start; font-size: 12px; font-weight: 700; background: var(--paper); border-radius: 4px; padding: 0 8px; line-height: 1.8; }
+.stitle { font-weight: 700; font-size: clamp(19px, 5.2vw, 26px); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
+.ssub { font-size: 13px; color: var(--sub); line-height: 1.6; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.smore { justify-self: start; font-size: 13px; font-weight: 700; color: var(--soft-ink); text-decoration: underline; text-underline-offset: 3px; }
+.collage { position: relative; inline-size: 128px; block-size: 150px; flex: none; }
+.mc {
+  --kc: #2e7d5b; position: absolute; inline-size: 74px; block-size: 104px; border-radius: 4px; background: var(--kc); color: #fff;
+  box-shadow: 2px 4px 10px rgb(0 0 0 / 18%); padding: 6px 7px; display: grid; align-content: start; gap: 3px; overflow: hidden;
+}
+.mc:nth-child(1) { inset: 0 auto auto 0; rotate: -7deg; }
+.mc:nth-child(2) { inset: 10px 0 auto auto; rotate: 6deg; }
+.mc:nth-child(3) { inset: auto auto 0 12px; rotate: 4deg; z-index: 1; }
+.mc:nth-child(4) { inset: auto 2px 4px auto; rotate: -4deg; z-index: 2; }
+.mk { font-size: 9px; font-weight: 700; opacity: .85; }
+.mt { font-size: 11px; font-weight: 700; line-height: 1.35; word-break: keep-all; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.sarrow { display: none; }
+.dots { position: absolute; inset-inline: 0; inset-block-end: 6px; display: flex; justify-content: center; gap: 2px; }
+.dots button { inline-size: 24px; block-size: 24px; border: 0; padding: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+.dots button::before { content: ""; inline-size: 8px; block-size: 8px; border-radius: 50%; background: rgb(0 0 0 / 22%); }
+.dots button[aria-current="true"]::before { background: var(--accent); }
+/* 左：学年と教科（スマホでは上に横並び） */
+.pick { margin: 16px 0 0; padding: 0; background: none; border-radius: 0; gap: 14px; }
+.pick legend { font-size: 13px; color: var(--ink); border-inline-start: 3px solid var(--accent); padding-inline-start: 8px; line-height: 1.4; margin-block-end: 8px; }
+.grades .btns { gap: 6px; }
+.grades button { min-block-size: 44px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); font-family: var(--body); font-size: 15px; }
+.grades button[aria-pressed="true"], .chips button[aria-pressed="true"], .uchips [data-u][aria-pressed="true"], .forms button[aria-pressed="true"] { background: var(--soft); border-color: var(--accent); color: var(--soft-ink); }
+.uchips [data-u][aria-pressed="true"] .un { color: var(--soft-ink); }
+.chips button { font-family: var(--body); border: 1px solid var(--line); background: var(--paper); font-size: 14px; display: inline-flex; align-items: center; gap: 6px; }
+.si { inline-size: 20px; block-size: 20px; flex: none; color: var(--accent); }
+.uchips [data-u] { border: 1px solid var(--line); background: var(--paper); border-radius: 8px; }
+.myhome .only[aria-pressed="true"] { background: var(--soft); border-color: var(--accent); }
+.more { border-block: 1px solid var(--line); }
+.countbar { padding-block: 18px 2px; border-block-end: 1px solid var(--line); }
+#count strong { font-family: var(--body); font-weight: 700; }
+.textbtn { color: var(--soft-ink); }
+/* まん中：テーマの棚を「表紙・札・題名」の行で */
+.shelf { padding-block-start: 32px; }
+.shelf .wrap { padding-inline: 0; max-inline-size: none; }
+.shelf-head { gap: 4px 10px; }
+.shelf h2 { font-family: var(--body); font-weight: 700; font-size: 19px; line-height: 1.5; padding-block-end: 4px; background: linear-gradient(var(--accent), var(--accent)) left bottom / 2.2em 3px no-repeat; }
+.subj { font-size: 11px; border: 1px solid var(--line); color: var(--sub); border-radius: 4px; padding: 0 8px; }
+.season .subj { background: var(--soft); border-color: var(--soft); color: var(--soft-ink); }
+.units { font-size: 13px; }
+.spread { display: none; }
+.stnav { padding: 6px 0; }
+.stnav a { font-family: var(--body); border: 1px solid var(--line); background: var(--paper); font-size: 13px; min-block-size: 36px; }
+.subh { font-family: var(--body); font-size: 16px; margin-block-start: 18px; }
+.subh::before { background: var(--accent); inline-size: 8px; block-size: 8px; }
+.row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0; overflow: visible; margin: 0; scroll-snap-type: none; }
+.row > li { display: block; border-block-end: 1px solid var(--line); }
+.row .cover {
+  inline-size: 100%; block-size: auto; display: grid; grid-template-columns: 72px minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 4px 14px; align-items: start;
+  padding: 14px 4px 14px 0; border-radius: 0; background: none; color: var(--ink); box-shadow: none;
+}
+.row .cover::before { display: none; }
+.thumb {
+  grid-row: 1 / span 4; position: relative; inline-size: 72px; block-size: 98px; border-radius: 3px;
+  background: var(--kc) var(--wm, none) no-repeat center 36% / 38px 38px; box-shadow: 1px 2px 6px rgb(0 0 0 / 16%);
+}
+.thumb::before { content: ""; position: absolute; inset-block: 0; inset-inline-start: 5px; inline-size: 2px; background: rgb(255 255 255 / 22%); }
+.tk { position: absolute; inset-inline: 0; inset-block-end: 7px; text-align: center; color: #fff; font-size: 11px; font-weight: 700; }
+.meta { display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; }
+.tagk { display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--line); border-radius: 4px; padding: 0 8px 0 6px; font-size: 11px; font-weight: 700; line-height: 1.9; color: var(--sub); }
+.tagk svg { inline-size: 14px; block-size: 14px; color: var(--kc); }
+.tagg { background: var(--tint); border-radius: 4px; padding: 0 8px; font-size: 11px; font-weight: 700; line-height: 1.9; color: var(--sub); }
+.row .ttl { padding: 0; margin: 0; font-family: var(--body); font-weight: 700; font-size: 16px; line-height: 1.55; }
+.row .csub { padding: 0; margin: 0; font-size: 12px; color: var(--sub); font-weight: 400; }
+.row .foot { padding: 2px 0 0; margin: 0; gap: 4px; align-self: start; }
+.row .tag { background: var(--tint); font-size: 11px; line-height: 1.8; }
+.row .t-also { background: none; color: var(--sub); box-shadow: inset 0 0 0 1px var(--line); }
+.row .marks { inset-block-start: 18px; inset-inline-start: 4px; inset-inline-end: auto; }
+.row .marks span { inline-size: 22px; block-size: 22px; line-height: 22px; font-size: 13px; }
+.morebtn {
+  display: block; margin: 14px auto 0; min-block-size: 44px; padding-inline: 32px; border: 0; border-radius: 22px;
+  background: var(--soft); color: var(--soft-ink); text-decoration: none; font-weight: 700;
+}
+@media (hover: hover) { .row .cover:hover .ttl { text-decoration: underline; text-underline-offset: 3px; } .morebtn:hover { background: #fbd9ad; } }
+/* 右：季節とことば */
+.side { display: grid; gap: 28px; padding-block: 40px 0; align-content: start; }
+.sh { font-family: var(--body); font-weight: 700; font-size: 16px; padding-block-end: 6px; margin-block-end: 10px; border-block-end: 1px solid var(--line); background: linear-gradient(var(--accent), var(--accent)) left bottom / 2.2em 3px no-repeat; }
+.rank { list-style: none; margin: 0; padding: 0; display: grid; }
+.rank a { display: flex; gap: 12px; align-items: flex-start; padding-block: 10px; border-block-end: 1px solid var(--line); color: var(--ink); text-decoration: none; font-weight: 700; font-size: 14px; line-height: 1.5; }
+.rank small { display: block; font-weight: 400; font-size: 12px; color: var(--sub); }
+.rn { flex: none; inline-size: 26px; block-size: 26px; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; font-size: 13px; }
+.rank li:nth-child(n+4) .rn { background: #bdb6a8; }
+.kw { display: flex; flex-wrap: wrap; gap: 8px; }
+.kw button { min-block-size: 40px; padding: 0 14px; border: 0; border-radius: 4px; background: var(--tint); font-size: 14px; cursor: pointer; }
+.side .lead { font-size: 14px; color: var(--sub); }
+#tangen { padding-block: 48px 8px; }
+#tangen h2, #about h2 { font-family: var(--body); font-weight: 700; font-size: 19px; }
+footer { background: var(--tint); }
+.jump { background: var(--soft); color: var(--soft-ink); border-color: var(--accent); }
+@media (min-width: 700px) {
+  .row { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+  .hero { margin-inline: 0; }
+  .slide { border-radius: 6px; padding: 28px 70px 38px 40px; min-block-size: 260px; }
+  .collage { inline-size: 170px; block-size: 190px; }
+  .mc { inline-size: 92px; block-size: 128px; padding: 8px 9px; }
+  .mt { font-size: 13px; }
+  .sarrow { display: grid; place-items: center; position: absolute; inset-block-start: calc(50% - 22px); inline-size: 44px; block-size: 44px; border-radius: 50%; border: 0; background: rgb(255 255 255 / 92%); box-shadow: 0 1px 6px rgb(0 0 0 / 15%); cursor: pointer; }
+  .sarrow.prev { inset-inline-start: 8px; } .sarrow.next { inset-inline-end: 8px; }
+  .slide { padding-inline-start: 64px; }
+}
+@media (min-width: 1000px) {
+  .topin { grid-template-columns: auto minmax(0, 420px) auto; justify-content: space-between; padding-block: 12px; }
+  .top .search { grid-column: 2; grid-row: 1; }
+  .layout { grid-template-columns: 210px minmax(0, 1fr) 280px; grid-template-areas: "tag tag tag" "hero hero side" "pick center side"; column-gap: 32px; align-items: start; }
+  .tagline { grid-area: tag; }
+  .hero { grid-area: hero; }
+  .pick { grid-area: pick; margin-block-start: 28px; }
+  .center { grid-area: center; min-inline-size: 0; }
+  .side { grid-area: side; grid-row: 2 / span 2; padding-block-start: 0; }
+  .grades .btns { grid-template-columns: repeat(2, minmax(0, 1fr)); max-inline-size: none; }
+  .chips { flex-wrap: wrap; overflow: visible; margin-inline: 0; padding-inline: 0; }
+  .subjbox .chips { display: grid; gap: 0; }
+  .subjbox .chips button { justify-content: flex-start; inline-size: 100%; min-block-size: 50px; border: 0; border-block-end: 1px solid var(--line); border-radius: 0; padding-inline: 4px; background: none; font-size: 14px; }
+  .subjbox .chips button[aria-pressed="true"] { background: var(--soft); }
+  .uchips { display: grid; }
+  .uchips [data-u] { inline-size: 100%; }
+  .row { grid-template-columns: repeat(2, minmax(0, 1fr)); max-inline-size: none; margin: 0; }
+  .stnav { max-inline-size: none; margin: 0; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .slides { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
-<header class="top wrap">
+<header class="top">
+<div class="wrap topin">
 <div class="logo"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true"><ellipse cx="14" cy="22" rx="7" ry="4.5" fill="#c98a3a"/><path d="M14 19V9" stroke="#1f6b4a" stroke-width="2.4" stroke-linecap="round"/><path d="M14 13C9.5 13 6.5 10.5 6 6c4.6-.4 8 2.4 8 7z" fill="#2e7d5b"/><path d="M14 9.5c3.6 0 7-2.2 7.6-7-4.8 0-7.6 3-7.6 7z" fill="#58a37c"/></svg>興味のたね</div>
+<div class="search" role="search"><label for="q" class="vh">作品名や言葉で探す</label><input type="search" id="q" placeholder="作品名や言葉で探す（例：うちゅう、細胞、江戸）" autocomplete="off" enterkeyhint="search"></div>
 <nav class="topnav"><div class="mine" id="mine"><button type="button" data-mine="fav" aria-pressed="false" aria-label="お気に入り"><span aria-hidden="true">★</span><span class="n">0</span></button><button type="button" data-mine="done" aria-pressed="false" aria-label="見た・読んだ"><span aria-hidden="true">✓</span><span class="n">0</span></button></div><a href="#about">このサイトについて</a></nav>
+</div>
 </header>
 
-<main>
-<section class="hero wrap">
-<h1>勉強の単元から、<wbr>好きになれる<wbr>作品を探そう</h1>
-
-<svg class="sprout" width="92" height="128" viewBox="0 0 92 128" fill="none" aria-hidden="true"><ellipse cx="44" cy="113" rx="22" ry="12" fill="#c98a3a"/><path d="M38 108c3-3 8-4 13-2" stroke="#a96f27" stroke-width="2.5" stroke-linecap="round"/><path d="M44 103C44 80 45 66 44 44" stroke="#1f6b4a" stroke-width="5" stroke-linecap="round"/><path d="M44 72C25 73 11 62 8 41c21-3 36 10 36 31z" fill="#2e7d5b"/><path d="M44 50c15 1 33-9 37-33-22-1-37 13-37 33z" fill="#58a37c"/><circle cx="70" cy="62" r="5" fill="#f0c24b"/><circle cx="18" cy="20" r="3.5" fill="#f0c24b"/></svg>
-<p class="lead">習っている単元につながる漫画・アニメ・映画・本・ゲームを、学年ごとに集めました。</p>
+<main class="layout wrap">
+<h1 class="tagline">勉強の単元から、<wbr>好きになれる<wbr>作品を探そう</h1>
+<section class="hero" aria-label="特集">
+<div class="slides" id="slides"></div>
+<button type="button" class="sarrow prev" id="sprev" aria-label="前の特集"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button type="button" class="sarrow next" id="snext" aria-label="次の特集"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+<div class="dots" id="dots"></div>
 </section>
 
-<section class="pick wrap" id="pick" aria-label="作品名で探す、学年と教科で絞り込む">
-<div class="search" role="search"><label for="q">作品名や言葉で探す</label><input type="search" id="q" placeholder="例：うちゅうきょうだい、細胞、江戸" autocomplete="off" enterkeyhint="search"></div>
+<section class="pick" id="pick" aria-label="学年と教科で絞り込む">
 <fieldset class="grades"><legend>お子さんの学年</legend><div class="btns" id="f-stage"></div></fieldset>
-<fieldset class="subjbox"><legend class="vh">教科</legend><div class="chips" id="f-subj"></div></fieldset>
+<fieldset class="subjbox"><legend>教科</legend><div class="chips" id="f-subj"></div></fieldset>
 <fieldset class="unitbox"><legend>単元</legend><div class="uchips" id="f-unit"></div></fieldset>
 <fieldset class="myhome"><legend>うちにある物 <small>すぐ見られる作品が先に並びます</small></legend><div class="chips" id="f-myhome"></div></fieldset>
 <details class="more" id="more">
@@ -358,19 +508,28 @@ dialog::backdrop { background: rgb(30 42 35 / 55%); }
 <fieldset><legend>見られる所</legend><div class="chips" id="f-home"></div></fieldset>
 </div>
 </details>
-<div class="countbar"><p id="count" aria-live="polite"></p><button type="button" class="textbtn" id="reset" hidden>絞り込みをやめる</button></div>
-<p class="oldnote" id="oldnote" hidden></p>
 </section>
 
-<div id="minebar" class="wrap" hidden></div>
+<div class="center">
+<div class="countbar"><p id="count" aria-live="polite"></p><button type="button" class="textbtn" id="reset" hidden>絞り込みをやめる</button></div>
+<p class="oldnote" id="oldnote" hidden></p>
+
+<div id="minebar" hidden></div>
 <div id="list"></div>
 <div id="printlist"></div>
 
-<section id="tangen" class="wrap">
+<section id="tangen">
 <h2>単元から探す</h2>
 <p class="note">単元名を押すと、その単元につながる<span class="nowrap">作品だけを並べます。</span></p>
 <div id="uidx"></div>
 </section>
+</div>
+
+<aside class="side" aria-label="特集とことば">
+<section class="sbox"><h2 class="sh">いまの季節に</h2><ol class="rank" id="side-season"></ol></section>
+<section class="sbox"><h2 class="sh">ことばで探す</h2><div class="kw" id="side-kw"></div></section>
+<section class="sbox"><h2 class="sh">このサイトについて</h2><p class="lead">習っている単元につながる漫画・アニメ・映画・本・ゲームを、学年ごとに集めました。表紙を押すと、話してみたい問いと見られる所が出ます。</p><p><a href="#about">くわしく見る</a></p></section>
+</aside>
 </main>
 
 <footer id="about">
@@ -3949,6 +4108,18 @@ const P = {
   tv: '<rect x="3" y="8" width="18" height="11" rx="2"/><path d="M8 3.5l4 4.5 4-4.5"/>',
 };
 const icon = (g) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[g]}</svg>`;
+// 教科の絵（左の分類の一覧で使う）
+const SP = {
+  "すべて": '<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',
+  "理科": '<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/>',
+  "社会": '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.4 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.4-3.5-8.5s1-5.9 3.5-8.5z"/>',
+  "算数・数学": '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/>',
+  "国語": '<path d="M5 4h10l4 4v12H5z"/><path d="M9 9h6M9 13h6M9 17h4"/>',
+  "英語": '<path d="M4 5h11v8H9l-3 3v-3H4z"/><path d="M15 9h5v8h-2v3l-3-3h-4v-2"/>',
+  "情報": '<rect x="3.5" y="5" width="17" height="11" rx="1.5"/><path d="M8 20h8M12 16v4M9 9l-2 2 2 2M15 9l2 2-2 2"/>',
+  "芸術・体育・家庭": '<path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.8 1.8-1.7 0-1.2-1-1.6-1-2.6 0-.9.7-1.7 1.8-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="14.5" cy="7" r="1"/>',
+};
+const sIcon = (v) => SP[v] ? `<svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SP[v]}</svg>` : "";
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const wb = (s) => esc(s).replace(/\|/g, "<wbr>");
 const plain = (s) => String(s).replace(/\|/g, "");
@@ -4036,7 +4207,7 @@ function themeDone(ti) {
 }
 const progHtml = (ti) => { const d = themeDone(ti); return d ? `${sproutSvg(sproutLv(d))}${d}作品 見た・読んだ` : ""; };
 // 季節と行事の棚（月で切りかえる。作品はテーマ・段・種類の条件で今あるデータから選ぶ）
-const SEASONS = [{"m":[12,1],"t":"冬休みに一気に読む長い漫画","sub":"全15巻以上の、読みごたえのある漫画です。図書館でまとめて借りるのにも向いています。","k":"^漫画$","where":"全(1[5-9]|[2-9]\\d|\\d{3})巻","max":16},{"m":[12,1],"t":"お正月に家族で見る映画","sub":"家族みんなで見られる映画とアニメ映画を集めました。","k":"映画","theme":"ふしぎ|虫と生き物|恐竜|月と星|音楽|料理|家族|スポーツ","max":16},{"m":[1],"t":"百人一首とかるた","sub":"お正月のかるたの前に。歌の意味や歌人の物語が分かります。","st":"百人一首","max":14},{"m":[2],"t":"雪と氷、寒い所のくらし","sub":"南極や北極、雪山が舞台の作品です。","st":"海と極地|森・川・山","n":"南極|北極|氷|雪|極寒|ペンギン|シロクマ|ホッキョク|冬|山","max":14},{"m":[3,9],"t":"地震と防災を家で話す","sub":"3月11日と9月1日（防災の日）の前後に、家族で備えを話すきっかけに。","st":"地震・津波・火山|防災・救助","max":16},{"m":[3,4],"t":"新しい学年の前に、仕事と将来を考える","sub":"いろいろな仕事を知ると、勉強する理由が見えてきます。","theme":"いろいろな職業|はたらく人","st":"^$|いろいろな仕事|会社ではたらく","max":16},{"m":[4,5],"t":"部活や習い事を始めたくなる","sub":"スポーツや音楽にのめりこむ主人公たちの物語です。","theme":"スポーツ|音楽","k":"漫画|アニメ","max":16},{"m":[5,6],"t":"生き物を育てる・観察する","sub":"虫や植物が元気になる季節です。育て方や観察のコツが分かります。","st":"昆虫|植物","max":16},{"m":[6],"t":"雨の日に、天気と雲のふしぎ","sub":"梅雨の空を見上げたくなる作品です。","st":"天気と雲","max":14},{"m":[7,8],"t":"夏休みの自由研究の前に","sub":"実験や観察のヒントになる学習漫画と番組です。","n":"実験|自由研究|理科ダマン|発明|でんじろう|科学","k":"学習漫画|本|番組","max":18},{"m":[7,8],"t":"夏の夜に、星と宇宙","sub":"星座や宇宙飛行士の物語です。夜空を見る前に。","theme":"月と星と宇宙","max":16},{"m":[8],"t":"8月は戦争と平和を考える","sub":"終戦の日の前後に。重い内容の作品には注意の印があります。","theme":"戦争と平和","st":"戦争の中のくらし|原爆・沖縄・空襲","max":16},{"m":[10],"t":"読書の秋に、賞を取った小説","sub":"直木賞・芥川賞・本屋大賞などに選ばれた小説です。","k":"小説","where":"賞","max":18},{"m":[10,11],"t":"芸術の秋に、絵と音楽","sub":"画家や音楽家の物語、美術館に行きたくなる作品です。","st":"画家と名画|ピアノ・クラシック|絵を描く","max":16},{"m":[11],"t":"食欲の秋に、料理と食べ物","sub":"作ってみたくなる料理の漫画やアニメです。","theme":"料理と食べ物","st":"家のごはん|お菓子・パン","max":16}];
+const SEASONS = [{"m":[12,1],"t":"冬休みに一気に読む長い漫画","sub":"全15巻以上の、読みごたえのある漫画です。図書館でまとめて借りるのにも向いています。","k":"^漫画$","where":"全(1[5-9]|[2-9]\\d|\\d{3})巻","max":16,"tw":"冬休みに|一気に|読む|長い|漫画"},{"m":[12,1],"t":"お正月に家族で見る映画","sub":"家族みんなで見られる映画とアニメ映画を集めました。","k":"映画","theme":"ふしぎ|虫と生き物|恐竜|月と星|音楽|料理|家族|スポーツ","max":16,"tw":"お正月に|家族で|見る映画"},{"m":[1],"t":"百人一首とかるた","sub":"お正月のかるたの前に。歌の意味や歌人の物語が分かります。","st":"百人一首","max":14,"tw":"百人一首とかる|た"},{"m":[2],"t":"雪と氷、寒い所のくらし","sub":"南極や北極、雪山が舞台の作品です。","st":"海と極地|森・川・山","n":"南極|北極|氷|雪|極寒|ペンギン|シロクマ|ホッキョク|冬|山","max":14,"tw":"雪と|氷、|寒い|所のくらし"},{"m":[3,9],"t":"地震と防災を家で話す","sub":"3月11日と9月1日（防災の日）の前後に、家族で備えを話すきっかけに。","st":"地震・津波・火山|防災・救助","max":16,"tw":"地震と|防災を|家で|話す"},{"m":[3,4],"t":"新しい学年の前に、仕事と将来を考える","sub":"いろいろな仕事を知ると、勉強する理由が見えてきます。","theme":"いろいろな職業|はたらく人","st":"^$|いろいろな仕事|会社ではたらく","max":16,"tw":"新しい|学年の|前に、|仕事と|将来を|考える"},{"m":[4,5],"t":"部活や習い事を始めたくなる","sub":"スポーツや音楽にのめりこむ主人公たちの物語です。","theme":"スポーツ|音楽","k":"漫画|アニメ","max":16,"tw":"部活や|習い事を|始めたくなる"},{"m":[5,6],"t":"生き物を育てる・観察する","sub":"虫や植物が元気になる季節です。育て方や観察のコツが分かります。","st":"昆虫|植物","max":16,"tw":"生き物を|育てる・観察する"},{"m":[6],"t":"雨の日に、天気と雲のふしぎ","sub":"梅雨の空を見上げたくなる作品です。","st":"天気と雲","max":14,"tw":"雨の|日に、|天気と|雲の|ふしぎ"},{"m":[7,8],"t":"夏休みの自由研究の前に","sub":"実験や観察のヒントになる学習漫画と番組です。","n":"実験|自由研究|理科ダマン|発明|でんじろう|科学","k":"学習漫画|本|番組","max":18,"tw":"夏休みの|自由研究の|前に"},{"m":[7,8],"t":"夏の夜に、星と宇宙","sub":"星座や宇宙飛行士の物語です。夜空を見る前に。","theme":"月と星と宇宙","max":16,"tw":"夏の|夜に、|星と|宇宙"},{"m":[8],"t":"8月は戦争と平和を考える","sub":"終戦の日の前後に。重い内容の作品には注意の印があります。","theme":"戦争と平和","st":"戦争の中のくらし|原爆・沖縄・空襲","max":16,"tw":"8月は|戦争と|平和を|考える"},{"m":[10],"t":"読書の秋に、賞を取った小説","sub":"直木賞・芥川賞・本屋大賞などに選ばれた小説です。","k":"小説","where":"賞","max":18,"tw":"読書の|秋に、|賞を|取った|小説"},{"m":[10,11],"t":"芸術の秋に、絵と音楽","sub":"画家や音楽家の物語、美術館に行きたくなる作品です。","st":"画家と名画|ピアノ・クラシック|絵を描く","max":16,"tw":"芸術の|秋に、|絵と|音楽"},{"m":[11],"t":"食欲の秋に、料理と食べ物","sub":"作ってみたくなる料理の漫画やアニメです。","theme":"料理と食べ物","st":"家のごはん|お菓子・パン","max":16,"tw":"食欲の|秋に、|料理と|食べ物"}];
 function seasonShelves() {
   const mon = new Date().getMonth() + 1;
   return SEASONS.filter((x) => x.m.includes(mon)).map((x, si) => {
@@ -4120,8 +4291,10 @@ function coverOf(ti, wi, w, grp) {
   const alsoTag = grp ? `<span class="tag t-also">${esc(others.join("・")).replace(/・/g, "・<wbr>")}も</span>`
     : w.also ? `<span class="tag t-also">${esc(w.also).replace(/・/g, "・<wbr>")}もあり</span>` : "";
   const tags = w.h.split(" ").filter((x) => TAG[x]).map((x) => `<span class="tag t-${x}">${TAG[x]}</span>`).join("");
+  const kl = esc(w.k.split("・")[0]);
   return `<li><button type="button" class="cover k-${g}" data-t="${ti}" data-w="${wi}"${grp ? ` data-g="${grp.map((x) => x[1]).join(",")}"` : ""} aria-haspopup="dialog">`
-    + `<span class="band">${icon(g)}<span class="kl">${esc(w.k.split("・")[0])}</span><span class="age">${esc(gShort(w.g))}</span></span>`
+    + `<span class="thumb" aria-hidden="true"><span class="tk">${kl}</span></span>`
+    + `<span class="meta"><span class="tagk">${icon(g)}${kl}</span><span class="tagg">${esc(gShort(w.g))}</span></span>`
     + `<span class="ttl ${size}">${wb(t)}</span>${w.cs && !grp ? `<span class="csub">${wb(w.cs)}</span>` : ""}`
     + `<span class="foot">${tags}${alsoTag}${w.warn ? '<span class="tag t-warn">注意あり</span>' : ""}</span>`
     + marksOf(grp ? grp.map(([x]) => x.n) : [w.n])
@@ -4182,7 +4355,7 @@ function render() {
     if (shown++ >= EAGER && lazyIO) {
       LAZY.set(String(ti), body);
       // 組み立てる前も、だいたいの高さを取っておく（スクロール位置がとばないように）
-      main = `<div class="lazy" data-k="${ti}" style="min-block-size: ${rows.length * 270}px"></div>`;
+      main = `<div class="lazy" data-k="${ti}" style="min-block-size: ${rows.length * 430}px"></div>`;
     }
     return `<section class="shelf" aria-labelledby="th-${ti}"><div class="shelf-head wrap"><span class="subj">${esc(th.s)}</span>`
       + `<h2 id="th-${ti}">${wb(th.t)}</h2><span class="cnt">${gs.length}作品</span><span class="prog" id="prog-${ti}">${progHtml(ti)}</span></div><div class="shelf-sub wrap">${units}${spread}</div>`
@@ -4273,7 +4446,7 @@ function renderIdx() {
 
 function chips(key, values) {
   const box = document.getElementById("f-" + key);
-  box.innerHTML = ["すべて", ...values].map((v) => `<button type="button" data-v="${esc(v)}" aria-pressed="false">${esc(v)}</button>`).join("");
+  box.innerHTML = ["すべて", ...values].map((v) => `<button type="button" data-v="${esc(v)}" aria-pressed="false">${key === "subj" ? sIcon(v) : ""}${esc(v)}</button>`).join("");
   box.addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
@@ -4393,14 +4566,14 @@ document.getElementById("uidx").addEventListener("click", (e) => {
   if (b) pickUnit(b.dataset.u, true);
 });
 
-// パソコン幅では、棚を2段までにして「もっと見る」で残りを出す
+// 棚は数段だけ出して「もっと見る」で残りを出す
 const wide = matchMedia("(min-width: 900px)");
 function clampRow(btn) {
   const row = document.getElementById(btn.getAttribute("aria-controls"));
   const items = [...row.children];
   const full = btn.getAttribute("aria-expanded") === "true";
-  const cols = wide.matches ? getComputedStyle(row).gridTemplateColumns.split(" ").length : Infinity;
-  let lim = cols * 2;
+  const cols = getComputedStyle(row).gridTemplateColumns.split(" ").length;
+  let lim = cols * (wide.matches ? 3 : 4); // 行の一覧を、PCは3段・スマホは4件まで出して「もっと見る」
   if (items.length - lim <= 2) lim = items.length; // 残りが1〜2作品なら全部出す
   items.forEach((li, i) => li.classList.toggle("over", !full && i >= lim));
   btn.hidden = items.length <= lim;
@@ -4563,6 +4736,66 @@ try { startUnit = new URLSearchParams(location.search).get("unit") || ""; } catc
 let sharedList = "";
 try { sharedList = new URLSearchParams(location.search).get("list") || ""; } catch (e) { /* 読めなければふつうに開く */ }
 renderMyHome();
+// 上の特集（今月の季節の棚と、日替わりのテーマ3つ）と、右の欄
+const FEAT = (() => {
+  const mon = new Date().getMonth() + 1;
+  const out = [];
+  SEASONS.filter((x) => x.m.includes(mon)).forEach((x, si) => {
+    const re = (k) => x[k] ? new RegExp(x[k]) : null;
+    const rt = re("theme"), rs = re("st"), rk = re("k"), rw = re("where"), rn = re("n");
+    const ws = [];
+    T.forEach((th) => { if (rt && !rt.test(plain(th.t))) return; for (const w of th.w) if ((!rs || rs.test(w.st || "")) && (!rk || rk.test(w.k)) && (!rw || rw.test(w.where)) && (!rn || rn.test(w.n))) ws.push(w); });
+    if (ws.length >= 3) out.push({ badge: "いまの季節に", t: x.t, tw: x.tw, sub: x.sub, go: "ss-" + si, ws, n: Math.min(ws.length, x.max || 14) });
+  });
+  const day = Math.floor(Date.now() / 864e5);
+  const big = T.map((th, ti) => [th, ti]).filter(([th]) => th.w.length >= 30);
+  for (let k = 0; k < 3 && big.length; k++) {
+    const [th, ti] = big[(day + k * 11) % big.length];
+    if (out.some((x) => x.go === "th-" + ti)) continue;
+    out.push({ badge: th.s, t: plain(th.t), sub: th.memo ? plain(th.memo) : `${th.s}の単元につながる作品を集めました。`, go: "th-" + ti, ws: th.w, n: groupWorks(th.w.map((w, wi) => [w, wi])).length });
+  }
+  return out;
+})();
+const slides = document.getElementById("slides");
+const dots = document.getElementById("dots");
+slides.innerHTML = FEAT.map((f, i) => {
+  const seen = new Set(), pickW = [];
+  for (const w of f.ws) { const b = baseOf(w); if (!seen.has(b) && pickW.length < 4) { seen.add(b); pickW.push(w); } }
+  return `<a class="slide c${i % 4}" href="#${f.go}" data-go="${f.go}" aria-label="${esc(f.t)}（${f.n}作品）"><span class="stext"><span class="sbadge">${esc(f.badge)}</span>`
+    + `<span class="stitle">${f.tw ? wb(f.tw) : esc(f.t)}</span><span class="ssub">${esc(f.sub)}</span><span class="smore">${f.n}作品を見る</span></span>`
+    + `<span class="collage" aria-hidden="true">${pickW.map((w) => `<span class="mc k-${kg(w.k)}"><span class="mk">${esc(w.k.split("・")[0])}</span><span class="mt">${esc(baseOf(w))}</span></span>`).join("")}</span></a>`;
+}).join("");
+dots.innerHTML = FEAT.map((f, i) => `<button type="button" data-i="${i}" aria-label="${i + 1}つめの特集" aria-current="${i === 0}"></button>`).join("");
+const slideTo = (i) => { const el = slides.children[i]; if (el) slides.scrollTo({ left: el.offsetLeft - slides.offsetLeft, behavior: "smooth" }); };
+const curSlide = () => Math.round(slides.scrollLeft / Math.max(1, slides.clientWidth));
+document.getElementById("sprev").addEventListener("click", () => slideTo((curSlide() - 1 + FEAT.length) % FEAT.length));
+document.getElementById("snext").addEventListener("click", () => slideTo((curSlide() + 1) % FEAT.length));
+dots.addEventListener("click", (e) => { const b = e.target.closest("[data-i]"); if (b) slideTo(Number(b.dataset.i)); });
+let st2;
+// slop-ok: 飾りではなく、いま見えている特集を下の点に示すため（iOS 16 は scrollend がない）
+slides.addEventListener("scroll", () => { clearTimeout(st2); st2 = setTimeout(() => { const c = curSlide(); dots.querySelectorAll("button").forEach((b, i) => b.setAttribute("aria-current", String(i === c))); }, 80); });
+// 特集を押したら、その棚へ。絞り込みで隠れていたら、絞り込みをやめてから
+function goShelf(id) {
+  let el = document.getElementById(id);
+  if (!el) { F.stage = "すべて"; resetFilters(); el = document.getElementById(id); }
+  if (!el) return;
+  hydrate(el.closest(".shelf"));
+  el.closest(".shelf").scrollIntoView({ block: "start" });
+}
+const goLink = (e) => { const a = e.target.closest("[data-go]"); if (!a) return; e.preventDefault(); goShelf(a.dataset.go); };
+slides.addEventListener("click", goLink);
+const sideSeason = document.getElementById("side-season");
+sideSeason.innerHTML = FEAT.map((f, i) => `<li><a href="#${f.go}" data-go="${f.go}"><span class="rn">${i + 1}</span><span class="rt">${esc(f.t)}<small>${esc(f.badge)}・${f.n}作品</small></span></a></li>`).join("");
+sideSeason.addEventListener("click", goLink);
+const KW = ["宇宙", "恐竜", "江戸", "戦国", "細胞", "天気", "昆虫", "料理", "プログラミング", "ことわざ", "お金", "星"];
+const kwBox = document.getElementById("side-kw");
+kwBox.innerHTML = KW.map((k) => `<button type="button" data-kw="${esc(k)}">${esc(k)}</button>`).join("");
+kwBox.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-kw]");
+  if (!b) return;
+  qInput.value = b.dataset.kw; F.q = fold(b.dataset.kw); F.mine = ""; render(); loadIkeys();
+  document.getElementById("count").scrollIntoView({ block: "start" });
+});
 if (sharedList) { for (const h of sharedList.split(".")) if (/^[0-9a-z]{1,8}$/.test(h)) MARKS.shared.add(h); F.mine = "shared"; render(); }
 else if (startUnit && UM[startUnit]) pickUnit(startUnit, true); else render();
 }
