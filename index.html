@@ -135,6 +135,7 @@ legend { padding: 0; font-size: 14px; font-weight: 700; color: var(--sub); margi
 .prog svg { inline-size: 20px; block-size: 20px; }
 #minebar { display: grid; gap: 10px; padding-block-start: 20px; }
 #minebar[hidden] { display: none; }
+[hidden] { display: none !important; } /* display を指定した部品でも hidden を効かせる */
 #minebar .btnrow { display: flex; flex-wrap: wrap; gap: 8px; }
 #minebar button, #minebar .copied { min-block-size: 44px; padding: 0 16px; border-radius: 22px; border: 1.5px solid var(--leaf); background: var(--card); color: var(--leaf); font-weight: 700; font-size: 14px; cursor: pointer; }
 #minebar input { inline-size: 100%; min-block-size: 44px; padding: 6px 12px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--card); font: inherit; font-size: 16px; }
@@ -273,7 +274,8 @@ dialog {
 }
 dialog::backdrop { background: rgb(30 42 35 / 55%); }
 .sheet { padding: 8px 20px 24px; display: flex; flex-direction: column; gap: 16px; }
-.sheet-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.sheet-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; position: sticky; inset-block-start: 0; z-index: 2; background: var(--paper); margin: -8px -20px 0; padding: 8px 20px; }
+.closewide { min-block-size: 48px; inline-size: 100%; border-radius: 24px; border: 1.5px solid var(--line); background: var(--card); color: var(--ink); font-weight: 700; font-size: 15px; cursor: pointer; }
 .crumb { font-size: 13px; font-weight: 700; color: var(--sub); }
 .close {
   flex: none; inline-size: 44px; block-size: 44px; border-radius: 22px; border: 1.5px solid var(--line); background: var(--card);
@@ -4494,12 +4496,16 @@ function openWork(c, pickW) {
     + (isBook(w.k) ? `<a class="lib" href="${esc(lib(w))}" rel="noopener" target="_blank">図書館で借りる（カーリル）</a>` : "")
     + `<a class="wlink" id="w-link" hidden>作品ページを見る</a>`
     + (a ? `<a class="amz" href="${esc(a)}" rel="sponsored noopener" target="_blank">${amzLabel(w.k)}${AMZ_TAG ? "<small>（広告）</small>" : ""}</a>` : "")
-    + `</div></div>`;
+    + `</div><form method="dialog"><button class="closewide">とじる</button></form></div>`;
   dlg.dataset.n = w.n;
   fillIntro(w);
   dlg.setAttribute("aria-labelledby", "w-title");
   lastCover = c;
-  if (!dlg.open) dlg.showModal();
+  if (!dlg.open) {
+    dlg.showModal();
+    // 端末の「戻る」で小窓を閉じられるよう、履歴を1つ積む
+    try { if (!(history.state && history.state.kyomiDlg)) history.pushState({ kyomiDlg: 1 }, ""); } catch (e) { /* 積めなければ戻るで前のページへ */ }
+  }
   if (pickW != null) dlg.querySelector(`[data-form="${cur}"]`).focus();
 }
 dlg.addEventListener("click", (e) => {
@@ -4521,7 +4527,7 @@ dlg.addEventListener("click", (e) => {
   const f = e.target.closest("[data-form]");
   if (f && lastCover) { openWork(lastCover, Number(f.dataset.form)); return; }
   const b = e.target.closest(".ub");
-  if (b) { lastCover = null; dlg.close(); pickUnit(b.dataset.u, true); }
+  if (b) { lastCover = null; keepHist = true; dlg.close(); pickUnit(b.dataset.u, true); }
 });
 dlg.addEventListener("input", (e) => {
   if (e.target.id !== "note") return;
@@ -4529,7 +4535,17 @@ dlg.addEventListener("input", (e) => {
   if (v) NOTES[dlg.dataset.n] = v; else delete NOTES[dlg.dataset.n];
   try { localStorage.setItem("kyomi-notes", JSON.stringify(NOTES)); } catch (err) { /* 保存できなければその場だけ */ }
 });
-dlg.addEventListener("close", () => { if (lastCover && lastCover.isConnected) lastCover.focus(); });
+let closingByBack = false, keepHist = false;
+window.addEventListener("popstate", () => { if (dlg.open) { closingByBack = true; dlg.close(); } });
+dlg.addEventListener("close", () => {
+  // ×・Escape・外側で閉じたときは、積んだ履歴を戻しておく
+  // 単元へ移るときは、戻すと画面の位置まで戻ってしまうので、積んだ履歴を空の状態に書きかえる
+  if (!closingByBack && history.state && history.state.kyomiDlg) {
+    try { if (keepHist) history.replaceState(null, ""); else history.back(); } catch (e) { /* 戻せなくても閉じる */ }
+  }
+  closingByBack = false; keepHist = false;
+  if (lastCover && lastCover.isConnected) lastCover.focus();
+});
 
 // 下まで読み進めたら「学年を変える」を出す
 const jump = document.getElementById("jump");
