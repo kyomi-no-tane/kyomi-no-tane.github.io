@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "興味のたね", "item": "https://kyomi-no-tane.github.io/"}, {"@type": "ListItem", "position": 2, "name": "テーマ一覧", "item": "https://kyomi-no-tane.github.io/list/"}, {"@type": "ListItem", "position": 3, "name": "料理と食べ物", "item": "https://kyomi-no-tane.github.io/theme/ryori/"}, {"@type": "ListItem", "position": 4, "name": "家のごはん", "item": "https://kyomi-no-tane.github.io/theme/ryori/gohan/"}, {"@type": "ListItem", "position": 5, "name": "私の家政夫ナギサさん", "item": "https://kyomi-no-tane.github.io/work/watashi-no-kasei-otto-nagisa-san/"}]}, {"@type": "TVSeries", "name": "私の家政夫ナギサさん（ドラマ）", "inLanguage": "ja", "url": "https://kyomi-no-tane.github.io/work/watashi-no-kasei-otto-nagisa-san/", "description": "製薬会社で働く28歳の女性メイが主人公のテレビドラマです。仕事はできるのに家事が苦手なメイの部屋に、50代の男性家政夫ナギサさんがやって来ます。料理や掃除を手際よくこなすナギサさんとの暮らしを通して、メイの考え方が変わっていきます。", "typicalAgeRange": "12-"}]}</script>
 <style>
-:root { color-scheme: light; --paper: #f4f1e8; --card: #fffdf7; --ink: #1e2a23; --sub: #3f4b43; --line: #d5cfbe; --leaf: #1f6b4a; --warn: #9a2a1e;
+:root { color-scheme: light; --paper: #fff; --card: #fff; --tint: #f5f3ee; --soft: #fdf1e0; --ink: #333; --sub: #5f5f5f; --line: #e4e1da; --leaf: #1f6b4a; --accent: #e8892b; --warn: #9a2a1e;
   --display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
   --body: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", "Yu Gothic", sans-serif; }
 *, ::before, ::after { box-sizing: border-box; }
@@ -35,8 +35,8 @@ a { color: var(--leaf); text-underline-offset: 3px; }
 h1 { font-size: 1.6rem; margin-block: 4px 12px; }
 .lead { margin-block-end: 12px; max-inline-size: 42em; }
 .note { color: var(--sub); font-size: .9375rem; margin-block-end: 12px; }
-h2 { font-size: 1.25rem; margin-block: 28px 12px; }
-h2.sm { font-size: 1rem; margin-block: 20px 8px; }
+h2 { font-size: 1.25rem; margin-block: 28px 12px; padding-block-end: 6px; border-block-end: 1px solid var(--line); background: linear-gradient(var(--accent), var(--accent)) left bottom / 2.2em 3px no-repeat; }
+h2.sm { font-size: 1rem; margin-block: 20px 8px; border: 0; background: none; padding: 0 0 0 10px; border-inline-start: 3px solid var(--accent); }
 .n { font-family: var(--body); font-size: .8125rem; font-weight: 400; color: var(--sub); margin-inline-start: .6em; }
 .works { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .w { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; display: grid; gap: 4px; align-content: start; font-size: .9375rem; }
@@ -49,15 +49,15 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; }
 .lb { display: inline-block; font-size: .75rem; font-weight: 700; color: var(--sub); border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; margin-inline-end: 6px; line-height: 1.6; }
 .warn { color: var(--warn); }
 .wt { display: inline-block; margin: 0 6px 4px 0; padding: 0 8px; border: 1px solid var(--warn); border-radius: 12px; font-size: 13px; line-height: 1.7; font-weight: 700; }
-.q { background: #f7f0d9; border-radius: 4px; padding: 4px 8px; }
+.q { background: var(--soft); border-radius: 4px; padding: 4px 8px; }
 .amz { font-size: .875rem; }
 .amz + .amz { margin-inline-start: 1.2em; }
 .more { margin-block-start: 10px; font-weight: 700; }
 .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips a { display: inline-block; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; color: var(--ink); min-block-size: 44px; line-height: 30px; }
-.chips a:hover { border-color: var(--leaf); }
+.chips a:hover { border-color: var(--accent); }
 .rel p { margin-block-end: 8px; max-inline-size: 42em; }
-footer { margin-block-start: 48px; border-block-start: 1px solid var(--line); padding-block: 20px 40px; font-size: .875rem; color: var(--sub); }
+footer { margin-block-start: 48px; background: var(--tint); padding-block: 20px 40px; font-size: .875rem; color: var(--sub); }
 footer p { margin-block-end: 6px; word-break: keep-all; overflow-wrap: anywhere; }
 footer a { display: inline-block; }
 @media (min-width: 720px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } h1 { font-size: 1.9rem; } }
@@ -72,8 +72,8 @@ footer a { display: inline-block; }
 .facts dt { font-size: .8125rem; font-weight: 700; color: var(--sub); padding-block-start: 2px; }
 .facts dd { margin: 0; word-break: keep-all; overflow-wrap: anywhere; }
 .age { font-family: var(--display); font-size: 1.25rem; font-weight: 700; }
-.talk { background: #f7f0d9; border-radius: 8px; padding: 14px 16px; }
-.talk h2 { margin-block: 0 6px; font-size: 1.0625rem; }
+.talk { background: var(--soft); border-radius: 8px; padding: 14px 16px; }
+.talk h2 { margin-block: 0 6px; font-size: 1.0625rem; border: 0; background: none; padding: 0; }
 .talk p { font-size: 1.0625rem; word-break: keep-all; overflow-wrap: anywhere; }
 .talk .hint { font-size: .875rem; color: var(--sub); margin-block-start: 6px; }
 .form { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; display: grid; gap: 4px; }
