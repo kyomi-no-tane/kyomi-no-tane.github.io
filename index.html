@@ -576,8 +576,8 @@ footer { background: var(--tint); }
 <button type="button" class="jump" id="jump" hidden>学年を変える</button>
 <dialog id="work"></dialog>
 
-<script src="/data-1.js?v=a812910acc" onerror="kyomiNG()"></script>
-<script src="/data-2.js?v=45c5b036ef" onerror="kyomiNG()"></script>
+<script src="/data-1.js?v=882006cdd7" onerror="kyomiNG()"></script>
+<script src="/data-2.js?v=4378cb3f96" onerror="kyomiNG()"></script>
 <script>
 {
 const AMZ_TAG = "kyominotane-22";
@@ -720,7 +720,10 @@ function seasonShelves() {
       + `<ul class="row" id="row-ss-${si}">${rowItems(top)}</ul><div class="wrap"><button type="button" class="textbtn morebtn" aria-expanded="false" aria-controls="row-ss-${si}" hidden>もっと見る</button></div></section>`;
   }).join("");
 }
-try { const o = JSON.parse(localStorage.getItem("kyomi-marks") || "{}"); for (const k of ["fav", "done"]) for (const n of o[k] || []) MARKS[k].add(n); } catch (e) { /* 読めなければ空から */ }
+// 題名を変えた作品（前の題名→いまの題名）。前の題名で付けた★✓とメモを、いまの題名に移す
+const RENAMED = {"チ。（漫画）":"チ。―地球の運動について―（漫画）","銀の匙（アニメ）":"銀の匙 Silver Spoon（アニメ）","銀の匙（実写映画）":"銀の匙 Silver Spoon（実写映画）","ピンポン THE ANIMATION":"ピンポン（アニメ）","19番目のカルテ 徳重晃の問診":"19番目のカルテ（漫画）","Dr.DMAT〜瓦礫の下のヒポクラテス〜":"Dr.DMAT（漫画）","MAJOR 2nd（メジャーセカンド）":"MAJOR 2nd（漫画）","エンゼルバンク〜転職代理人（ドラマ）":"エンゼルバンク（ドラマ）","キテレツ（ドラマ）":"キテレツ大百科（ドラマ）","フラジャイル 病理医岸京一郎の所見":"フラジャイル（漫画）","岳 -ガク-（実写映画）":"岳 みんなの山（実写映画）","最強王図鑑シリーズ":"最強王図鑑","寄生獣 セイの格率（アニメ）":"寄生獣（アニメ）","釣りバカ日誌 新入社員 浜崎伝助（ドラマ）":"釣りバカ日誌（ドラマ）","パリピ孔明 THE MOVIE（実写映画）":"パリピ孔明（実写映画）","ドリトル先生シリーズ":"ドリトル先生","DEATH NOTE":"DEATH NOTE（漫画）","ONE PIECE":"ONE PIECE（漫画）","SPY×FAMILY":"SPY×FAMILY（漫画）","こちら葛飾区亀有公園前派出所":"こちら葛飾区亀有公園前派出所（漫画）","ゲゲゲの鬼太郎":"ゲゲゲの鬼太郎（漫画）","ダンジョン飯":"ダンジョン飯（漫画）","ブラック・ジャック":"ブラック・ジャック（漫画）","メダリスト":"メダリスト（漫画）","名探偵コナン":"名探偵コナン（漫画）","聲の形":"聲の形（漫画）","寄生獣":"寄生獣（漫画）","岳 みんなの山":"岳 みんなの山（漫画）","銀の匙 Silver Spoon":"銀の匙 Silver Spoon（漫画）","エンゼルバンク":"エンゼルバンク（漫画）"};
+const nowName = (n) => RENAMED[n] || n;
+try { const o = JSON.parse(localStorage.getItem("kyomi-marks") || "{}"); for (const k of ["fav", "done"]) for (const n of o[k] || []) MARKS[k].add(nowName(n)); } catch (e) { /* 読めなければ空から */ }
 function saveMarks() {
   try { localStorage.setItem("kyomi-marks", JSON.stringify({ fav: [...MARKS.fav], done: [...MARKS.done] })); } catch (e) { /* 保存できなくても表示は変える */ }
 }
@@ -1130,7 +1133,7 @@ const dlg = document.getElementById("work");
 let lastCover = null;
 // 「✓見た・読んだ」のあとに出す次の一歩: 同じ単元の NHK for School（無料）と本、ひとこと感想（この端末だけに残す）
 const NOTES = {};
-try { Object.assign(NOTES, JSON.parse(localStorage.getItem("kyomi-notes") || "{}")); } catch (e) { /* 読めなければ空から */ }
+try { for (const [n, t] of Object.entries(JSON.parse(localStorage.getItem("kyomi-notes") || "{}"))) NOTES[nowName(n)] = t; } catch (e) { /* 読めなければ空から */ }
 function nextPicks(w) {
   const us = new Set(w.u), b0 = baseOf(w), tv = [], bk = [];
   const seen = new Set([b0]);
@@ -1330,7 +1333,11 @@ kwBox.addEventListener("click", (e) => {
   document.getElementById("count").scrollIntoView({ block: "start" });
 });
 featReady = true;
-if (sharedList) { for (const h of sharedList.split(".")) if (/^[0-9a-z]{1,8}$/.test(h)) MARKS.shared.add(h); F.mine = "shared"; render(); }
+if (sharedList) {
+  for (const h of sharedList.split(".")) if (/^[0-9a-z]{1,8}$/.test(h)) MARKS.shared.add(h);
+  for (const [n, t] of Object.entries(RENAMED)) if (MARKS.shared.has(hashN(n))) MARKS.shared.add(hashN(t));
+  F.mine = "shared"; render();
+}
 else if (startUnit && UM[startUnit]) pickUnit(startUnit, true); else render();
 document.documentElement.classList.remove("wait");
 }
