@@ -3,14 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ナビつき！つくってわかる はじめてゲームプログラミングは何歳から？ 遊べる所と親子で話す問い</title>
-<meta name="description" content="おすすめは小3から親と一緒に。2021年に任天堂から出たNintendo Switchのソフトです。「ノードン」と呼ばれるキャラクターをつないで、ゲームを作っていきます。">
+<title>ナビつき！つくってわかる はじめてゲームプログラミングは何歳から？ 8歳（小3）ごろから</title>
+<meta name="description" content="目安は8歳（小3）ごろから（親と一緒に）。CERO 教育・データベース。2021年に任天堂から出たNintendo Switchのソフトです。「ノードン」と呼ばれるキャラクターをつないで、ゲームを作っていきます。">
 <link rel="canonical" href="https://kyomi-no-tane.github.io/work/nabi-tsuki-tsukuttewakaru-hajimete-geemu/">
+<meta name="robots" content="max-image-preview:large">
+<link rel="alternate" type="application/atom+xml" title="興味のたね 新しく作ったページ・直したページ" href="/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="興味のたね">
 <meta property="og:url" content="https://kyomi-no-tane.github.io/work/nabi-tsuki-tsukuttewakaru-hajimete-geemu/">
-<meta property="og:title" content="ナビつき！つくってわかる はじめてゲームプログラミングは何歳から？ 遊べる所と親子で話す問い">
-<meta property="og:description" content="おすすめは小3から親と一緒に。2021年に任天堂から出たNintendo Switchのソフトです。「ノードン」と呼ばれるキャラクターをつないで、ゲームを作っていきます。">
+<meta property="og:title" content="ナビつき！つくってわかる はじめてゲームプログラミングは何歳から？ 8歳（小3）ごろから">
+<meta property="og:description" content="目安は8歳（小3）ごろから（親と一緒に）。CERO 教育・データベース。2021年に任天堂から出たNintendo Switchのソフトです。「ノードン」と呼ばれるキャラクターをつないで、ゲームを作っていきます。">
 <meta property="og:image" content="https://kyomi-no-tane.github.io/ogp.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -63,15 +65,26 @@ footer a { display: inline-block; }
 @media (min-width: 720px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } h1 { font-size: 1.9rem; } }
 @media (min-width: 1000px) { .works { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .intro { margin-block-end: 16px; }
-.intro h2 { margin-block: 4px 8px; }
+.intro h2 { margin-block: 24px 8px; }
 .intro h3 { font-size: 1rem; margin-block: 14px 4px; }
 .intro p { max-inline-size: 40em; word-break: keep-all; overflow-wrap: anywhere; }
 .forms-line { display: flex; flex-wrap: wrap; gap: 6px; margin-block: 4px 16px; padding: 0; list-style: none; }
-.facts { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 10px; margin-block-end: 8px; }
-.facts dl { margin: 0; display: grid; grid-template-columns: 5.5em 1fr; gap: 6px 12px; }
-.facts dt { font-size: .8125rem; font-weight: 700; color: var(--sub); padding-block-start: 2px; }
-.facts dd { margin: 0; word-break: keep-all; overflow-wrap: anywhere; }
-.age { font-family: var(--display); font-size: 1.25rem; font-weight: 700; }
+.ans { border: 2px solid var(--accent); border-radius: 8px; padding: 14px 16px; margin-block-end: 16px; max-inline-size: 50em; }
+.ans-age strong { font-family: var(--display); font-size: clamp(1.25rem, 6.2vw, 1.5rem); line-height: 1.4; margin-inline-end: 6px; white-space: nowrap; }
+.ans-age.each { display: grid; grid-template-columns: 4em 1fr; gap: 0 8px; align-items: baseline; }
+.ans-age.each strong { font-size: clamp(1rem, 4.8vw, 1.125rem); }
+.ans-age .form-of { font-weight: 700; word-break: keep-all; }
+.ans-age .how { font-weight: 700; color: var(--leaf); white-space: nowrap; }
+.why { margin-block: 8px 4px; max-inline-size: 42em; }
+.ans dd { word-break: keep-all; overflow-wrap: anywhere; }
+.ans dl { margin: 12px 0 0; display: grid; grid-template-columns: 5.5em 1fr; gap: 8px 12px; }
+.ans dt { font-size: .8125rem; font-weight: 700; color: var(--sub); padding-block-start: 3px; }
+.ans dd { margin: 0; }
+.scene { margin: 0; padding-inline-start: 1.2em; }
+.scene li + li { margin-block-start: 4px; }
+.basis { margin-block-start: 12px; font-size: .8125rem; color: var(--sub); }
+.tip h2 { margin-block: 24px 8px; }
+.tip p { max-inline-size: 42em; }
 .talk { background: var(--soft); border-radius: 8px; padding: 14px 16px; }
 .talk h2 { margin-block: 0 6px; font-size: 1.0625rem; border: 0; background: none; padding: 0; }
 .talk p { font-size: 1.0625rem; word-break: keep-all; overflow-wrap: anywhere; }
@@ -92,14 +105,14 @@ footer a { display: inline-block; }
 <header class="top"><div class="wrap"><a class="logo" href="/">興味のたね</a></div></header>
 <main class="wrap">
 <nav class="crumb"><a href="/">トップ</a> › <a href="/list/">テーマ一覧</a> › <a href="/theme/programming/">プログラミング</a> › <a href="/theme/programming/geemu-zukuri/">ゲームづくり</a> › <span>ナビつき！つくってわかる はじめてゲームプログラミング</span></nav>
-<h1>ナビつき！<wbr>つくって<wbr>わかる<wbr> はじめて<wbr>ゲーム<wbr>プログラミング</h1>
+<h1>ナビつき！<wbr>つくって<wbr>わかる<wbr> はじめて<wbr>ゲーム<wbr>プログラミングは<wbr>何歳から？</h1>
 <ul class="forms-line"><li><span class="kd k-game">ゲーム</span></li></ul>
+<section class="ans"><p class="ans-age"><span><strong>8歳（小3）ごろから</strong> <span class="how">親と一緒に</span></span></p><dl><dt>年齢区分</dt><dd>CERO 教育・データベース</dd><dt>遊べる所</dt><dd>Switchで<wbr>遊べる</dd></dl><p class="basis">年齢と学年は、このサイトが内容から考えた目安です。<a href="/policy/#meyasu">決め方を見る</a></p></section>
 <section class="intro"><h2>どんな作品？</h2><p>2021年に<wbr>任天堂から<wbr>出た<wbr>Nintendo Switchの<wbr>ソフトです。<wbr>「ノードン」と<wbr>呼ばれる<wbr>キャラクターを<wbr>つないで、<wbr>ゲームを<wbr>作っていきます。<wbr>ナビ役の<wbr>キャラクターの<wbr>説明に<wbr>したがって<wbr>何本かの<wbr>ゲームを<wbr>完成させた<wbr>あと、<wbr>自分で<wbr>考えた<wbr>ゲームを<wbr>自由に<wbr>作ることも<wbr>できます。</p><h3>ここで学べること</h3><p>ボタンを<wbr>押すと<wbr>何が<wbr>動くか、と<wbr>いう<wbr>入力と<wbr>出力の<wbr>つながりが<wbr>体で<wbr>分かります。<wbr>小学校の<wbr>「プログラミング学習」や<wbr>中学技術の<wbr>「情報と<wbr>プログラミング」で<wbr>学ぶ、<wbr>順番や<wbr>条件分けの<wbr>考え方の<wbr>入口に<wbr>なります。</p></section>
-<section class="facts"><dl><dt>何歳から</dt><dd><span class="age">小3から</span><br><strong>小3から<wbr>親と<wbr>一緒に</strong>（このサイトの目安）</dd><dt>年齢区分</dt><dd>CERO 教育・データベース</dd><dt>遊べる所</dt><dd>Switchで<wbr>遊べる</dd></dl></section>
-<section class="talk"><h2>見たあとに話してみよう</h2><p>作った<wbr>ゲームの<wbr>ルールを<wbr>説明してみて</p><p class="hint">答えは1つでなくて大丈夫です。子どもが話した「へえ」を広げてみてください。</p></section><section><h2>遊べる所</h2><ul class="formlist"><li class="form k-game"><h3>ナビつき！<wbr>つくって<wbr>わかる<wbr> はじめて<wbr>ゲーム<wbr>プログラミング</h3><p><span class="lb">遊べる所</span>Switchで<wbr>遊べる</p><p class="meta">Switch<wbr>（2021年発売、<wbr>3,480円）</p><p class="meta">種類：ゲーム　おすすめ：小3から親と一緒に</p><p class="meta">年齢区分：CERO 教育・データベース</p><p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p></li></ul></section><section class="rel"><h2>学校で習う単元とのつながり</h2><p>この作品は、次の単元の入口になります。</p><ul class="chips"><li><a href="/unit/g-prog/">小3・4 総合「プログラミング学習」</a></li><li><a href="/unit/j-gijutsu/">中学 技術「情報とプログラミング」</a></li><li><a href="/unit/h-kokyo/">高校 公民「公共・政治経済」</a></li><li><a href="/unit/h-joho/">高校 情報「情報」</a></li></ul></section><section class="rel"><h2>「ゲームづくり」のほかの作品</h2><ul class="rel-works"><li><a href="/work/suupaamariomeekaa-2/"><strong>スーパーマリオメーカー 2</strong><span class="meta">ゲーム・おすすめ 小3から一人で</span></a></li><li><a href="/work/new-game/"><strong>NEW GAME!</strong><span class="meta">漫画・おすすめ 中学から一人で</span></a></li><li><a href="/work/toukyou-toibokkusu/"><strong>東京トイボックス</strong><span class="meta">漫画・おすすめ 中学から一人で</span></a></li><li><a href="/work/doragonkuesuto-heno-michi/"><strong>ドラゴンクエストへの<wbr>道</strong><span class="meta">漫画・おすすめ 小5から一人で</span></a></li><li><a href="/work/16bit-senseeshon/"><strong>16bitセンセーション</strong><span class="meta">漫画・おすすめ 中学から</span></a></li><li><a href="/work/haisukoagaaru/"><strong>ハイスコアガール</strong><span class="meta">漫画・おすすめ 中学から</span></a></li></ul><p class="more"><a href="/theme/programming/geemu-zukuri/">「ゲームづくり」の作品をすべて見る</a></p></section>
+<section class="talk"><h2>遊んだあとに話してみよう</h2><p>作った<wbr>ゲームの<wbr>ルールを<wbr>説明してみて</p><p class="hint">答えは1つでなくて大丈夫です。子どもが話した「へえ」を広げてみてください。</p></section><section><h2>遊べる所</h2><ul class="formlist"><li class="form k-game"><h3>ナビつき！<wbr>つくって<wbr>わかる<wbr> はじめて<wbr>ゲーム<wbr>プログラミング</h3><p><span class="lb">遊べる所</span>Switchで<wbr>遊べる</p><p class="meta">Switch<wbr>（2021年発売、<wbr>3,480円）</p><p class="meta">種類：ゲーム　おすすめ：小3から親と一緒に</p><p class="meta">年齢区分：CERO 教育・データベース</p><p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p></li></ul></section><section class="rel"><h2>学校で習う単元とのつながり</h2><p>この作品は、次の単元の入口になります。</p><ul class="chips"><li><a href="/unit/g-prog/">小3・4 総合「プログラミング学習」</a></li><li><a href="/unit/j-gijutsu/">中学 技術「情報とプログラミング」</a></li><li><a href="/unit/h-kokyo/">高校 公民「公共・政治経済」</a></li><li><a href="/unit/h-joho/">高校 情報「情報」</a></li></ul></section><section class="rel"><h2>「ゲームづくり」のほかの作品</h2><ul class="rel-works"><li><a href="/work/suupaamariomeekaa-2/"><strong>スーパーマリオメーカー 2</strong><span class="meta">ゲーム・おすすめ 小3から一人で</span></a></li><li><a href="/work/new-game/"><strong>NEW GAME!</strong><span class="meta">漫画・おすすめ 中学から一人で</span></a></li><li><a href="/work/toukyou-toibokkusu/"><strong>東京トイボックス</strong><span class="meta">漫画・おすすめ 中学から一人で</span></a></li><li><a href="/work/doragonkuesuto-heno-michi/"><strong>ドラゴンクエストへの<wbr>道</strong><span class="meta">漫画・おすすめ 小5から一人で</span></a></li><li><a href="/work/16bit-senseeshon/"><strong>16bitセンセーション</strong><span class="meta">漫画・おすすめ 中学から</span></a></li><li><a href="/work/haisukoagaaru/"><strong>ハイスコアガール</strong><span class="meta">漫画・おすすめ 中学から</span></a></li></ul><p class="more"><a href="/theme/programming/geemu-zukuri/">「ゲームづくり」の作品をすべて見る</a></p></section><section class="rel"><h2>ほかの人気作品は何歳から？</h2><ul class="chips"><li><a href="/work/rukkubakku/">ルックバック<span class="n">12歳（中学生）</span></a></li><li><a href="/work/houkago-misuterikurabu/">放課後ミステリクラブ<span class="n">8歳（小3）</span></a></li><li><a href="/work/rimenbaa-mii/">リメンバー・ミー<span class="n">8歳（小3）</span></a></li><li><a href="/work/dr-stone/">Dr.STONE<span class="n">10歳（小5）</span></a></li><li><a href="/work/zeruda-no-densetsu-teiaazu-obu-za-kingud/">ゼルダの<wbr>伝説 ティアーズ オブ ザ キングダム<span class="n">12歳（中学生）</span></a></li><li><a href="/work/pokettomonsutaa-sukaaretto-baioretto/">ポケットモンスター スカーレット・<wbr>バイオレット<span class="n">6歳（小1）</span></a></li><li><a href="/work/zuutopia/">ズートピア<span class="n">8歳（小3）</span></a></li><li><a href="/work/bungou-sutoreidoggusu/">文豪ストレイドッグス<span class="n">12歳（中学生）</span></a></li></ul><p class="more"><a href="/nansai/">年齢のめやす早見表を見る</a></p></section>
 </main>
 <footer><div class="wrap">
-<p><a href="/">トップページ</a>　<a href="/list/">テーマと学年から探す</a>　<a href="/about/">このサイトについて</a>　<a href="/policy/">編集方針</a>　<a href="/privacy/">プライバシー</a></p>
+<p><a href="/">トップページ</a>　<a href="/list/">テーマと学年から探す</a>　<a href="/nansai/">何歳から？ 早見表</a>　<a href="/about/">このサイトについて</a>　<a href="/policy/">編集方針</a>　<a href="/privacy/">プライバシー</a></p>
 <p>配信の状況は時期で変わります。<wbr>見る前に<wbr>アプリで<wbr>確かめてください。</p>
 <p class="amznote">Amazonのアソシエイトとして、興味のたねは適格販売により収入を得ています。「Amazonで探す」はアソシエイトのリンクです。</p>
 </div></footer>

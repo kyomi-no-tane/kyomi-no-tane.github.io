@@ -3,14 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>国宝は何歳から？ 読める所と親子で話す問い｜興味のたね</title>
-<meta name="description" content="おすすめは高校から。長崎の任侠の家に生まれた喜久雄は、ある事件ののち、大阪の歌舞伎役者の家に引き取られます。その家の息子、俊介とともに芸をみがき、女形として歌舞伎の世界を生きていきます。">
+<title>国宝は何歳から？ 15歳（高校生）ごろから｜暴力団や性的な場面がある</title>
+<meta name="description" content="目安は15歳（高校生）ごろから。気になる場面：暴力団や性的な場面がある。長崎の任侠の家に生まれた喜久雄は、ある事件ののち、大阪の歌舞伎役者の家に引き取られます。その家の息子、俊介とともに芸をみがき、女形として歌舞伎の世界を生きていきます。">
 <link rel="canonical" href="https://kyomi-no-tane.github.io/work/kokuhou/">
+<meta name="robots" content="max-image-preview:large">
+<link rel="alternate" type="application/atom+xml" title="興味のたね 新しく作ったページ・直したページ" href="/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="興味のたね">
 <meta property="og:url" content="https://kyomi-no-tane.github.io/work/kokuhou/">
-<meta property="og:title" content="国宝は何歳から？ 読める所と親子で話す問い｜興味のたね">
-<meta property="og:description" content="おすすめは高校から。長崎の任侠の家に生まれた喜久雄は、ある事件ののち、大阪の歌舞伎役者の家に引き取られます。その家の息子、俊介とともに芸をみがき、女形として歌舞伎の世界を生きていきます。">
+<meta property="og:title" content="国宝は何歳から？ 15歳（高校生）ごろから｜暴力団や性的な場面がある">
+<meta property="og:description" content="目安は15歳（高校生）ごろから。気になる場面：暴力団や性的な場面がある。長崎の任侠の家に生まれた喜久雄は、ある事件ののち、大阪の歌舞伎役者の家に引き取られます。その家の息子、俊介とともに芸をみがき、女形として歌舞伎の世界を生きていきます。">
 <meta property="og:image" content="https://kyomi-no-tane.github.io/ogp.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -63,15 +65,26 @@ footer a { display: inline-block; }
 @media (min-width: 720px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } h1 { font-size: 1.9rem; } }
 @media (min-width: 1000px) { .works { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .intro { margin-block-end: 16px; }
-.intro h2 { margin-block: 4px 8px; }
+.intro h2 { margin-block: 24px 8px; }
 .intro h3 { font-size: 1rem; margin-block: 14px 4px; }
 .intro p { max-inline-size: 40em; word-break: keep-all; overflow-wrap: anywhere; }
 .forms-line { display: flex; flex-wrap: wrap; gap: 6px; margin-block: 4px 16px; padding: 0; list-style: none; }
-.facts { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 10px; margin-block-end: 8px; }
-.facts dl { margin: 0; display: grid; grid-template-columns: 5.5em 1fr; gap: 6px 12px; }
-.facts dt { font-size: .8125rem; font-weight: 700; color: var(--sub); padding-block-start: 2px; }
-.facts dd { margin: 0; word-break: keep-all; overflow-wrap: anywhere; }
-.age { font-family: var(--display); font-size: 1.25rem; font-weight: 700; }
+.ans { border: 2px solid var(--accent); border-radius: 8px; padding: 14px 16px; margin-block-end: 16px; max-inline-size: 50em; }
+.ans-age strong { font-family: var(--display); font-size: clamp(1.25rem, 6.2vw, 1.5rem); line-height: 1.4; margin-inline-end: 6px; white-space: nowrap; }
+.ans-age.each { display: grid; grid-template-columns: 4em 1fr; gap: 0 8px; align-items: baseline; }
+.ans-age.each strong { font-size: clamp(1rem, 4.8vw, 1.125rem); }
+.ans-age .form-of { font-weight: 700; word-break: keep-all; }
+.ans-age .how { font-weight: 700; color: var(--leaf); white-space: nowrap; }
+.why { margin-block: 8px 4px; max-inline-size: 42em; }
+.ans dd { word-break: keep-all; overflow-wrap: anywhere; }
+.ans dl { margin: 12px 0 0; display: grid; grid-template-columns: 5.5em 1fr; gap: 8px 12px; }
+.ans dt { font-size: .8125rem; font-weight: 700; color: var(--sub); padding-block-start: 3px; }
+.ans dd { margin: 0; }
+.scene { margin: 0; padding-inline-start: 1.2em; }
+.scene li + li { margin-block-start: 4px; }
+.basis { margin-block-start: 12px; font-size: .8125rem; color: var(--sub); }
+.tip h2 { margin-block: 24px 8px; }
+.tip p { max-inline-size: 42em; }
 .talk { background: var(--soft); border-radius: 8px; padding: 14px 16px; }
 .talk h2 { margin-block: 0 6px; font-size: 1.0625rem; border: 0; background: none; padding: 0; }
 .talk p { font-size: 1.0625rem; word-break: keep-all; overflow-wrap: anywhere; }
@@ -92,14 +105,14 @@ footer a { display: inline-block; }
 <header class="top"><div class="wrap"><a class="logo" href="/">興味のたね</a></div></header>
 <main class="wrap">
 <nav class="crumb"><a href="/">トップ</a> › <a href="/list/">テーマ一覧</a> › <a href="/theme/ongaku/">音楽</a> › <a href="/theme/ongaku/wagakki-dentougeinou/">和楽器・伝統芸能</a> › <span>国宝</span></nav>
-<h1>国宝</h1>
+<h1>国宝は<wbr>何歳から？</h1>
 <ul class="forms-line"><li><span class="kd k-book">小説</span></li></ul>
+<section class="ans"><p class="ans-age"><span><strong>15歳（高校生）ごろから</strong></span></p><dl><dt>気になる場面</dt><dd class="warn"><span class="wt">暴力・戦い</span><span class="wt">恋愛・性</span>暴力団や<wbr>性的な<wbr>場面が<wbr>ある</dd><dt>読める所</dt><dd>本屋・図書館</dd><dt>小さい子には</dt><dd><a href="/work/e-de-mite-tanoshii-hajimeteno-nagono-ong/">絵で<wbr>見て<wbr>楽しい<wbr>!はじめての<wbr>和の<wbr>音楽</a>（小3から）、<a href="/work/mashironooto/">ましろの<wbr>おと</a>（中学から）</dd></dl><p class="basis">年齢と学年は、このサイトが内容から考えた目安です。<a href="/policy/#meyasu">決め方を見る</a></p></section>
 <section class="intro"><h2>どんな作品？</h2><p>長崎の<wbr>任侠の<wbr>家に<wbr>生まれた<wbr>喜久雄は、<wbr>ある<wbr>事件ののち、<wbr>大阪の<wbr>歌舞伎役者の<wbr>家に<wbr>引き取られます。<wbr>その<wbr>家の<wbr>息子、<wbr>俊介とともに<wbr>芸を<wbr>みが<wbr>き、<wbr>女形と<wbr>して<wbr>歌舞伎の<wbr>世界を<wbr>生きていきます。<wbr>戦後から<wbr>長い<wbr>年月に<wbr>わたる<wbr>二人の<wbr>役者の<wbr>人生を<wbr>描いた、<wbr>吉田修一の<wbr>小説です。</p><h3>ここで学べること</h3><p>歌舞伎の<wbr>演目や、<wbr>女形と<wbr>いう<wbr>役の<wbr>あり方、<wbr>芸を<wbr>受けつぐ<wbr>家の<wbr>しくみに<wbr>目が<wbr>向きます。<wbr>高校の<wbr>音楽や<wbr>国語で<wbr>出てくる<wbr>日本の<wbr>伝統芸能を、<wbr>役者の<wbr>目から<wbr>考える<wbr>入口に<wbr>なります。</p></section>
-<section class="facts"><dl><dt>何歳から</dt><dd><span class="age">高校から</span><br>（このサイトの目安）</dd><dt>注意</dt><dd class="warn"><span class="wt">暴力・戦い</span><span class="wt">恋愛・性</span>暴力団や<wbr>性的な<wbr>場面が<wbr>ある</dd><dt>読める所</dt><dd>本屋・図書館</dd></dl></section>
-<section class="talk"><h2>見たあとに話してみよう</h2><p>歌舞伎の<wbr>芸を<wbr>極めるには、<wbr>何を<wbr>捨てる<wbr>必要が<wbr>あった？</p><p class="hint">答えは1つでなくて大丈夫です。子どもが話した「へえ」を広げてみてください。</p></section><section><h2>読める所</h2><ul class="formlist"><li class="form k-book"><h3>国宝</h3><p><span class="lb">読める所</span>本屋・図書館</p><p class="meta">本・<wbr>図書館<wbr>（トーハン年間ベストセラー 文庫で<wbr>2025年1位、<wbr>2026年12位）。<wbr>作：吉田修一</p><p class="meta">種類：小説　おすすめ：高校から</p><p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%9B%BD%E5%AE%9D%20%E5%90%89%E7%94%B0%E4%BF%AE%E4%B8%80&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%9B%BD%E5%AE%9D%20%E5%90%89%E7%94%B0%E4%BF%AE%E4%B8%80" rel="noopener">図書館で借りる</a></p></li></ul></section><section class="rel"><h2>学校で習う単元とのつながり</h2><p>この作品は、次の単元の入口になります。</p><ul class="chips"><li><a href="/unit/h-gendai/">高校 国語「現代文・文学」</a></li><li><a href="/unit/h-ongaku/">高校 芸術「音楽」</a></li></ul></section><section class="rel"><h2>「和楽器・伝統芸能」のほかの作品</h2><ul class="rel-works"><li><a href="/work/kono-oto-tomare/"><strong>この<wbr>音と<wbr>まれ!</strong><span class="meta">漫画・おすすめ 小5から一人で</span></a></li><li><a href="/work/mashironooto/"><strong>ましろの<wbr>おと</strong><span class="meta">漫画・おすすめ 中学から</span></a></li><li><a href="/work/hanayamata/"><strong>ハナヤマタ</strong><span class="meta">アニメ・おすすめ 小5から一人で</span></a></li><li><a href="/work/tsukikage-beibe/"><strong>月影ベイベ</strong><span class="meta">漫画・おすすめ 中学から</span></a></li><li><a href="/work/ichi-gen-no-kon/"><strong>一絃の<wbr>琴</strong><span class="meta">小説・おすすめ 高校から</span></a></li><li><a href="/work/uzu-imose-yama-fujo-teikin-tamashii-musu/"><strong>渦 妹背山婦女庭訓 魂結び</strong><span class="meta">小説・おすすめ 高校から</span></a></li></ul><p class="more"><a href="/theme/ongaku/wagakki-dentougeinou/">「和楽器・伝統芸能」の作品をすべて見る</a></p></section>
+<section class="talk"><h2>読んだあとに話してみよう</h2><p>歌舞伎の<wbr>芸を<wbr>極めるには、<wbr>何を<wbr>捨てる<wbr>必要が<wbr>あった？</p><p class="hint">答えは1つでなくて大丈夫です。子どもが話した「へえ」を広げてみてください。</p></section><section><h2>読める所</h2><ul class="formlist"><li class="form k-book"><h3>国宝</h3><p><span class="lb">読める所</span>本屋・図書館</p><p class="meta">本・<wbr>図書館<wbr>（トーハン年間ベストセラー 文庫で<wbr>2025年1位、<wbr>2026年12位）。<wbr>作：吉田修一</p><p class="meta">種類：小説　おすすめ：高校から</p><p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%9B%BD%E5%AE%9D%20%E5%90%89%E7%94%B0%E4%BF%AE%E4%B8%80&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%9B%BD%E5%AE%9D%20%E5%90%89%E7%94%B0%E4%BF%AE%E4%B8%80" rel="noopener">図書館で借りる</a></p></li></ul></section><section class="rel"><h2>学校で習う単元とのつながり</h2><p>この作品は、次の単元の入口になります。</p><ul class="chips"><li><a href="/unit/h-gendai/">高校 国語「現代文・文学」</a></li><li><a href="/unit/h-ongaku/">高校 芸術「音楽」</a></li></ul></section><section class="rel"><h2>「和楽器・伝統芸能」のほかの作品</h2><ul class="rel-works"><li><a href="/work/kono-oto-tomare/"><strong>この<wbr>音と<wbr>まれ!</strong><span class="meta">漫画・おすすめ 小5から一人で</span></a></li><li><a href="/work/mashironooto/"><strong>ましろの<wbr>おと</strong><span class="meta">漫画・おすすめ 中学から</span></a></li><li><a href="/work/hanayamata/"><strong>ハナヤマタ</strong><span class="meta">アニメ・おすすめ 小5から一人で</span></a></li><li><a href="/work/tsukikage-beibe/"><strong>月影ベイベ</strong><span class="meta">漫画・おすすめ 中学から</span></a></li><li><a href="/work/ichi-gen-no-kon/"><strong>一絃の<wbr>琴</strong><span class="meta">小説・おすすめ 高校から</span></a></li><li><a href="/work/uzu-imose-yama-fujo-teikin-tamashii-musu/"><strong>渦 妹背山婦女庭訓 魂結び</strong><span class="meta">小説・おすすめ 高校から</span></a></li></ul><p class="more"><a href="/theme/ongaku/wagakki-dentougeinou/">「和楽器・伝統芸能」の作品をすべて見る</a></p></section><section class="rel"><h2>ほかの人気作品は何歳から？</h2><ul class="chips"><li><a href="/work/kou-no-renkinjutsushi-fullmetal-alchemis/">鋼の<wbr>錬金術師 FULLMETAL ALCHEMIST<span class="n">12歳（中学生）</span></a></li><li><a href="/work/kun-no-mei-ha/">君の<wbr>名は。<span class="n">10歳（小5）</span></a></li><li><a href="/work/kindaichi-shounen-no-jikenbo/">金田一少年の<wbr>事件簿<span class="n">12歳（中学生）</span></a></li><li><a href="/work/slam-dunk/">SLAM DUNK<span class="n">10歳（小5）</span></a></li><li><a href="/work/gake-no-ueno-ponyo/">崖の<wbr>上の<wbr>ポニョ<span class="n">6歳（小1）</span></a></li><li><a href="/work/gin-no-saji-silver-spoon/">銀の<wbr>匙 Silver Spoon<span class="n">10歳（小5）</span></a></li><li><a href="/work/chiikawa/">ちいかわ<span class="n">8歳（小3）</span></a></li><li><a href="/work/one-piece/">ONE PIECE<span class="n">10歳（小5）</span></a></li></ul><p class="more"><a href="/nansai/">年齢のめやす早見表を見る</a></p></section>
 </main>
 <footer><div class="wrap">
-<p><a href="/">トップページ</a>　<a href="/list/">テーマと学年から探す</a>　<a href="/about/">このサイトについて</a>　<a href="/policy/">編集方針</a>　<a href="/privacy/">プライバシー</a></p>
+<p><a href="/">トップページ</a>　<a href="/list/">テーマと学年から探す</a>　<a href="/nansai/">何歳から？ 早見表</a>　<a href="/about/">このサイトについて</a>　<a href="/policy/">編集方針</a>　<a href="/privacy/">プライバシー</a></p>
 <p>配信の状況は時期で変わります。<wbr>見る前に<wbr>アプリで<wbr>確かめてください。</p>
 <p class="amznote">Amazonのアソシエイトとして、興味のたねは適格販売により収入を得ています。「Amazonで探す」はアソシエイトのリンクです。</p>
 </div></footer>

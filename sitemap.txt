@@ -3266,6 +3266,8 @@ https://kyomi-no-tane.github.io/grade/e34/
 https://kyomi-no-tane.github.io/grade/e56/
 https://kyomi-no-tane.github.io/grade/jh/
 https://kyomi-no-tane.github.io/grade/hs/
+https://kyomi-no-tane.github.io/nansai/
+https://kyomi-no-tane.github.io/season/fuyuyasumi/
 https://kyomi-no-tane.github.io/list/
 https://kyomi-no-tane.github.io/about/
 https://kyomi-no-tane.github.io/policy/
