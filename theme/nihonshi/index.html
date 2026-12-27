@@ -65,6 +65,18 @@ footer p { margin-block-end: 6px; word-break: keep-all; overflow-wrap: anywhere;
 footer a { display: inline-block; }
 @media (min-width: 720px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } h1 { font-size: 1.9rem; } }
 @media (min-width: 1000px) { .works { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.rel-works { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.rel-works a { display: grid; gap: 2px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; text-decoration: none; color: var(--ink); }
+.rel-works strong { color: var(--leaf); font-size: 1.0625rem; }
+.gist { font-size: .875rem; color: var(--sub); }
+.ser { font-size: .8125rem; color: var(--leaf); font-weight: 700; }
+.rel-works strong, .gist, .ser { word-break: keep-all; overflow-wrap: anywhere; }
+.chips .n { margin-inline-start: 6px; font-size: .8125rem; color: var(--sub); }
+.more-chips { margin-block-start: 4px; }
+.more-chips summary { inline-size: fit-content; padding-block: 10px; cursor: pointer; color: var(--leaf); font-weight: 700; }
+h2 .n { margin-inline-start: 10px; font-size: .875rem; font-weight: 400; color: var(--sub); }
+@media (min-width: 720px) { .rel-works { grid-template-columns: 1fr 1fr; } }
+
 </style>
 </head>
 <body>
@@ -72,7 +84,7 @@ footer a { display: inline-block; }
 <main class="wrap">
 <nav class="crumb"><a href="/">トップ</a> › <a href="/list/">テーマ一覧</a> › <span>日本の歴史</span></nav>
 <h1>日本の<wbr>歴史の<wbr>漫画・アニメ・映画・本など<wbr> おすすめ262作品</h1>
-<p class="lead">「日本の歴史」に興味を持つ入口になりそうな漫画・アニメ・映画・本などです。小学生から楽しめる作品を先に並べました。学年の目安と、見たり読んだりしたあとに親子で話したい問いをつけています。</p><h2 class="sm">小さなテーマから選ぶ</h2><ul class="chips"><li><a href="/theme/nihonshi/tsushi/">まずは通史（学習まんが）<span class="n">23</span></a></li><li><a href="/theme/nihonshi/kodai-heian/">古代〜平安<span class="n">27</span></a></li><li><a href="/theme/nihonshi/kamakura-muromachi/">鎌倉・室町<span class="n">16</span></a></li><li><a href="/theme/nihonshi/sengoku/">戦国<span class="n">88</span></a></li><li><a href="/theme/nihonshi/edo/">江戸<span class="n">39</span></a></li><li><a href="/theme/nihonshi/bakumatsu-meiji/">幕末・明治以降<span class="n">69</span></a></li></ul><section class="sub"><h2><a href="/theme/nihonshi/tsushi/">まずは通史（学習まんが）</a><span class="n">23作品</span></h2>
+<p class="lead">「日本の歴史」に興味を持つ入口になりそうな漫画・アニメ・映画・本などです。小学生から楽しめる作品を先に並べました。学年の目安と、見たり読んだりしたあとに親子で話したい問いをつけています。</p><section class="rel"><h2>小学生が日本の歴史に興味を持つなら、まずこの作品</h2><ul class="rel-works"><li><a href="/work/nihonshi-tantei-konan/"><strong>日本史探偵コナン</strong><span class="meta">学習漫画（全12巻）・小3から一人で</span><span class="meta">本屋・図書館</span><span class="gist">なぞ解きを<wbr>楽しむうちに、<wbr>時代ごとのくらしや<wbr>人物が<wbr>頭に<wbr>入ります。</span></a></li><li><a href="/work/nekoneko-nihonshi/"><strong>ねこねこ日本史</strong><span class="meta">アニメ・小3から一人で</span><span class="meta">Amazonプライムで見放題</span><span class="gist">人物の<wbr>名前や<wbr>出来事の<wbr>つながりを、笑いながら<wbr>覚えられます。</span></a></li><li><a href="/work/kadokawa-manga-gakushuu-shiriizu-nippon/"><strong>角川まんが<wbr>学習シリーズ 日本の<wbr>歴史</strong><span class="meta">学習漫画（全16巻）・小4から一人で</span><span class="meta">本屋・図書館</span><span class="gist">時代の<wbr>流れを、<wbr>人物の<wbr>ドラマと<wbr>して<wbr>通して<wbr>読むことが<wbr>できます。</span></a></li><li><a href="/work/nobunaga-no-shinobi/"><strong>信長の<wbr>忍び</strong><span class="meta">漫画（全23巻）・小5から一人で</span><span class="meta">本屋・図書館</span><span class="gist">4コマで<wbr>短く<wbr>区切られているので、<wbr>信長の<wbr>一生の<wbr>出来事を<wbr>順に<wbr>追いやすくなります。</span></a></li><li><a href="/work/nige-jouzu-no-wakagimi/"><strong>逃げ上手の<wbr>若君</strong><span class="meta">アニメ・小5から一人で</span><span class="meta">レンタル・購入（配信は時期で変わります）</span><span class="gist">鎌倉時代の<wbr>終わりから<wbr>南北朝時代へ<wbr>移る<wbr>ころの<wbr>人物や<wbr>出来事に<wbr>興味が<wbr>広がります。</span></a></li><li><a href="/work/eiga-dora-emon-shin-nobi-ta-no-nippon-ta/"><strong>映画ドラえもん 新・の<wbr>び太の<wbr>日本誕生</strong><span class="meta">映画（1時間43分）・小1から一人で</span><span class="meta">Netflixで見放題</span><span class="gist">大昔の<wbr>人が<wbr>どうやって<wbr>火を<wbr>おこし、<wbr>食べ物を<wbr>手に<wbr>入れていたかに<wbr>興味が<wbr>広がります。</span></a></li><li><a href="/work/o-i-ryuuma/"><strong>お〜い<wbr>!竜馬</strong><span class="meta">漫画（全23巻）・小5から一人で</span><span class="meta">本屋・図書館</span><span class="gist">龍馬を<wbr>通して、<wbr>幕末の<wbr>土佐藩の<wbr>身分の<wbr>ちが<wbr>いや、<wbr>薩摩と<wbr>長州の<wbr>関係が<wbr>見えてきます。</span></a></li><li><a href="/work/nobouno-shiro/"><strong>の<wbr>ぼうの<wbr>城</strong><span class="meta">映画（2時間25分）・小5から親と一緒に</span><span class="meta">Amazonプライムで見放題</span><span class="gist">戦国時代の<wbr>城攻め、<wbr>とくに<wbr>川の<wbr>水を<wbr>使った<wbr>水攻めの<wbr>しくみに<wbr>興味が<wbr>広がります。</span></a></li></ul></section><h2 class="sm">小さなテーマから選ぶ</h2><ul class="chips"><li><a href="/theme/nihonshi/tsushi/">まずは通史（学習まんが）<span class="n">23</span></a></li><li><a href="/theme/nihonshi/kodai-heian/">古代〜平安<span class="n">27</span></a></li><li><a href="/theme/nihonshi/kamakura-muromachi/">鎌倉・室町<span class="n">16</span></a></li><li><a href="/theme/nihonshi/sengoku/">戦国<span class="n">88</span></a></li><li><a href="/theme/nihonshi/edo/">江戸<span class="n">39</span></a></li><li><a href="/theme/nihonshi/bakumatsu-meiji/">幕末・明治以降<span class="n">69</span></a></li></ul><section class="sub"><h2><a href="/theme/nihonshi/tsushi/">まずは通史（学習まんが）</a><span class="n">23作品</span></h2>
 <ul class="works"><li class="w k-film">
 <h3><a href="/work/nekoneko-nihonshi/">ねこねこ日本史<wbr>（アニメ）</a></h3>
 <p class="meta"><span class="kd">アニメ</span> <span>おすすめ：小3から一人で</span></p>
