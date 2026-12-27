@@ -331,7 +331,8 @@ dialog::backdrop { background: rgb(30 42 35 / 55%); }
   border: 2px solid var(--leaf); color: var(--leaf); background: var(--card); text-decoration: none; font-weight: 700; font-size: 15px;
 }
 .amz { border-color: var(--line); color: var(--sub); }
-.amz small { font-weight: 400; font-size: 13px; margin-inline-start: 6px; }
+.amz small { font-weight: 400; font-size: 1em; }
+.adnote { font-size: 13px; color: var(--sub); word-break: keep-all; overflow-wrap: anywhere; }
 
 @media (min-width: 900px) {
   .grades .btns { grid-template-columns: repeat(6, minmax(0, 1fr)); max-inline-size: 720px; }
@@ -515,7 +516,7 @@ footer { background: var(--tint); }
 </header>
 
 <main class="layout wrap">
-<h1 class="tagline">勉強の単元から、<wbr>好きになれる<wbr>作品を探そう</h1>
+<h1 class="tagline">保護者の方へ。<wbr>勉強の単元から、<wbr>お子さんが<wbr>好きになれる<wbr>作品を探せます</h1>
 <section class="hero" aria-label="特集">
 <div class="slides" id="slides"></div>
 <button type="button" class="sarrow prev" id="sprev" aria-label="前の特集"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -556,14 +557,14 @@ footer { background: var(--tint); }
 <aside class="side" aria-label="特集とことば">
 <section class="sbox"><h2 class="sh">いまの季節に</h2><ol class="rank" id="side-season"></ol></section>
 <section class="sbox"><h2 class="sh">ことばで探す</h2><div class="kw" id="side-kw"></div></section>
-<section class="sbox"><h2 class="sh">このサイトについて</h2><p class="lead">習っている単元につながる漫画・アニメ・映画・本・ゲームを、学年ごとに集めました。表紙を押すと、話してみたい問いと見られる所が出ます。</p><p><a href="#about">くわしく見る</a></p></section>
+<section class="sbox"><h2 class="sh">このサイトについて</h2><p class="lead">お子さんが習っている単元につながる漫画・アニメ・映画・本・ゲームを、学年ごとに集めました。表紙を押すと、話してみたい問いと見られる所が出ます。</p><p><a href="#about">くわしく見る</a></p></section>
 </aside>
 </main>
 
 <footer id="about">
 <div class="wrap">
 <h2>このサイトについて</h2>
-<p id="about-n">小学1年生から高校までの単元ごとに、興味の入口になりそうな漫画・ゲーム・アニメ・映画・本・番組を集めた一覧です。</p>
+<p id="about-n">小学1年生から高校までの単元ごとに、興味の入口になりそうな漫画・ゲーム・アニメ・映画・本・番組を集めた一覧です。主に保護者の方が、子どもと一緒に作品を選ぶために作っています。</p>
 <p>配信は2026年12月17日にJustWatch（日本）で確かめました。配信は月ごとに変わるので、見る前にアプリで検索してください。ゲームの年齢区分は販売店とゲーム情報サイト、本と漫画は出版社と書店のページで確かめています。年齢区分は、公式の表示（ゲームのCERO、映画の映倫など）を確かめられた作品にだけ載せています。</p>
 <p>「おすすめの学年」はこのサイトの目安で、公式の年齢表示ではありません。「注意」がある作品は、保護者の方が先に内容を確かめてください。</p>
 <p id="amznote" hidden>Amazonのアソシエイトとして、興味のたねは適格販売により収入を得ています。「Amazonで探す」のボタンはアソシエイトのリンクです。</p>
@@ -1034,7 +1035,7 @@ function renderMineBar(n) {
   if (F.mine === "done") {
     const d = new Set(ws.map((w) => baseOf(w))).size;
     const full = Math.floor(d / 5), slots = Math.max(full + 1, 5);
-    html += `<p class="stamps">${Array.from({ length: slots }, (x, i) => `<i${i < full ? ' class="on"' : ""}>${i < full ? sproutSvg(Math.min(3, 1 + Math.floor(i / 2))) : ""}</i>`).join("")}<span>5作品ごとにスタンプ1つ。あと${5 - d % 5}作品で次のスタンプです。</span></p>`;
+    html += `<p class="stamps">${Array.from({ length: slots }, (x, i) => `<i${i < full ? ' class="on"' : ""}>${i < full ? sproutSvg(Math.min(3, 1 + Math.floor(i / 2))) : ""}</i>`).join("")}<span>お子さんが見た・読んだ作品の記録です。5作品ごとにスタンプが1つ増えます。あと${5 - d % 5}作品で次のスタンプです。</span></p>`;
   }
   html += `<div class="btnrow">${F.mine === "shared" ? '<button type="button" data-act="addall">ぜんぶお気に入りに入れる</button>' : ""}<button type="button" data-act="print">印刷する</button>${F.mine !== "shared" ? '<button type="button" data-act="share">リンクで送る</button>' : ""}</div><div id="sharebox"></div>`;
   mineBar.innerHTML = html;
@@ -1182,6 +1183,7 @@ function openWork(c, pickW) {
     + (isBook(w.k) ? `<a class="lib" href="${esc(lib(w))}" rel="noopener" target="_blank">図書館で借りる（カーリル）</a>` : "")
     + `<a class="wlink" id="w-link" hidden>作品ページを見る</a>`
     + (a ? `<a class="amz" href="${esc(a)}" rel="sponsored noopener" target="_blank">${amzLabel(w.k)}${AMZ_TAG ? "<small>（広告）</small>" : ""}</a>` : "")
+    + (a && AMZ_TAG ? `<p class="adnote">Amazonへのリンクは広告です。<wbr>買い物があると、<wbr>売上の一部が<wbr>このサイトの<wbr>運営費になります。</p>` : "")
     + `</div><form method="dialog"><button class="closewide">とじる</button></form></div>`;
   dlg.dataset.n = w.n;
   fillIntro(w);

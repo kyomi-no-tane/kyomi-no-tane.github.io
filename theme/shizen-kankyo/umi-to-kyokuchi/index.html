@@ -68,8 +68,12 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; border: 0; background: none; pa
 .warn { color: var(--warn); }
 .wt { display: inline-block; margin: 0 6px 4px 0; padding: 0 8px; border: 1px solid var(--warn); border-radius: 12px; font-size: 13px; line-height: 1.7; font-weight: 700; }
 .q { background: var(--soft); border-radius: 4px; padding: 4px 8px; }
-.amz { font-size: .875rem; }
-.amz + .amz { margin-inline-start: 1.2em; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; font-size: .875rem; }
+.go a { display: inline-flex; align-items: center; min-block-size: 44px; line-height: 1.4; }
+.go .ab { padding: 6px 11px; border: 2px solid var(--leaf); border-radius: 999px; background: var(--card); font-weight: 700; text-decoration: none; }
+.go .ab:hover { background: var(--tint); }
+.go .ab small { font-size: 1em; font-weight: 400; }
+.adline { font-size: .875rem; color: var(--sub); margin-block: 0 12px; max-inline-size: 42em; word-break: keep-all; overflow-wrap: anywhere; }
 .more { margin-block-start: 10px; font-weight: 700; }
 .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips a { display: inline-block; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; color: var(--ink); min-block-size: 44px; line-height: 30px; }
@@ -90,7 +94,7 @@ footer a { display: inline-block; }
 <p class="by"><span>更新日：<time datetime="2026-12-27">2026年12月27日</time></span><span><a href="/policy/">作品の選び方と確かめ方</a></span></p>
 <p class="lead">「地球の自然と環境」のテーマのうち、「海と極地」につながる作品です。小学生から楽しめる作品を先に並べました。</p><nav class="toc" aria-label="種類へ飛ぶ"><ul class="chips"><li><a href="#g-manga">漫画<span class="n">7</span></a></li><li><a href="#g-film">アニメ・映画・ドラマ<span class="n">11</span></a></li><li><a href="#g-book">本・小説<span class="n">3</span></a></li><li><a href="#g-game">ゲーム<span class="n">1</span></a></li><li><a href="#g-tv">番組・動画<span class="n">1</span></a></li></ul></nav>
 <section class="kg" id="g-manga"><h2>漫画<span class="n">7作品</span></h2>
-<ul class="works">
+<p class="adline">Amazonへの<wbr>リンクは<wbr>広告です。<wbr>買い物が<wbr>あると、<wbr>売上の<wbr>一部が<wbr>この<wbr>サイトの<wbr>運営費に<wbr>なります。<wbr>作品の<wbr>選び方や<wbr>年齢の<wbr>目安には<wbr>関係しません。</p><ul class="works">
 <li class="w k-manga">
 <h3><a href="/work/kaijuu-no-kodomo/">海獣の<wbr>子供<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から親と一緒に</span></p>
@@ -98,7 +102,7 @@ footer a { display: inline-block; }
 <p class="meta">本<wbr>（小学館、<wbr>月刊IKKI、<wbr>全5巻）。<wbr>作：五十嵐大介</p>
 <p class="warn"><span class="lb">注意</span>抽象的で<wbr>難しい<wbr>場面が<wbr>多い</p>
 <p class="q"><span class="lb">話してみよう</span>海の<wbr>生き物と<wbr>宇宙は、<wbr>どこで<wbr>つながっていると<wbr>思う？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%B5%B7%E7%8D%A3%E3%81%AE%E5%AD%90%E4%BE%9B%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E6%B5%B7%E7%8D%A3%E3%81%AE%E5%AD%90%E4%BE%9B%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%B5%B7%E7%8D%A3%E3%81%AE%E5%AD%90%E4%BE%9B%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%B5%B7%E7%8D%A3%E3%81%AE%E5%AD%90%E4%BE%9B%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/hyouga-no-sabaibaru/">氷河の<wbr>サバイバル</a></h3>
@@ -106,7 +110,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（朝日新聞出版、<wbr>科学漫画サバイバル、<wbr>2008年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>氷河は、<wbr>どうやって<wbr>地形を<wbr>けずっていくの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%B0%B7%E6%B2%B3%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E6%B0%B7%E6%B2%B3%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%B0%B7%E6%B2%B3%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%B0%B7%E6%B2%B3%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/nankyoku-no-sabaibaru/">南極の<wbr>サバイバル</a></h3>
@@ -114,7 +118,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（朝日新聞出版、<wbr>科学漫画サバイバル、<wbr>2010年）<wbr>（2024年に<wbr>改訂版）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>南極は、<wbr>なぜ<wbr>北極よりも<wbr>寒いの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%8D%97%E6%A5%B5%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%8D%97%E6%A5%B5%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%8D%97%E6%A5%B5%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%8D%97%E6%A5%B5%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/gokusamu-no-sabaibaru/">極寒の<wbr>サバイバル</a></h3>
@@ -122,7 +126,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（朝日新聞出版、<wbr>科学漫画サバイバル、<wbr>2012年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>とても<wbr>寒い所で、<wbr>体温を<wbr>守るには<wbr>どうする？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%A5%B5%E5%AF%92%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E6%A5%B5%E5%AF%92%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%A5%B5%E5%AF%92%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%A5%B5%E5%AF%92%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/kaitei-no-sabaibaru/">海底の<wbr>サバイバル</a></h3>
@@ -130,7 +134,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（朝日新聞出版、<wbr>科学漫画サバイバル、<wbr>2025年、<wbr>全2巻）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>海の<wbr>底には、<wbr>どんな<wbr>地形が<wbr>あるの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%B5%B7%E5%BA%95%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E6%B5%B7%E5%BA%95%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%B5%B7%E5%BA%95%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%B5%B7%E5%BA%95%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/jikken-taiketsu-gakkou-kachi-nuki-sen-20/">実験対決 学校勝ちぬき戦 20<wbr>（海の<wbr>対決）</a></h3>
@@ -138,7 +142,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（朝日新聞出版、<wbr>かがくる<wbr>BOOK 実験対決シリーズ、<wbr>2015年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>海の<wbr>水は、<wbr>なぜし<wbr>ょっぱいの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%AE%9F%E9%A8%93%E5%AF%BE%E6%B1%BA%20%E5%AD%A6%E6%A0%A1%E5%8B%9D%E3%81%A1%E3%81%AC%E3%81%8D%E6%88%A6%2020&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%AE%9F%E9%A8%93%E5%AF%BE%E6%B1%BA%20%E5%AD%A6%E6%A0%A1%E5%8B%9D%E3%81%A1%E3%81%AC%E3%81%8D%E6%88%A6%2020" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%AE%9F%E9%A8%93%E5%AF%BE%E6%B1%BA%20%E5%AD%A6%E6%A0%A1%E5%8B%9D%E3%81%A1%E3%81%AC%E3%81%8D%E6%88%A6%2020&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%AE%9F%E9%A8%93%E5%AF%BE%E6%B1%BA%20%E5%AD%A6%E6%A0%A1%E5%8B%9D%E3%81%A1%E3%81%AC%E3%81%8D%E6%88%A6%2020" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/jikken-taiketsu-gakkou-kachi-nuki-sen-41/">実験対決 学校勝ちぬき戦 41<wbr>（海の<wbr>資源と<wbr>汚染の<wbr>対決）</a></h3>
@@ -146,7 +150,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（朝日新聞出版、<wbr>かがくる<wbr>BOOK 実験対決シリーズ、<wbr>2022年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>海の<wbr>ごみは、<wbr>生き物に<wbr>どんな<wbr>害が<wbr>ある？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%AE%9F%E9%A8%93%E5%AF%BE%E6%B1%BA%20%E5%AD%A6%E6%A0%A1%E5%8B%9D%E3%81%A1%E3%81%AC%E3%81%8D%E6%88%A6%2041&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%AE%9F%E9%A8%93%E5%AF%BE%E6%B1%BA%20%E5%AD%A6%E6%A0%A1%E5%8B%9D%E3%81%A1%E3%81%AC%E3%81%8D%E6%88%A6%2041" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%AE%9F%E9%A8%93%E5%AF%BE%E6%B1%BA%20%E5%AD%A6%E6%A0%A1%E5%8B%9D%E3%81%A1%E3%81%AC%E3%81%8D%E6%88%A6%2041&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%AE%9F%E9%A8%93%E5%AF%BE%E6%B1%BA%20%E5%AD%A6%E6%A0%A1%E5%8B%9D%E3%81%A1%E3%81%AC%E3%81%8D%E6%88%A6%2041" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">11作品</span></h2>
@@ -157,7 +161,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>Netflix・Amazonプライムで<wbr>見放題</p>
 <p class="meta">2018年テレビアニメ<wbr>（マッドハウス、<wbr>全13話、<wbr>国立極地研究所が<wbr>協力）</p>
 <p class="q"><span class="lb">話してみよう</span>南極の<wbr>観測隊は、<wbr>何を<wbr>調べる<wbr>ために<wbr>行くんだろう？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%AE%87%E5%AE%99%E3%82%88%E3%82%8A%E3%82%82%E9%81%A0%E3%81%84%E5%A0%B4%E6%89%80%20%E3%83%96%E3%83%AB%E3%83%BC%E3%83%AC%E3%82%A4&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%AE%87%E5%AE%99%E3%82%88%E3%82%8A%E3%82%82%E9%81%A0%E3%81%84%E5%A0%B4%E6%89%80%20%E3%83%96%E3%83%AB%E3%83%BC%E3%83%AC%E3%82%A4&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/eiga-dora-emon-nobi-ta-no-nankyoku-kachi/">映画ドラえもん の<wbr>び太の<wbr>南極カチコチ大冒険</a></h3>
@@ -166,7 +170,7 @@ footer a { display: inline-block; }
 <p class="meta">2017年公開、<wbr>東宝</p>
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="q"><span class="lb">話してみよう</span>南極の<wbr>氷は、<wbr>どうやって<wbr>できて<wbr>どれくらい<wbr>古い？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%20%E5%8D%97%E6%A5%B5%E3%82%AB%E3%83%81%E3%82%B3%E3%83%81%E5%A4%A7%E5%86%92%E9%99%BA%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%20%E5%8D%97%E6%A5%B5%E3%82%AB%E3%83%81%E3%82%B3%E3%83%81%E5%A4%A7%E5%86%92%E9%99%BA%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/eiga-dora-emon-nobi-ta-no-kaitei-oniiwa/">映画ドラえもん の<wbr>び太の<wbr>海底鬼岩城</a></h3>
@@ -174,7 +178,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>Netflixで<wbr>見放題</p>
 <p class="meta">1983年公開、<wbr>東宝</p>
 <p class="q"><span class="lb">話してみよう</span>深い<wbr>海では<wbr>水の<wbr>重さ<wbr>（水圧）が<wbr>どうなる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%20%E6%B5%B7%E5%BA%95%E9%AC%BC%E5%B2%A9%E5%9F%8E%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%20%E6%B5%B7%E5%BA%95%E9%AC%BC%E5%B2%A9%E5%9F%8E%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/ooshanzu/">オーシャンズ</a></h3>
@@ -183,7 +187,7 @@ footer a { display: inline-block; }
 <p class="meta">フランス映画、<wbr>2010年日本公開、<wbr>監督ジャック・<wbr>ペラン</p>
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="q"><span class="lb">話してみよう</span>海の<wbr>生き物は、<wbr>食べる<wbr>・<wbr>食べられるで<wbr>どうつながっている？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%AA%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%B3%E3%82%BA%20DVD%20%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%83%9A%E3%83%A9%E3%83%B3&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%AA%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%B3%E3%82%BA%20DVD%20%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%83%9A%E3%83%A9%E3%83%B3&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/aasu/">アース<wbr>（映画、<wbr>2007年）</a></h3>
@@ -191,7 +195,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>レンタル・購入</p>
 <p class="meta">BBC制作の<wbr>ドキュメンタリー映画、<wbr>2008年日本公開</p>
 <p class="q"><span class="lb">話してみよう</span>北極から<wbr>熱帯まで、<wbr>季節の<wbr>変化は<wbr>生き物を<wbr>どう<wbr>動かす？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%BC%E3%82%B9%20DVD%20BBC%20%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AA%E3%83%BC&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%BC%E3%82%B9%20DVD%20BBC%20%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AA%E3%83%BC&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/diipu-buruu/">ディープ・ブルー<wbr>（ドキュメンタリー映画）</a></h3>
@@ -199,7 +203,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>レンタル・購入</p>
 <p class="meta">BBC制作の<wbr>海洋ドキュメンタリー映画、<wbr>2004年日本公開</p>
 <p class="q"><span class="lb">話してみよう</span>光の<wbr>届かない<wbr>深海にも、<wbr>なぜ<wbr>生き物が<wbr>いる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%BB%E3%83%96%E3%83%AB%E3%83%BC%20DVD%20BBC&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%BB%E3%83%96%E3%83%AB%E3%83%BC%20DVD%20BBC&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/kaijuu-no-kodomo/">海獣の<wbr>子供</a></h3>
@@ -209,7 +213,7 @@ footer a { display: inline-block; }
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="warn"><span class="lb">注意</span>抽象的で<wbr>難しい<wbr>場面が<wbr>多い</p>
 <p class="q"><span class="lb">話してみよう</span>海の<wbr>生き物と<wbr>宇宙は、<wbr>どこで<wbr>つながっていると<wbr>思う？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%B5%B7%E7%8D%A3%E3%81%AE%E5%AD%90%E4%BE%9B%20Blu-ray&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%B5%B7%E7%8D%A3%E3%81%AE%E5%AD%90%E4%BE%9B%20Blu-ray&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/eiga-dora-emon-nobi-ta-no-ningyo-daikais/">映画ドラえもん の<wbr>び太の<wbr>人魚大海戦</a></h3>
@@ -218,7 +222,7 @@ footer a { display: inline-block; }
 <p class="meta">映画 2010年<wbr>（東宝）</p>
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="q"><span class="lb">話してみよう</span>深い<wbr>海の<wbr>底には、<wbr>どんな<wbr>生き物が<wbr>いるんだろう？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%98%A0%E7%94%BB%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%20%E3%81%AE%E3%81%B3%E5%A4%AA%E3%81%AE%E4%BA%BA%E9%AD%9A%E5%A4%A7%E6%B5%B7%E6%88%A6%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%98%A0%E7%94%BB%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%20%E3%81%AE%E3%81%B3%E5%A4%AA%E3%81%AE%E4%BA%BA%E9%AD%9A%E5%A4%A7%E6%B5%B7%E6%88%A6%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/nankyoku-monogatari/">南極物語</a></h3>
@@ -227,7 +231,7 @@ footer a { display: inline-block; }
 <p class="meta">1983年、<wbr>蔵原惟繕監督、<wbr>フジテレビ</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">死・別れ</span>犬が<wbr>死ぬ<wbr>場面が<wbr>ある</p>
 <p class="q"><span class="lb">話してみよう</span>南極に<wbr>置いていかれた<wbr>犬たちは、<wbr>どうやって<wbr>冬を<wbr>越した？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%8D%97%E6%A5%B5%E7%89%A9%E8%AA%9E%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%8D%97%E6%A5%B5%E7%89%A9%E8%AA%9E%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/hokkyoku-no-nanuu/">北極の<wbr>ナヌー</a></h3>
@@ -235,7 +239,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>レンタル・購入</p>
 <p class="meta">2007年 アメリカ、<wbr>監督アダム・ラヴェッツ、<wbr>サラ・ロバートソン。<wbr>ナショナル ジオグラフィックの<wbr>北極ドキュメンタリー</p>
 <p class="q"><span class="lb">話してみよう</span>北極の<wbr>氷がとけると、<wbr>シロクマは<wbr>どうなるの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%8C%97%E6%A5%B5%E3%81%AE%E3%83%8A%E3%83%8C%E3%83%BC%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%8C%97%E6%A5%B5%E3%81%AE%E3%83%8A%E3%83%8C%E3%83%BC%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/koutei-pengin-tadaima/">皇帝ペンギン ただいま</a></h3>
@@ -244,7 +248,7 @@ footer a { display: inline-block; }
 <p class="meta">2017年フランス、<wbr>リュック・ジャケ監督<wbr>（2005年『皇帝ペンギン』の<wbr>続編）。<wbr>日本公開2018年、<wbr>日本語版ナレーションは<wbr>草刈正雄</p>
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="q"><span class="lb">話してみよう</span>南極の<wbr>冬、<wbr>ペンギンの<wbr>親は<wbr>ヒナを<wbr>守る<wbr>ために<wbr>どんな<wbr>ことを<wbr>していた？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%9A%87%E5%B8%9D%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3%20%E3%81%9F%E3%81%A0%E3%81%84%E3%81%BE&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E7%9A%87%E5%B8%9D%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3%20%E3%81%9F%E3%81%A0%E3%81%84%E3%81%BE&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-book"><h2>本・小説<span class="n">3作品</span></h2>
@@ -255,7 +259,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">理論社、<wbr>いぬいとみこ。<wbr>北極の<wbr>シロクマの<wbr>ふた<wbr>ごの<wbr>物語</p>
 <p class="q"><span class="lb">話してみよう</span>北極の<wbr>夏と<wbr>冬は、<wbr>どれくらい<wbr>ちがうの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%8C%97%E6%A5%B5%E3%81%AE%E3%83%A0%E3%83%BC%E3%82%B7%E3%82%AB%E3%83%9F%E3%83%BC%E3%82%B7%E3%82%AB%20%E3%81%84%E3%81%AC%E3%81%84%E3%81%A8%E3%81%BF%E3%81%93&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%8C%97%E6%A5%B5%E3%81%AE%E3%83%A0%E3%83%BC%E3%82%B7%E3%82%AB%E3%83%9F%E3%83%BC%E3%82%B7%E3%82%AB%20%E3%81%84%E3%81%AC%E3%81%84%E3%81%A8%E3%81%BF%E3%81%93" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%8C%97%E6%A5%B5%E3%81%AE%E3%83%A0%E3%83%BC%E3%82%B7%E3%82%AB%E3%83%9F%E3%83%BC%E3%82%B7%E3%82%AB%20%E3%81%84%E3%81%AC%E3%81%84%E3%81%A8%E3%81%BF%E3%81%93&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%8C%97%E6%A5%B5%E3%81%AE%E3%83%A0%E3%83%BC%E3%82%B7%E3%82%AB%E3%83%9F%E3%83%BC%E3%82%B7%E3%82%AB%20%E3%81%84%E3%81%AC%E3%81%84%E3%81%A8%E3%81%BF%E3%81%93" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-book">
 <h3><a href="/work/soredemoganbaru-donmaina-pengin-zukan/">それでも<wbr>がんばる<wbr>!どんまいな<wbr>ペンギン図鑑</a></h3>
@@ -263,7 +267,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">宝島社<wbr>（2018年、<wbr>渡辺佑基 監修）</p>
 <p class="q"><span class="lb">話してみよう</span>ペンギンの<wbr>体で、<wbr>寒い<wbr>海でくらすのに<wbr>役立っている<wbr>ところは<wbr>どこ？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%A9%E3%82%93%E3%81%BE%E3%81%84%E3%81%AA%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3%E5%9B%B3%E9%91%91%20%E5%AE%9D%E5%B3%B6%E7%A4%BE&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%81%A9%E3%82%93%E3%81%BE%E3%81%84%E3%81%AA%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3%E5%9B%B3%E9%91%91%20%E5%AE%9D%E5%B3%B6%E7%A4%BE" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%A9%E3%82%93%E3%81%BE%E3%81%84%E3%81%AA%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3%E5%9B%B3%E9%91%91%20%E5%AE%9D%E5%B3%B6%E7%A4%BE&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%81%A9%E3%82%93%E3%81%BE%E3%81%84%E3%81%AA%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3%E5%9B%B3%E9%91%91%20%E5%AE%9D%E5%B3%B6%E7%A4%BE" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-book">
 <h3><a href="/work/tabi-wosuru-ki/">旅を<wbr>する<wbr>木</a></h3>
@@ -271,7 +275,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">文春文庫、<wbr>星野道夫。<wbr>アラスカに<wbr>暮らした<wbr>写真家の<wbr>エッセイ集</p>
 <p class="q"><span class="lb">話してみよう</span>アラスカの<wbr>大自然で、<wbr>生き物は<wbr>どう<wbr>つながっているの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%97%85%E3%82%92%E3%81%99%E3%82%8B%E6%9C%A8%20%E6%98%9F%E9%87%8E%E9%81%93%E5%A4%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E6%97%85%E3%82%92%E3%81%99%E3%82%8B%E6%9C%A8%20%E6%98%9F%E9%87%8E%E9%81%93%E5%A4%AB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%97%85%E3%82%92%E3%81%99%E3%82%8B%E6%9C%A8%20%E6%98%9F%E9%87%8E%E9%81%93%E5%A4%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%97%85%E3%82%92%E3%81%99%E3%82%8B%E6%9C%A8%20%E6%98%9F%E9%87%8E%E9%81%93%E5%A4%AB" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-game"><h2>ゲーム<span class="n">1作品</span></h2>
@@ -283,7 +287,7 @@ footer a { display: inline-block; }
 <p class="meta">Nintendo Switch<wbr>（国内2020年配信）<wbr>／PS4、<wbr>505 Games・Giant Squid</p>
 <p><span class="lb">年齢区分</span>CERO A</p>
 <p class="q"><span class="lb">話してみよう</span>海の<wbr>深さに<wbr>よって、<wbr>すむ<wbr>生き物は<wbr>どう<wbr>変わる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=ABZU%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=ABZU%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-tv"><h2>番組・動画<span class="n">1作品</span></h2>

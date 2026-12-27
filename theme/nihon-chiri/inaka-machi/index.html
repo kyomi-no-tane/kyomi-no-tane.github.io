@@ -68,8 +68,12 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; border: 0; background: none; pa
 .warn { color: var(--warn); }
 .wt { display: inline-block; margin: 0 6px 4px 0; padding: 0 8px; border: 1px solid var(--warn); border-radius: 12px; font-size: 13px; line-height: 1.7; font-weight: 700; }
 .q { background: var(--soft); border-radius: 4px; padding: 4px 8px; }
-.amz { font-size: .875rem; }
-.amz + .amz { margin-inline-start: 1.2em; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; font-size: .875rem; }
+.go a { display: inline-flex; align-items: center; min-block-size: 44px; line-height: 1.4; }
+.go .ab { padding: 6px 11px; border: 2px solid var(--leaf); border-radius: 999px; background: var(--card); font-weight: 700; text-decoration: none; }
+.go .ab:hover { background: var(--tint); }
+.go .ab small { font-size: 1em; font-weight: 400; }
+.adline { font-size: .875rem; color: var(--sub); margin-block: 0 12px; max-inline-size: 42em; word-break: keep-all; overflow-wrap: anywhere; }
 .more { margin-block-start: 10px; font-weight: 700; }
 .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips a { display: inline-block; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; color: var(--ink); min-block-size: 44px; line-height: 30px; }
@@ -90,14 +94,14 @@ footer a { display: inline-block; }
 <p class="by"><span>更新日：<time datetime="2026-12-27">2026年12月27日</time></span><span><a href="/policy/">作品の選び方と確かめ方</a></span></p>
 <p class="lead">「地図と日本の地理」のテーマのうち、「いなかと町のくらし」につながる作品です。小学生から楽しめる作品を先に並べました。</p><nav class="toc" aria-label="種類へ飛ぶ"><ul class="chips"><li><a href="#g-manga">漫画<span class="n">6</span></a></li><li><a href="#g-film">アニメ・映画・ドラマ<span class="n">4</span></a></li><li><a href="#g-book">本・小説<span class="n">1</span></a></li><li><a href="#g-tv">番組・動画<span class="n">1</span></a></li></ul></nav>
 <section class="kg" id="g-manga"><h2>漫画<span class="n">6作品</span></h2>
-<ul class="works">
+<p class="adline">Amazonへの<wbr>リンクは<wbr>広告です。<wbr>買い物が<wbr>あると、<wbr>売上の<wbr>一部が<wbr>この<wbr>サイトの<wbr>運営費に<wbr>なります。<wbr>作品の<wbr>選び方や<wbr>年齢の<wbr>目安には<wbr>関係しません。</p><ul class="works">
 <li class="w k-manga">
 <h3><a href="/work/nonnonbiyori/">のんのんびより</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小3から一人で</span>　<span>全16巻</span></p>
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">KADOKAWA<wbr>「月刊コミックアライブ」、<wbr>あっと</p>
 <p class="q"><span class="lb">話してみよう</span>いなかの<wbr>暮らしと<wbr>町の<wbr>暮らし、<wbr>何が<wbr>ちがう？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%AE%E3%82%93%E3%81%AE%E3%82%93%E3%81%B3%E3%82%88%E3%82%8A%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%81%AE%E3%82%93%E3%81%AE%E3%82%93%E3%81%B3%E3%82%88%E3%82%8A%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%AE%E3%82%93%E3%81%AE%E3%82%93%E3%81%B3%E3%82%88%E3%82%8A%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%81%AE%E3%82%93%E3%81%AE%E3%82%93%E3%81%B3%E3%82%88%E3%82%8A%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/inakappe-taishou/">いなかっぺ大将<wbr>（漫画）</a></h3>
@@ -105,7 +109,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">小学館<wbr>「小学一年生」<wbr>ほか、<wbr>川崎の<wbr>ぼる</p>
 <p class="q"><span class="lb">話してみよう</span>いなかから<wbr>都会へ<wbr>出ると、<wbr>何に<wbr>おどろく？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%84%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%BA%E5%A4%A7%E5%B0%86%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%81%84%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%BA%E5%A4%A7%E5%B0%86%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%84%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%BA%E5%A4%A7%E5%B0%86%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%81%84%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%BA%E5%A4%A7%E5%B0%86%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/kichijouji-dakega-sumi-tai-machi-desuka/">吉祥寺だけが<wbr>住みたい<wbr>街ですか?</a></h3>
@@ -113,7 +117,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">講談社<wbr>「ヤングマガジンサード」、<wbr>マキヒロチ</p>
 <p class="q"><span class="lb">話してみよう</span>住む<wbr>町を<wbr>選ぶとき、<wbr>何を<wbr>くらべればいい？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%90%89%E7%A5%A5%E5%AF%BA%E3%81%A0%E3%81%91%E3%81%8C%E4%BD%8F%E3%81%BF%E3%81%9F%E3%81%84%E8%A1%97%E3%81%A7%E3%81%99%E3%81%8B%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%90%89%E7%A5%A5%E5%AF%BA%E3%81%A0%E3%81%91%E3%81%8C%E4%BD%8F%E3%81%BF%E3%81%9F%E3%81%84%E8%A1%97%E3%81%A7%E3%81%99%E3%81%8B%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%90%89%E7%A5%A5%E5%AF%BA%E3%81%A0%E3%81%91%E3%81%8C%E4%BD%8F%E3%81%BF%E3%81%9F%E3%81%84%E8%A1%97%E3%81%A7%E3%81%99%E3%81%8B%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%90%89%E7%A5%A5%E5%AF%BA%E3%81%A0%E3%81%91%E3%81%8C%E4%BD%8F%E3%81%BF%E3%81%9F%E3%81%84%E8%A1%97%E3%81%A7%E3%81%99%E3%81%8B%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/tennen-kokekkoo/">天然コケッコー<wbr>（漫画）</a></h3>
@@ -121,7 +125,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">集英社<wbr>「コーラス」、<wbr>くらも<wbr>ちふさこ</p>
 <p class="q"><span class="lb">話してみよう</span>子どもが<wbr>少ない<wbr>村の<wbr>学校には、<wbr>どんな<wbr>よさが<wbr>ある？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%A9%E7%84%B6%E3%82%B3%E3%82%B1%E3%83%83%E3%82%B3%E3%83%BC%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%A4%A9%E7%84%B6%E3%82%B3%E3%82%B1%E3%83%83%E3%82%B3%E3%83%BC%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%A4%A9%E7%84%B6%E3%82%B3%E3%82%B1%E3%83%83%E3%82%B3%E3%83%BC%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%A4%A9%E7%84%B6%E3%82%B3%E3%82%B1%E3%83%83%E3%82%B3%E3%83%BC%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/sukippu-to-roofaa/">スキップと<wbr>ローファー<wbr>（漫画）</a></h3>
@@ -129,7 +133,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">講談社<wbr>「月刊アフタヌーン」、<wbr>高松美咲</p>
 <p class="q"><span class="lb">話してみよう</span>地方から<wbr>都会の<wbr>高校へ<wbr>行くと、<wbr>何が<wbr>ちがう？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%AD%E3%83%83%E3%83%97%E3%81%A8%E3%83%AD%E3%83%BC%E3%83%95%E3%82%A1%E3%83%BC%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%82%B9%E3%82%AD%E3%83%83%E3%83%97%E3%81%A8%E3%83%AD%E3%83%BC%E3%83%95%E3%82%A1%E3%83%BC%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%AD%E3%83%83%E3%83%97%E3%81%A8%E3%83%AD%E3%83%BC%E3%83%95%E3%82%A1%E3%83%BC%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%B9%E3%82%AD%E3%83%83%E3%83%97%E3%81%A8%E3%83%AD%E3%83%BC%E3%83%95%E3%82%A1%E3%83%BC%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/genkai-shuuraku-girigiri-onsen/">限界集落<wbr>（ギリギリ）<wbr>温泉</a></h3>
@@ -137,7 +141,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">エンターブレイン<wbr>「月刊コミックビーム」、<wbr>鈴木みそ</p>
 <p class="q"><span class="lb">話してみよう</span>人が<wbr>減った<wbr>温泉地を<wbr>よみが<wbr>えらせるには？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%99%90%E7%95%8C%E9%9B%86%E8%90%BD%E6%B8%A9%E6%B3%89%20%E9%88%B4%E6%9C%A8%E3%81%BF%E3%81%9D%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E9%99%90%E7%95%8C%E9%9B%86%E8%90%BD%E6%B8%A9%E6%B3%89%20%E9%88%B4%E6%9C%A8%E3%81%BF%E3%81%9D%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E9%99%90%E7%95%8C%E9%9B%86%E8%90%BD%E6%B8%A9%E6%B3%89%20%E9%88%B4%E6%9C%A8%E3%81%BF%E3%81%9D%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E9%99%90%E7%95%8C%E9%9B%86%E8%90%BD%E6%B8%A9%E6%B3%89%20%E9%88%B4%E6%9C%A8%E3%81%BF%E3%81%9D%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">4作品</span></h2>
@@ -148,7 +152,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>Amazonプライムで<wbr>見放題</p>
 <p class="meta">フジテレビ 1981〜82年<wbr>（スペシャル〜2002年）、<wbr>倉本聰脚本、<wbr>田中邦衛主演</p>
 <p class="q"><span class="lb">話してみよう</span>北海道の<wbr>冬を<wbr>暮らすために、<wbr>家に<wbr>どんな<wbr>工夫が<wbr>いる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%8C%97%E3%81%AE%E5%9B%BD%E3%81%8B%E3%82%89%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%8C%97%E3%81%AE%E5%9B%BD%E3%81%8B%E3%82%89%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/inakappe-taishou/">いなかっぺ大将<wbr>（アニメ）</a></h3>
@@ -156,7 +160,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（配信は<wbr>時期で<wbr>変わります）</p>
 <p class="meta">テレビアニメ<wbr>（1970年、<wbr>フジテレビ系列）</p>
 <p class="q"><span class="lb">話してみよう</span>いなかから<wbr>都会へ<wbr>出ると、<wbr>何に<wbr>おどろく？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%84%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%BA%E5%A4%A7%E5%B0%86%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%84%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%BA%E5%A4%A7%E5%B0%86%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/tennen-kokekkoo/">天然コケッコー<wbr>（実写映画）</a></h3>
@@ -164,7 +168,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>レンタル・購入</p>
 <p class="meta">実写映画<wbr>（2007年）</p>
 <p class="q"><span class="lb">話してみよう</span>子どもが<wbr>少ない<wbr>村の<wbr>学校には、<wbr>どんな<wbr>よさが<wbr>ある？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%A9%E7%84%B6%E3%82%B3%E3%82%B1%E3%83%83%E3%82%B3%E3%83%BC%20%E6%98%A0%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%A4%A9%E7%84%B6%E3%82%B3%E3%82%B1%E3%83%83%E3%82%B3%E3%83%BC%20%E6%98%A0%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/sukippu-to-roofaa/">スキップと<wbr>ローファー<wbr>（アニメ）</a></h3>
@@ -172,7 +176,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>Netflixで<wbr>見放題</p>
 <p class="meta">テレビアニメ<wbr>（2023年、<wbr>TOKYO MXほか）</p>
 <p class="q"><span class="lb">話してみよう</span>地方から<wbr>都会の<wbr>高校へ<wbr>行くと、<wbr>何が<wbr>ちがう？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%AD%E3%83%83%E3%83%97%E3%81%A8%E3%83%AD%E3%83%BC%E3%83%95%E3%82%A1%E3%83%BC%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%B9%E3%82%AD%E3%83%83%E3%83%97%E3%81%A8%E3%83%AD%E3%83%BC%E3%83%95%E3%82%A1%E3%83%BC%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-book"><h2>本・小説<span class="n">1作品</span></h2>
@@ -183,7 +187,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">講談社文庫、<wbr>辻村深月<wbr>（瀬戸内の<wbr>離島が<wbr>舞台）</p>
 <p class="q"><span class="lb">話してみよう</span>島で<wbr>暮らす人が<wbr>減ると<wbr>どんな<wbr>ことが<wbr>困る？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%B3%B6%E3%81%AF%E3%81%BC%E3%81%8F%E3%82%89%E3%81%A8%20%E8%BE%BB%E6%9D%91%E6%B7%B1%E6%9C%88&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%B3%B6%E3%81%AF%E3%81%BC%E3%81%8F%E3%82%89%E3%81%A8%20%E8%BE%BB%E6%9D%91%E6%B7%B1%E6%9C%88" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%B3%B6%E3%81%AF%E3%81%BC%E3%81%8F%E3%82%89%E3%81%A8%20%E8%BE%BB%E6%9D%91%E6%B7%B1%E6%9C%88&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%B3%B6%E3%81%AF%E3%81%BC%E3%81%8F%E3%82%89%E3%81%A8%20%E8%BE%BB%E6%9D%91%E6%B7%B1%E6%9C%88" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-tv"><h2>番組・動画<span class="n">1作品</span></h2>

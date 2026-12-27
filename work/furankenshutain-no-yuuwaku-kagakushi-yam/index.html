@@ -68,8 +68,12 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; border: 0; background: none; pa
 .warn { color: var(--warn); }
 .wt { display: inline-block; margin: 0 6px 4px 0; padding: 0 8px; border: 1px solid var(--warn); border-radius: 12px; font-size: 13px; line-height: 1.7; font-weight: 700; }
 .q { background: var(--soft); border-radius: 4px; padding: 4px 8px; }
-.amz { font-size: .875rem; }
-.amz + .amz { margin-inline-start: 1.2em; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; font-size: .875rem; }
+.go a { display: inline-flex; align-items: center; min-block-size: 44px; line-height: 1.4; }
+.go .ab { padding: 6px 11px; border: 2px solid var(--leaf); border-radius: 999px; background: var(--card); font-weight: 700; text-decoration: none; }
+.go .ab:hover { background: var(--tint); }
+.go .ab small { font-size: 1em; font-weight: 400; }
+.adline { font-size: .875rem; color: var(--sub); margin-block: 0 12px; max-inline-size: 42em; word-break: keep-all; overflow-wrap: anywhere; }
 .more { margin-block-start: 10px; font-weight: 700; }
 .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips a { display: inline-block; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; color: var(--ink); min-block-size: 44px; line-height: 30px; }
@@ -120,6 +124,13 @@ footer a { display: inline-block; }
 .talk .hint { font-size: .875rem; color: var(--sub); margin-block-start: 6px; }
 .form { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; display: grid; gap: 4px; }
 .form h3 { font-size: 1.0625rem; }
+.gobox { background: var(--tint); border-radius: 8px; padding: 12px 14px 8px; margin-block-end: 16px; max-inline-size: 50em; }
+.gobox h2 { font-size: 1.0625rem; margin: 0 0 8px; padding: 0; border: 0; background: none; }
+.gobox .go { font-size: .9375rem; row-gap: 6px; }
+.gobox .go .ab { padding-inline: 15px; }
+@media not all and (min-width: 720px) { .gobox .each { flex-direction: column; align-items: start; } }
+@media not all and (min-width: 360px) { .gobox .go { font-size: .875rem; } .gobox .go .ab { padding-inline: 10px; } }
+.gobox .adline { margin-block: 6px 4px; }
 .formlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .btn { display: inline-block; background: var(--leaf); color: #fff; text-decoration: none; border-radius: 999px; padding: 10px 18px; font-weight: 700; min-block-size: 44px; }
 .rel-works { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }

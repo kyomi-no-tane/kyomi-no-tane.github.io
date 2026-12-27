@@ -68,8 +68,12 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; border: 0; background: none; pa
 .warn { color: var(--warn); }
 .wt { display: inline-block; margin: 0 6px 4px 0; padding: 0 8px; border: 1px solid var(--warn); border-radius: 12px; font-size: 13px; line-height: 1.7; font-weight: 700; }
 .q { background: var(--soft); border-radius: 4px; padding: 4px 8px; }
-.amz { font-size: .875rem; }
-.amz + .amz { margin-inline-start: 1.2em; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; font-size: .875rem; }
+.go a { display: inline-flex; align-items: center; min-block-size: 44px; line-height: 1.4; }
+.go .ab { padding: 6px 11px; border: 2px solid var(--leaf); border-radius: 999px; background: var(--card); font-weight: 700; text-decoration: none; }
+.go .ab:hover { background: var(--tint); }
+.go .ab small { font-size: 1em; font-weight: 400; }
+.adline { font-size: .875rem; color: var(--sub); margin-block: 0 12px; max-inline-size: 42em; word-break: keep-all; overflow-wrap: anywhere; }
 .more { margin-block-start: 10px; font-weight: 700; }
 .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips a { display: inline-block; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; color: var(--ink); min-block-size: 44px; line-height: 30px; }
@@ -90,14 +94,14 @@ footer a { display: inline-block; }
 <p class="by"><span>更新日：<time datetime="2026-12-27">2026年12月27日</time></span><span><a href="/policy/">作品の選び方と確かめ方</a></span></p>
 <p class="lead">「料理と食べ物」のテーマのうち、「世界の料理」につながる作品です。小学生から楽しめる作品を先に並べました。</p><nav class="toc" aria-label="種類へ飛ぶ"><ul class="chips"><li><a href="#g-manga">漫画<span class="n">7</span></a></li><li><a href="#g-film">アニメ・映画・ドラマ<span class="n">4</span></a></li><li><a href="#g-book">本・小説<span class="n">1</span></a></li></ul></nav>
 <section class="kg" id="g-manga"><h2>漫画<span class="n">7作品</span></h2>
-<ul class="works">
+<p class="adline">Amazonへの<wbr>リンクは<wbr>広告です。<wbr>買い物が<wbr>あると、<wbr>売上の<wbr>一部が<wbr>この<wbr>サイトの<wbr>運営費に<wbr>なります。<wbr>作品の<wbr>選び方や<wbr>年齢の<wbr>目安には<wbr>関係しません。</p><ul class="works">
 <li class="w k-manga">
 <h3><a href="/work/kuunerumaruta/">くーねるまる<wbr>た</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span>　<span>全14巻</span></p>
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">小学館<wbr>「ビッグコミックスピリッツ」、<wbr>高尾じんぐ</p>
 <p class="q"><span class="lb">話してみよう</span>ポルトガルの<wbr>料理と<wbr>日本の<wbr>料理、<wbr>似ている<wbr>ところは？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%8F%E3%83%BC%E3%81%AD%E3%82%8B%E3%81%BE%E3%82%8B%E3%81%9F%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%81%8F%E3%83%BC%E3%81%AD%E3%82%8B%E3%81%BE%E3%82%8B%E3%81%9F%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%8F%E3%83%BC%E3%81%AD%E3%82%8B%E3%81%BE%E3%82%8B%E3%81%9F%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%81%8F%E3%83%BC%E3%81%AD%E3%82%8B%E3%81%BE%E3%82%8B%E3%81%9F%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/karei-naru-shokutaku/">華麗なる<wbr>食卓</a></h3>
@@ -106,7 +110,7 @@ footer a { display: inline-block; }
 <p class="meta">集英社<wbr>「週刊ヤングジャンプ」、<wbr>ふなつ<wbr>一輝、<wbr>全49巻</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">恋愛・性</span>お色気描写が<wbr>少し<wbr>ある</p>
 <p class="q"><span class="lb">話してみよう</span>カレーの<wbr>スパイスは<wbr>それぞれどんな<wbr>役わり？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E8%8F%AF%E9%BA%97%E3%81%AA%E3%82%8B%E9%A3%9F%E5%8D%93%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E8%8F%AF%E9%BA%97%E3%81%AA%E3%82%8B%E9%A3%9F%E5%8D%93%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E8%8F%AF%E9%BA%97%E3%81%AA%E3%82%8B%E9%A3%9F%E5%8D%93%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E8%8F%AF%E9%BA%97%E3%81%AA%E3%82%8B%E9%A3%9F%E5%8D%93%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/gu-ra-me-dazai-sou-no-ryourinin/">グ・ラ・メ!〜大宰相の<wbr>料理人〜</a></h3>
@@ -114,7 +118,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">新潮社<wbr>「週刊コミックバンチ」、<wbr>西村ミツル・大崎充</p>
 <p class="q"><span class="lb">話してみよう</span>首相の<wbr>食事が<wbr>外交の<wbr>役に<wbr>立つのは<wbr>なぜ？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%B0%E3%83%A9%E3%83%A1%20%E5%A4%A7%E5%AE%B0%E7%9B%B8%E3%81%AE%E6%96%99%E7%90%86%E4%BA%BA%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%82%B0%E3%83%A9%E3%83%A1%20%E5%A4%A7%E5%AE%B0%E7%9B%B8%E3%81%AE%E6%96%99%E7%90%86%E4%BA%BA%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%B0%E3%83%A9%E3%83%A1%20%E5%A4%A7%E5%AE%B0%E7%9B%B8%E3%81%AE%E6%96%99%E7%90%86%E4%BA%BA%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%B0%E3%83%A9%E3%83%A1%20%E5%A4%A7%E5%AE%B0%E7%9B%B8%E3%81%AE%E6%96%99%E7%90%86%E4%BA%BA%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/banbi-no/">バンビ〜ノ!<wbr>（漫画）</a></h3>
@@ -123,7 +127,7 @@ footer a { display: inline-block; }
 <p class="meta">小学館<wbr>「ビッグコミックスピリッツ」、<wbr>せきやてつじ</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">大人向け（お酒・言葉など）</span><span class="wt">恋愛・性</span>大人向けの<wbr>恋愛・飲酒の<wbr>場面が<wbr>ある</p>
 <p class="q"><span class="lb">話してみよう</span>レストランの<wbr>厨房は<wbr>どんな<wbr>チームで<wbr>動いている？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%90%E3%83%B3%E3%83%93%E3%83%BC%E3%83%8E%20%E3%81%9B%E3%81%8D%E3%82%84%E3%81%A6%E3%81%A4%E3%81%98%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%83%90%E3%83%B3%E3%83%93%E3%83%BC%E3%83%8E%20%E3%81%9B%E3%81%8D%E3%82%84%E3%81%A6%E3%81%A4%E3%81%98%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%90%E3%83%B3%E3%83%93%E3%83%BC%E3%83%8E%20%E3%81%9B%E3%81%8D%E3%82%84%E3%81%A6%E3%81%A4%E3%81%98%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%83%90%E3%83%B3%E3%83%93%E3%83%BC%E3%83%8E%20%E3%81%9B%E3%81%8D%E3%82%84%E3%81%A6%E3%81%A4%E3%81%98%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/kachuu-hana/">華中華</a></h3>
@@ -131,7 +135,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">小学館<wbr>「ビッグコミック」、<wbr>西ゆうじ・<wbr>ひきの<wbr>真二</p>
 <p class="q"><span class="lb">話してみよう</span>チャーハンひとつに、<wbr>どんな<wbr>技が<wbr>つまっている？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E8%8F%AF%E4%B8%AD%E8%8F%AF%20%E3%83%8F%E3%83%8A%E3%83%BB%E3%83%81%E3%83%A3%E3%82%A4%E3%83%8A%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E8%8F%AF%E4%B8%AD%E8%8F%AF%20%E3%83%8F%E3%83%8A%E3%83%BB%E3%83%81%E3%83%A3%E3%82%A4%E3%83%8A%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E8%8F%AF%E4%B8%AD%E8%8F%AF%20%E3%83%8F%E3%83%8A%E3%83%BB%E3%83%81%E3%83%A3%E3%82%A4%E3%83%8A%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E8%8F%AF%E4%B8%AD%E8%8F%AF%20%E3%83%8F%E3%83%8A%E3%83%BB%E3%83%81%E3%83%A3%E3%82%A4%E3%83%8A%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/taishi-kakka-no-ryourinin/">大使閣下の<wbr>料理人<wbr>（漫画）</a></h3>
@@ -139,7 +143,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">講談社<wbr>「モーニング」、<wbr>西村ミツル原作・かわすみひろし作画</p>
 <p class="q"><span class="lb">話してみよう</span>料理は、<wbr>国と<wbr>国を<wbr>どう<wbr>つなぐの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%A7%E4%BD%BF%E9%96%A3%E4%B8%8B%E3%81%AE%E6%96%99%E7%90%86%E4%BA%BA%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%A4%A7%E4%BD%BF%E9%96%A3%E4%B8%8B%E3%81%AE%E6%96%99%E7%90%86%E4%BA%BA%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%A4%A7%E4%BD%BF%E9%96%A3%E4%B8%8B%E3%81%AE%E6%96%99%E7%90%86%E4%BA%BA%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%A4%A7%E4%BD%BF%E9%96%A3%E4%B8%8B%E3%81%AE%E6%96%99%E7%90%86%E4%BA%BA%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/tetsunabe-no-jan/">鉄鍋の<wbr>ジャン!<wbr>（漫画）</a></h3>
@@ -148,7 +152,7 @@ footer a { display: inline-block; }
 <p class="meta">秋田書店<wbr>「週刊少年チャンピオン」、<wbr>西条真二</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span><span class="wt">大人向け（お酒・言葉など）</span>乱暴な<wbr>言動の<wbr>描写</p>
 <p class="q"><span class="lb">話してみよう</span>中華料理で<wbr>強い<wbr>火力が<wbr>大事なのは<wbr>なぜ？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%89%84%E9%8D%8B%E3%81%AE%E3%82%B8%E3%83%A3%E3%83%B3%21%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E9%89%84%E9%8D%8B%E3%81%AE%E3%82%B8%E3%83%A3%E3%83%B3%21%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E9%89%84%E9%8D%8B%E3%81%AE%E3%82%B8%E3%83%A3%E3%83%B3%21%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E9%89%84%E9%8D%8B%E3%81%AE%E3%82%B8%E3%83%A3%E3%83%B3%21%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">4作品</span></h2>
@@ -160,7 +164,7 @@ footer a { display: inline-block; }
 <p class="meta">テレビドラマ<wbr>（2007年、<wbr>日本テレビ系列）</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">大人向け（お酒・言葉など）</span><span class="wt">恋愛・性</span>大人向けの<wbr>恋愛・飲酒の<wbr>場面が<wbr>ある</p>
 <p class="q"><span class="lb">話してみよう</span>レストランの<wbr>厨房は<wbr>どんな<wbr>チームで<wbr>動いている？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%90%E3%83%B3%E3%83%93%E3%80%9C%E3%83%8E%21%20%E3%83%89%E3%83%A9%E3%83%9E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%90%E3%83%B3%E3%83%93%E3%80%9C%E3%83%8E%21%20%E3%83%89%E3%83%A9%E3%83%9E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/taishi-kakka-no-ryourinin/">大使閣下の<wbr>料理人<wbr>（ドラマ）</a></h3>
@@ -168,7 +172,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（配信は<wbr>時期で<wbr>変わります）</p>
 <p class="meta">テレビドラマ<wbr>（2015年、<wbr>フジテレビ）</p>
 <p class="q"><span class="lb">話してみよう</span>料理は、<wbr>国と<wbr>国を<wbr>どう<wbr>つなぐの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%A7%E4%BD%BF%E9%96%A3%E4%B8%8B%E3%81%AE%E6%96%99%E7%90%86%E4%BA%BA%20%E3%83%89%E3%83%A9%E3%83%9E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%A4%A7%E4%BD%BF%E9%96%A3%E4%B8%8B%E3%81%AE%E6%96%99%E7%90%86%E4%BA%BA%20%E3%83%89%E3%83%A9%E3%83%9E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/tetsunabe-no-jan/">鉄鍋の<wbr>ジャン!<wbr>（アニメ）</a></h3>
@@ -177,7 +181,7 @@ footer a { display: inline-block; }
 <p class="meta">テレビアニメ<wbr>（2026年、<wbr>テレビ東京系列ほか）</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span><span class="wt">大人向け（お酒・言葉など）</span>乱暴な<wbr>言動の<wbr>描写</p>
 <p class="q"><span class="lb">話してみよう</span>中華料理で<wbr>強い<wbr>火力が<wbr>大事なのは<wbr>なぜ？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%89%84%E9%8D%8B%E3%81%AE%E3%82%B8%E3%83%A3%E3%83%B3%21%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E9%89%84%E9%8D%8B%E3%81%AE%E3%82%B8%E3%83%A3%E3%83%B3%21%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/babetto-no-bansankai/">バベットの<wbr>晩餐会</a></h3>
@@ -186,7 +190,7 @@ footer a { display: inline-block; }
 <p class="meta">1987年、<wbr>デンマーク、<wbr>ガブリエル・アクセル監督</p>
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="q"><span class="lb">話してみよう</span>心を<wbr>こめた<wbr>ごちそうは、<wbr>人の<wbr>気持ちを<wbr>どう<wbr>変えたのかな？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%90%E3%83%99%E3%83%83%E3%83%88%E3%81%AE%E6%99%A9%E9%A4%90%E4%BC%9A&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%90%E3%83%99%E3%83%83%E3%83%88%E3%81%AE%E6%99%A9%E9%A4%90%E4%BC%9A&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-book"><h2>本・小説<span class="n">1作品</span></h2>
@@ -197,7 +201,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">東京創元社、<wbr>近藤史恵</p>
 <p class="q"><span class="lb">話してみよう</span>料理人は<wbr>お客の<wbr>様子から<wbr>どんな<wbr>ことに<wbr>気づくのかな？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%AB%E3%83%88%E3%83%BB%E3%82%BF%E3%82%BF%E3%83%B3%E3%81%AE%E5%A4%A2%20%E8%BF%91%E8%97%A4%E5%8F%B2%E6%81%B5&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%82%BF%E3%83%AB%E3%83%88%E3%83%BB%E3%82%BF%E3%82%BF%E3%83%B3%E3%81%AE%E5%A4%A2%20%E8%BF%91%E8%97%A4%E5%8F%B2%E6%81%B5" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%BF%E3%83%AB%E3%83%88%E3%83%BB%E3%82%BF%E3%82%BF%E3%83%B3%E3%81%AE%E5%A4%A2%20%E8%BF%91%E8%97%A4%E5%8F%B2%E6%81%B5&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%BF%E3%83%AB%E3%83%88%E3%83%BB%E3%82%BF%E3%82%BF%E3%83%B3%E3%81%AE%E5%A4%A2%20%E8%BF%91%E8%97%A4%E5%8F%B2%E6%81%B5" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section><section class="rel"><h2>つながる単元</h2><ul class="chips"><li><a href="/unit/s6-seiji/">小5・6 社会「政治のしくみ」</a></li><li><a href="/unit/s6-sekai/">小5・6 社会「世界の中の日本・国際協力」</a></li><li><a href="/unit/h5-katei/">小5・6 家庭「食事と調理」</a></li><li><a href="/unit/j-kagaku/">中学 理科「化学（物質・化学変化）」</a></li><li><a href="/unit/j-koumin/">中学 社会「公民（政治・経済）」</a></li><li><a href="/unit/j-katei/">中学 家庭「食生活・衣生活・家族」</a></li><li><a href="/unit/h-shinro/">高校 総合「進路・探究」</a></li><li><a href="/unit/h-katei/">高校 家庭「家庭基礎（食と生活）」</a></li></ul></section><section class="rel"><h2>「料理と食べ物」のほかの小さなテーマ</h2><ul class="chips"><li><a href="/theme/ryori/gohan/">家のごはん</a></li><li><a href="/theme/ryori/ryorinin/">お店と料理人</a></li><li><a href="/theme/ryori/okashi-pan/">お菓子・パン</a></li></ul></section>
 </main>

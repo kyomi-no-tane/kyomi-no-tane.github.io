@@ -68,8 +68,12 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; border: 0; background: none; pa
 .warn { color: var(--warn); }
 .wt { display: inline-block; margin: 0 6px 4px 0; padding: 0 8px; border: 1px solid var(--warn); border-radius: 12px; font-size: 13px; line-height: 1.7; font-weight: 700; }
 .q { background: var(--soft); border-radius: 4px; padding: 4px 8px; }
-.amz { font-size: .875rem; }
-.amz + .amz { margin-inline-start: 1.2em; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; font-size: .875rem; }
+.go a { display: inline-flex; align-items: center; min-block-size: 44px; line-height: 1.4; }
+.go .ab { padding: 6px 11px; border: 2px solid var(--leaf); border-radius: 999px; background: var(--card); font-weight: 700; text-decoration: none; }
+.go .ab:hover { background: var(--tint); }
+.go .ab small { font-size: 1em; font-weight: 400; }
+.adline { font-size: .875rem; color: var(--sub); margin-block: 0 12px; max-inline-size: 42em; word-break: keep-all; overflow-wrap: anywhere; }
 .more { margin-block-start: 10px; font-weight: 700; }
 .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips a { display: inline-block; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; color: var(--ink); min-block-size: 44px; line-height: 30px; }
@@ -90,14 +94,14 @@ footer a { display: inline-block; }
 <p class="by"><span>更新日：<time datetime="2026-12-27">2026年12月27日</time></span><span><a href="/policy/">作品の選び方と確かめ方</a></span></p>
 <p class="lead">「スポーツ」のテーマのうち、「武道・相撲」につながる作品です。小学生から楽しめる作品を先に並べました。</p><nav class="toc" aria-label="種類へ飛ぶ"><ul class="chips"><li><a href="#g-manga">漫画<span class="n">10</span></a></li><li><a href="#g-film">アニメ・映画・ドラマ<span class="n">10</span></a></li><li><a href="#g-book">本・小説<span class="n">2</span></a></li></ul></nav>
 <section class="kg" id="g-manga"><h2>漫画<span class="n">10作品</span></h2>
-<ul class="works">
+<p class="adline">Amazonへの<wbr>リンクは<wbr>広告です。<wbr>買い物が<wbr>あると、<wbr>売上の<wbr>一部が<wbr>この<wbr>サイトの<wbr>運営費に<wbr>なります。<wbr>作品の<wbr>選び方や<wbr>年齢の<wbr>目安には<wbr>関係しません。</p><ul class="works">
 <li class="w k-manga">
 <h3><a href="/work/hi-no-maru-sumou/">火ノ丸相撲<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5から一人で</span></p>
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">漫画<wbr>（川田、<wbr>集英社 週刊少年ジャンプ、<wbr>全28巻。<wbr>2018年アニメ化）</p>
 <p class="q"><span class="lb">話してみよう</span>体が<wbr>小さい<wbr>人が<wbr>大きい<wbr>相手に<wbr>勝つ工夫は<wbr>何？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%81%AB%E3%83%8E%E4%B8%B8%E7%9B%B8%E6%92%B2%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E7%81%AB%E3%83%8E%E4%B8%B8%E7%9B%B8%E6%92%B2%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E7%81%AB%E3%83%8E%E4%B8%B8%E7%9B%B8%E6%92%B2%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E7%81%AB%E3%83%8E%E4%B8%B8%E7%9B%B8%E6%92%B2%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/asahinagu/">あさひなぐ</a></h3>
@@ -105,7 +109,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">漫画<wbr>（こざき亜衣、<wbr>小学館 ビッグコミックスピリッツ、<wbr>全34巻。<wbr>2017年実写映画）</p>
 <p class="q"><span class="lb">話してみよう</span>なぎなたの<wbr>「礼に<wbr>始まり<wbr>礼に<wbr>終わる」って<wbr>どういう<wbr>意味？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%82%E3%81%95%E3%81%B2%E3%81%AA%E3%81%90%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%81%82%E3%81%95%E3%81%B2%E3%81%AA%E3%81%90%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%82%E3%81%95%E3%81%B2%E3%81%AA%E3%81%90%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%81%82%E3%81%95%E3%81%B2%E3%81%AA%E3%81%90%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/yawara/">YAWARA!<wbr>（漫画）</a></h3>
@@ -113,7 +117,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">小学館 ビッグコミックスピリッツ 1986〜1993年、<wbr>全29巻。<wbr>アニメ化あり</p>
 <p class="q"><span class="lb">話してみよう</span>柔道で、<wbr>小さい<wbr>人が<wbr>大きい<wbr>人を<wbr>投げられるのは<wbr>なぜ？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=YAWARA%21%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=YAWARA%21%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=YAWARA%21%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=YAWARA%21%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/obi-wo-gyutsu-tone/">帯を<wbr>ギュッとね!</a></h3>
@@ -121,7 +125,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">小学館 週刊少年サンデー<wbr>（河合克敏）</p>
 <p class="q"><span class="lb">話してみよう</span>柔道の<wbr>「礼に<wbr>始まり<wbr>礼に<wbr>終わる」には<wbr>どんな<wbr>意味が<wbr>ある？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%B8%AF%E3%82%92%E3%82%AE%E3%83%A5%E3%83%83%E3%81%A8%E3%81%AD%21%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%B8%AF%E3%82%92%E3%82%AE%E3%83%A5%E3%83%83%E3%81%A8%E3%81%AD%21%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%B8%AF%E3%82%92%E3%82%AE%E3%83%A5%E3%83%83%E3%81%A8%E3%81%AD%21%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%B8%AF%E3%82%92%E3%82%AE%E3%83%A5%E3%83%83%E3%81%A8%E3%81%AD%21%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/roku-sanshi-no-tsurugi/">六三四の<wbr>剣<wbr>（漫画）</a></h3>
@@ -129,7 +133,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">小学館<wbr>「週刊少年サンデー」、<wbr>村上もとか</p>
 <p class="q"><span class="lb">話してみよう</span>剣道の<wbr>「礼に<wbr>始まり<wbr>礼に<wbr>終わる」とは<wbr>どんな<wbr>意味？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%85%AD%E4%B8%89%E5%9B%9B%E3%81%AE%E5%89%A3%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%85%AD%E4%B8%89%E5%9B%9B%E3%81%AE%E5%89%A3%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%85%AD%E4%B8%89%E5%9B%9B%E3%81%AE%E5%89%A3%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%85%AD%E4%B8%89%E5%9B%9B%E3%81%AE%E5%89%A3%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/utchare-gosho-kawara/">うっちゃれ五所瓦</a></h3>
@@ -137,7 +141,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">小学館<wbr>「週刊少年サンデー」、<wbr>なかいま強</p>
 <p class="q"><span class="lb">話してみよう</span>相撲で<wbr>小さい<wbr>力士が<wbr>大きい<wbr>力士に<wbr>勝つには？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%86%E3%81%A3%E3%81%A1%E3%82%83%E3%82%8C%E4%BA%94%E6%89%80%E7%93%A6%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%81%86%E3%81%A3%E3%81%A1%E3%82%83%E3%82%8C%E4%BA%94%E6%89%80%E7%93%A6%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%86%E3%81%A3%E3%81%A1%E3%82%83%E3%82%8C%E4%BA%94%E6%89%80%E7%93%A6%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%81%86%E3%81%A3%E3%81%A1%E3%82%83%E3%82%8C%E4%BA%94%E6%89%80%E7%93%A6%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/juudoubu-monogatari/">柔道部物語</a></h3>
@@ -146,7 +150,7 @@ footer a { display: inline-block; }
 <p class="meta">講談社<wbr>「週刊ヤングマガジン」、<wbr>小林まこと、<wbr>全11巻</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span>部活の<wbr>しごき・上下関係の<wbr>描写</p>
 <p class="q"><span class="lb">話してみよう</span>柔道の<wbr>「受け身」は<wbr>なぜ<wbr>最初に<wbr>習うの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%9F%94%E9%81%93%E9%83%A8%E7%89%A9%E8%AA%9E%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E6%9F%94%E9%81%93%E9%83%A8%E7%89%A9%E8%AA%9E%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%9F%94%E9%81%93%E9%83%A8%E7%89%A9%E8%AA%9E%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%9F%94%E9%81%93%E9%83%A8%E7%89%A9%E8%AA%9E%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/bamboo-blade/">BAMBOO BLADE<wbr>（漫画）</a></h3>
@@ -154,7 +158,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">スクウェア・エニックス<wbr>「ヤングガンガン」、<wbr>土塚理弘原作・五十嵐あぐり作画</p>
 <p class="q"><span class="lb">話してみよう</span>剣道の<wbr>防具や<wbr>竹刀には、<wbr>どんな<wbr>工夫が<wbr>ある？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=BAMBOO%20BLADE%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=BAMBOO%20BLADE%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=BAMBOO%20BLADE%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=BAMBOO%20BLADE%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/aa-harimanada/">ああ播磨灘<wbr>（漫画）</a></h3>
@@ -163,7 +167,7 @@ footer a { display: inline-block; }
 <p class="meta">講談社<wbr>「モーニング」、<wbr>さだやす圭</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span><span class="wt">大人向け（お酒・言葉など）</span>乱暴な<wbr>言動の<wbr>描写</p>
 <p class="q"><span class="lb">話してみよう</span>横綱に<wbr>求められる<wbr>「品格」とは<wbr>どういう<wbr>こと？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%82%E3%81%82%E6%92%AD%E7%A3%A8%E7%81%98%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%81%82%E3%81%82%E6%92%AD%E7%A3%A8%E7%81%98%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%82%E3%81%82%E6%92%AD%E7%A3%A8%E7%81%98%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%81%82%E3%81%82%E6%92%AD%E7%A3%A8%E7%81%98%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/bachibachi/">バチバチ</a></h3>
@@ -172,7 +176,7 @@ footer a { display: inline-block; }
 <p class="meta">秋田書店<wbr>「週刊少年チャンピオン」、<wbr>佐藤タカヒロ</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span>激しい<wbr>ぶつかり合い・乱暴な<wbr>場面</p>
 <p class="q"><span class="lb">話してみよう</span>相撲の<wbr>立ち合いでは、<wbr>どんな<wbr>力が<wbr>ぶつかっている？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%90%E3%83%81%E3%83%90%E3%83%81%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%83%90%E3%83%81%E3%83%90%E3%83%81%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%90%E3%83%81%E3%83%90%E3%83%81%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%83%90%E3%83%81%E3%83%90%E3%83%81%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">10作品</span></h2>
@@ -183,7 +187,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>レンタル・購入</p>
 <p class="meta">アニメ<wbr>（2018年、<wbr>京都アニメーション、<wbr>NHK総合。<wbr>原作は<wbr>綾野ことこ・KAエスマ文庫。<wbr>劇場版2022年）</p>
 <p class="q"><span class="lb">話してみよう</span>弓道で<wbr>「当てる」より<wbr>大事に<wbr>している<wbr>ことは<wbr>何？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%84%E3%83%AB%E3%83%8D%20%E9%A2%A8%E8%88%9E%E9%AB%98%E6%A0%A1%E5%BC%93%E9%81%93%E9%83%A8%20Blu-ray&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%84%E3%83%AB%E3%83%8D%20%E9%A2%A8%E8%88%9E%E9%AB%98%E6%A0%A1%E5%BC%93%E9%81%93%E9%83%A8%20Blu-ray&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/bushidou-shikkusuteiin/">武士道シックスティーン<wbr>（映画）</a></h3>
@@ -192,7 +196,7 @@ footer a { display: inline-block; }
 <p class="meta">2010年<wbr>（原作 誉田哲也）</p>
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="q"><span class="lb">話してみよう</span>勝つための<wbr>剣道と、<wbr>楽しむ<wbr>剣道は<wbr>どう<wbr>違うの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%AD%A6%E5%A3%AB%E9%81%93%E3%82%B7%E3%83%83%E3%82%AF%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%B3%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%AD%A6%E5%A3%AB%E9%81%93%E3%82%B7%E3%83%83%E3%82%AF%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%B3%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/hi-no-maru-sumou/">火ノ丸相撲<wbr>（アニメ）</a></h3>
@@ -200,7 +204,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>FOD、<wbr>Huluなど<wbr>（有料の<wbr>配信）</p>
 <p class="meta">テレビアニメ<wbr>（2018年、<wbr>TOKYO MXほか）</p>
 <p class="q"><span class="lb">話してみよう</span>体が<wbr>小さい<wbr>人が<wbr>大きい<wbr>相手に<wbr>勝つ工夫は<wbr>何？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%81%AB%E3%83%8E%E4%B8%B8%E7%9B%B8%E6%92%B2%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E7%81%AB%E3%83%8E%E4%B8%B8%E7%9B%B8%E6%92%B2%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/yawara/">YAWARA!<wbr>（アニメ）</a></h3>
@@ -208,7 +212,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>Huluなど<wbr>（有料の<wbr>配信）</p>
 <p class="meta">テレビアニメ<wbr>（1989年、<wbr>読売テレビ・日本テレビ系列）</p>
 <p class="q"><span class="lb">話してみよう</span>柔道で、<wbr>小さい<wbr>人が<wbr>大きい<wbr>人を<wbr>投げられるのは<wbr>なぜ？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=YAWARA%21%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=YAWARA%21%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/yawara/">YAWARA!<wbr>（実写映画）</a></h3>
@@ -216,7 +220,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>Huluなど<wbr>（有料の<wbr>配信）</p>
 <p class="meta">実写映画<wbr>（1989年）</p>
 <p class="q"><span class="lb">話してみよう</span>柔道で、<wbr>小さい<wbr>人が<wbr>大きい<wbr>人を<wbr>投げられるのは<wbr>なぜ？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=YAWARA%21%20%E6%98%A0%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=YAWARA%21%20%E6%98%A0%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/roku-sanshi-no-tsurugi/">六三四の<wbr>剣<wbr>（アニメ）</a></h3>
@@ -224,7 +228,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>U-NEXTなど<wbr>（有料の<wbr>配信）</p>
 <p class="meta">テレビアニメ<wbr>（1985年、<wbr>テレビ東京ほか）</p>
 <p class="q"><span class="lb">話してみよう</span>剣道の<wbr>「礼に<wbr>始まり<wbr>礼に<wbr>終わる」とは<wbr>どんな<wbr>意味？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%85%AD%E4%B8%89%E5%9B%9B%E3%81%AE%E5%89%A3%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%85%AD%E4%B8%89%E5%9B%9B%E3%81%AE%E5%89%A3%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/shiko-funjatta/">シコふんじゃった。</a></h3>
@@ -232,7 +236,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>レンタル・購入</p>
 <p class="meta">1992年、<wbr>周防正行監督、<wbr>大映</p>
 <p class="q"><span class="lb">話してみよう</span>相撲の<wbr>礼儀やしきたりには、<wbr>どんな<wbr>意味が<wbr>ある？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%B7%E3%82%B3%E3%81%B5%E3%82%93%E3%81%98%E3%82%83%E3%81%A3%E3%81%9F%E3%80%82%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%B7%E3%82%B3%E3%81%B5%E3%82%93%E3%81%98%E3%82%83%E3%81%A3%E3%81%9F%E3%80%82%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/besuto-kiddo/">ベスト・キッド</a></h3>
@@ -241,7 +245,7 @@ footer a { display: inline-block; }
 <p class="meta">1984年、<wbr>ジョン・G・アヴィルドセン監督、<wbr>コロンビア</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span>いじめの<wbr>けんかの<wbr>場面が<wbr>ある</p>
 <p class="q"><span class="lb">話してみよう</span>「ワックスかける、<wbr>ふき取る」の<wbr>練習は<wbr>なぜ役に<wbr>立った？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%99%E3%82%B9%E3%83%88%E3%83%BB%E3%82%AD%E3%83%83%E3%83%89%201984%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%99%E3%82%B9%E3%83%88%E3%83%BB%E3%82%AD%E3%83%83%E3%83%89%201984%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/bamboo-blade/">BAMBOO BLADE<wbr>（アニメ）</a></h3>
@@ -249,7 +253,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>レンタル・購入<wbr>（配信は<wbr>時期で<wbr>変わります）</p>
 <p class="meta">テレビアニメ<wbr>（2007年、<wbr>テレビ東京系列）</p>
 <p class="q"><span class="lb">話してみよう</span>剣道の<wbr>防具や<wbr>竹刀には、<wbr>どんな<wbr>工夫が<wbr>ある？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=BAMBOO%20BLADE%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=BAMBOO%20BLADE%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/aa-harimanada/">ああ播磨灘<wbr>（アニメ）</a></h3>
@@ -258,7 +262,7 @@ footer a { display: inline-block; }
 <p class="meta">テレビアニメ<wbr>（1992年、<wbr>テレビ東京）</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span><span class="wt">大人向け（お酒・言葉など）</span>乱暴な<wbr>言動の<wbr>描写</p>
 <p class="q"><span class="lb">話してみよう</span>横綱に<wbr>求められる<wbr>「品格」とは<wbr>どういう<wbr>こと？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%82%E3%81%82%E6%92%AD%E7%A3%A8%E7%81%98%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%82%E3%81%82%E6%92%AD%E7%A3%A8%E7%81%98%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-book"><h2>本・小説<span class="n">2作品</span></h2>
@@ -269,7 +273,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">講談社、<wbr>まはら三桃</p>
 <p class="q"><span class="lb">話してみよう</span>弓道で<wbr>「心を<wbr>ととの<wbr>える」とは<wbr>どういう<wbr>こと？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%9F%E3%81%BE%E3%81%94%E3%82%92%E6%8C%81%E3%81%A4%E3%82%88%E3%81%86%E3%81%AB%20%E3%81%BE%E3%81%AF%E3%82%89%E4%B8%89%E6%A1%83&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%81%9F%E3%81%BE%E3%81%94%E3%82%92%E6%8C%81%E3%81%A4%E3%82%88%E3%81%86%E3%81%AB%20%E3%81%BE%E3%81%AF%E3%82%89%E4%B8%89%E6%A1%83" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%9F%E3%81%BE%E3%81%94%E3%82%92%E6%8C%81%E3%81%A4%E3%82%88%E3%81%86%E3%81%AB%20%E3%81%BE%E3%81%AF%E3%82%89%E4%B8%89%E6%A1%83&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%81%9F%E3%81%BE%E3%81%94%E3%82%92%E6%8C%81%E3%81%A4%E3%82%88%E3%81%86%E3%81%AB%20%E3%81%BE%E3%81%AF%E3%82%89%E4%B8%89%E6%A1%83" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-book">
 <h3><a href="/work/sugata-sanshirou/">姿三四郎</a></h3>
@@ -278,7 +282,7 @@ footer a { display: inline-block; }
 <p class="meta">富田常雄<wbr>（1943年に<wbr>黒澤明監督で<wbr>映画化）</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span>格闘の<wbr>場面が<wbr>多い</p>
 <p class="q"><span class="lb">話してみよう</span>柔術から<wbr>柔道が<wbr>生まれた<wbr>とき、<wbr>何が<wbr>変わったのだろう？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A7%BF%E4%B8%89%E5%9B%9B%E9%83%8E%20%E5%AF%8C%E7%94%B0%E5%B8%B8%E9%9B%84&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%A7%BF%E4%B8%89%E5%9B%9B%E9%83%8E%20%E5%AF%8C%E7%94%B0%E5%B8%B8%E9%9B%84" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%A7%BF%E4%B8%89%E5%9B%9B%E9%83%8E%20%E5%AF%8C%E7%94%B0%E5%B8%B8%E9%9B%84&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%A7%BF%E4%B8%89%E5%9B%9B%E9%83%8E%20%E5%AF%8C%E7%94%B0%E5%B8%B8%E9%9B%84" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section><section class="rel"><h2>つながる単元</h2><ul class="chips"><li><a href="/unit/t56-taiiku/">小5・6 体育「陸上・水泳・ボール運動」</a></li><li><a href="/unit/j-butsuri/">中学 理科「物理（電流・運動）」</a></li><li><a href="/unit/j-taiiku/">中学 保健体育「体育・保健」</a></li><li><a href="/unit/h-nihonshi/">高校 地歴「日本史・歴史総合」</a></li><li><a href="/unit/h-taiiku/">高校 保健体育「体育」</a></li></ul></section><section class="rel"><h2>「スポーツ」のほかの小さなテーマ</h2><ul class="chips"><li><a href="/theme/sports/yakyuu/">野球</a></li><li><a href="/theme/sports/sakkaa/">サッカー</a></li><li><a href="/theme/sports/basuke-baree/">バスケ・バレー</a></li><li><a href="/theme/sports/rikujou-suiei-jitensha/">陸上・水泳・自転車</a></li><li><a href="/theme/sports/iroirona-supootsu/">いろいろなスポーツ</a></li></ul></section>
 </main>

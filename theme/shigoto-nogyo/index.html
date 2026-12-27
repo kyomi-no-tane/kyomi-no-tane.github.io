@@ -68,8 +68,12 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; border: 0; background: none; pa
 .warn { color: var(--warn); }
 .wt { display: inline-block; margin: 0 6px 4px 0; padding: 0 8px; border: 1px solid var(--warn); border-radius: 12px; font-size: 13px; line-height: 1.7; font-weight: 700; }
 .q { background: var(--soft); border-radius: 4px; padding: 4px 8px; }
-.amz { font-size: .875rem; }
-.amz + .amz { margin-inline-start: 1.2em; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; font-size: .875rem; }
+.go a { display: inline-flex; align-items: center; min-block-size: 44px; line-height: 1.4; }
+.go .ab { padding: 6px 11px; border: 2px solid var(--leaf); border-radius: 999px; background: var(--card); font-weight: 700; text-decoration: none; }
+.go .ab:hover { background: var(--tint); }
+.go .ab small { font-size: 1em; font-weight: 400; }
+.adline { font-size: .875rem; color: var(--sub); margin-block: 0 12px; max-inline-size: 42em; word-break: keep-all; overflow-wrap: anywhere; }
 .more { margin-block-start: 10px; font-weight: 700; }
 .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips a { display: inline-block; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; color: var(--ink); min-block-size: 44px; line-height: 30px; }
@@ -89,13 +93,13 @@ footer a { display: inline-block; }
 <h1>仕事・<wbr>お店・農業の<wbr>漫画・アニメ・映画・本など<wbr> おすすめ131作品</h1>
 <p class="by"><span>更新日：<time datetime="2026-12-27">2026年12月27日</time></span><span><a href="/policy/">作品の選び方と確かめ方</a></span></p>
 <p class="lead">「はたらく人とお店と農業」に興味を持つ入口になりそうな漫画・アニメ・映画・本などです。小学生から楽しめる作品を先に並べました。学年の目安と、見たり読んだりしたあとに親子で話したい問いをつけています。</p><h2 class="sm">小さなテーマから選ぶ</h2><ul class="chips"><li><a href="/theme/shigoto-nogyo/nougyou-gyogyou-ringyou/">農業・漁業・林業<span class="n">27</span></a></li><li><a href="/theme/shigoto-nogyo/mise-kojo/">お店・工場・ものづくり<span class="n">60</span></a></li><li><a href="/theme/shigoto-nogyo/kaisha/">会社ではたらく<span class="n">21</span></a></li><li><a href="/theme/shigoto-nogyo/iroirona-shigoto/">いろいろな仕事<span class="n">23</span></a></li></ul><section class="sub"><h2><a href="/theme/shigoto-nogyo/nougyou-gyogyou-ringyou/">農業・漁業・林業</a><span class="n">27作品</span></h2>
-<ul class="works"><li class="w k-manga">
+<p class="adline">Amazonへの<wbr>リンクは<wbr>広告です。<wbr>買い物が<wbr>あると、<wbr>売上の<wbr>一部が<wbr>この<wbr>サイトの<wbr>運営費に<wbr>なります。<wbr>作品の<wbr>選び方や<wbr>年齢の<wbr>目安には<wbr>関係しません。</p><ul class="works"><li class="w k-manga">
 <h3><a href="/work/gin-no-saji-silver-spoon/">銀の<wbr>匙 Silver Spoon<wbr>（漫画）</a></h3>
 <p class="meta"><span class="kd">漫画</span> <span>おすすめ：小5ごろから</span></p>
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（小学館、<wbr>週刊少年サンデー、<wbr>全15巻）。<wbr>アニメは<wbr>Amazonレンタル</p>
 <p class="q"><span class="lb">話してみよう</span>食べ物に<wbr>なる<wbr>動物を<wbr>自分で<wbr>育てるとしたら、<wbr>どんな<wbr>気持ちに<wbr>なると<wbr>思う？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%8A%80%E3%81%AE%E5%8C%99%20Silver%20Spoon%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E9%8A%80%E3%81%AE%E5%8C%99%20Silver%20Spoon%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E9%8A%80%E3%81%AE%E5%8C%99%20Silver%20Spoon%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E9%8A%80%E3%81%AE%E5%8C%99%20Silver%20Spoon%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-game">
 <h3><a href="/work/bokujou-monogatari-welcome-wandafururaif/">牧場物語 Welcome!ワンダフルライフ</a></h3>
@@ -104,7 +108,7 @@ footer a { display: inline-block; }
 <p class="meta">Nintendo Switch<wbr>（マーベラス、<wbr>2023年、<wbr>CERO A）</p>
 <p><span class="lb">年齢区分</span>CERO A</p>
 <p class="q"><span class="lb">話してみよう</span>野菜や<wbr>動物を<wbr>育てるのに、<wbr>毎日<wbr>何が<wbr>必要？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%89%A7%E5%A0%B4%E7%89%A9%E8%AA%9E%20Welcome%21%E3%83%AF%E3%83%B3%E3%83%80%E3%83%95%E3%83%AB%E3%83%A9%E3%82%A4%E3%83%95%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E7%89%A7%E5%A0%B4%E7%89%A9%E8%AA%9E%20Welcome%21%E3%83%AF%E3%83%B3%E3%83%80%E3%83%95%E3%83%AB%E3%83%A9%E3%82%A4%E3%83%95%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/hyakushou-kizoku/">百姓貴族<wbr>（漫画）</a></h3>
@@ -113,7 +117,7 @@ footer a { display: inline-block; }
 <p class="meta">新書館 ウィングス・コミックス<wbr>（荒川弘）、<wbr>アニメは<wbr>2023年〜<wbr>（TOKYO MX）</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">大人向け（お酒・言葉など）</span>牛の<wbr>出産や<wbr>下ネタ気味の<wbr>笑いが<wbr>少し<wbr>ある</p>
 <p class="q"><span class="lb">話してみよう</span>牛乳や<wbr>野菜が<wbr>家に<wbr>届くまで、<wbr>農家さんは<wbr>どんな<wbr>苦労を<wbr>してる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%99%BE%E5%A7%93%E8%B2%B4%E6%97%8F%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E7%99%BE%E5%A7%93%E8%B2%B4%E6%97%8F%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E7%99%BE%E5%A7%93%E8%B2%B4%E6%97%8F%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E7%99%BE%E5%A7%93%E8%B2%B4%E6%97%8F%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/ritoru-foresuto-natsu-aki/">リトル・フォレスト 夏・秋</a></h3>
@@ -122,7 +126,7 @@ footer a { display: inline-block; }
 <p class="meta">2014年、<wbr>原作 五十嵐大介<wbr>（講談社）、<wbr>続編<wbr>「冬・春」<wbr>2015年</p>
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="q"><span class="lb">話してみよう</span>自分で<wbr>育てた<wbr>作物で、<wbr>どんな<wbr>料理が<wbr>作れるかな？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%AA%E3%83%88%E3%83%AB%E3%83%BB%E3%83%95%E3%82%A9%E3%83%AC%E3%82%B9%E3%83%88%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%AA%E3%83%88%E3%83%AB%E3%83%BB%E3%83%95%E3%82%A9%E3%83%AC%E3%82%B9%E3%83%88%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/sakananoko/">さかなの<wbr>こ</a></h3>
@@ -131,7 +135,7 @@ footer a { display: inline-block; }
 <p class="meta">2022年、<wbr>沖田修一監督、<wbr>主演のん</p>
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="q"><span class="lb">話してみよう</span>好きな<wbr>魚は、<wbr>どこの<wbr>海で<wbr>どうやってとれるのかな？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%95%E3%81%8B%E3%81%AA%E3%81%AE%E3%81%93%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%95%E3%81%8B%E3%81%AA%E3%81%AE%E3%81%93%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/amachan/">あまちゃん</a></h3>
@@ -139,7 +143,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>レンタル・購入</p>
 <p class="meta">NHK連続テレビ小説 2013年</p>
 <p class="q"><span class="lb">話してみよう</span>海女さんは、<wbr>どんな<wbr>海で<wbr>どんな<wbr>漁を<wbr>しているの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%82%E3%81%BE%E3%81%A1%E3%82%83%E3%82%93%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%82%E3%81%BE%E3%81%A1%E3%82%83%E3%82%93%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li></ul><p class="more"><a href="/theme/shigoto-nogyo/nougyou-gyogyou-ringyou/">「農業・漁業・林業」の作品をすべて見る（27作品）</a></p></section>
 <section class="sub"><h2><a href="/theme/shigoto-nogyo/mise-kojo/">お店・工場・ものづくり</a><span class="n">60作品</span></h2>
 <ul class="works"><li class="w k-game">
@@ -148,7 +152,7 @@ footer a { display: inline-block; }
 <p><span class="lb">遊べる所</span>Switchで<wbr>遊べる</p>
 <p class="meta">Switch<wbr>（2024年発売、<wbr>2,480円）</p>
 <p class="q"><span class="lb">話してみよう</span>お客さんを<wbr>増やすには、<wbr>店を<wbr>どう<wbr>並べる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E3%81%A9%E3%82%89%E7%84%BC%E3%81%8D%E5%B1%8B%E3%81%95%E3%82%93%E7%89%A9%E8%AA%9E%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E3%81%A9%E3%82%89%E7%84%BC%E3%81%8D%E5%B1%8B%E3%81%95%E3%82%93%E7%89%A9%E8%AA%9E%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/gakken-manga-himitsu-bunko-suidou-nohimi/">学研まんが<wbr> ひみつ<wbr>文庫<wbr>（<wbr>「水道の<wbr>ひみつ」など）</a></h3>
@@ -156,7 +160,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>無料で<wbr>見られる<wbr>・<wbr>読める</p>
 <p class="meta">無料<wbr>（学研キッズネットで<wbr>公開）。<wbr>企業や<wbr>団体と<wbr>作った<wbr>仕事・もの<wbr>づくりの<wbr>学習漫画</p>
 <p class="q"><span class="lb">話してみよう</span>読んだ<wbr>「ひみつ」の<wbr>仕事で、<wbr>いちばん<wbr>おどろいた<wbr>工夫は<wbr>なに？</p>
-<p> <a class="amz" href="https://calil.jp/search?q=%E5%AD%A6%E7%A0%94%E3%81%BE%E3%82%93%E3%81%8C%20%E3%81%B2%E3%81%BF%E3%81%A4%E6%96%87%E5%BA%AB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a href="https://calil.jp/search?q=%E5%AD%A6%E7%A0%94%E3%81%BE%E3%82%93%E3%81%8C%20%E3%81%B2%E3%81%BF%E3%81%A4%E6%96%87%E5%BA%AB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/kukkingupapa/">クッキングパパ<wbr>（漫画）</a></h3>
@@ -164,7 +168,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（講談社、<wbr>モーニング、<wbr>既刊179巻）。<wbr>毎回<wbr>レシピつき</p>
 <p class="q"><span class="lb">話してみよう</span>作品の<wbr>レシピで、<wbr>いっしょに<wbr>作れそうな<wbr>ものは？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%91%E3%83%91&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%82%AF%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%91%E3%83%91" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%91%E3%83%91&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%AF%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%91%E3%83%91" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-tv">
 <h3><a href="/work/nhk-for-school-kateika/">NHK for School<wbr>「カテイカ」</a></h3>
@@ -180,7 +184,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>Amazonプライムで<wbr>見放題</p>
 <p class="meta">TBS系 2024年、<wbr>全12話<wbr>（原作：アンギャマン、<wbr>少年ジャンプ+）</p>
 <p class="q"><span class="lb">話してみよう</span>お店の<wbr>人は、<wbr>お客さんに<wbr>見えない<wbr>ところで<wbr>どんな<wbr>仕事を<wbr>してる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E8%B5%A4%E7%8C%AB%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E8%B5%A4%E7%8C%AB%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/shouta-no-sushi/">将太の<wbr>寿司</a></h3>
@@ -188,7 +192,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">講談社 週刊少年マガジンコミックス<wbr>（1992年〜）、<wbr>寺沢大介</p>
 <p class="q"><span class="lb">話してみよう</span>すしネタの<wbr>魚は、<wbr>どこの<wbr>海から<wbr>どうやって<wbr>届くの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%B0%86%E5%A4%AA%E3%81%AE%E5%AF%BF%E5%8F%B8%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%B0%86%E5%A4%AA%E3%81%AE%E5%AF%BF%E5%8F%B8%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%B0%86%E5%A4%AA%E3%81%AE%E5%AF%BF%E5%8F%B8%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%B0%86%E5%A4%AA%E3%81%AE%E5%AF%BF%E5%8F%B8%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li></ul><p class="more"><a href="/theme/shigoto-nogyo/mise-kojo/">「お店・工場・ものづくり」の作品をすべて見る（60作品）</a></p></section>
 <section class="sub"><h2><a href="/theme/shigoto-nogyo/kaisha/">会社ではたらく</a><span class="n">21作品</span></h2>
 <ul class="works"><li class="w k-film">
@@ -198,7 +202,7 @@ footer a { display: inline-block; }
 <p class="meta">東宝 2016年<wbr>（原作 百田尚樹）</p>
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="q"><span class="lb">話してみよう</span>戦争で<wbr>何もかも<wbr>失った<wbr>会社は、<wbr>どうやって<wbr>立ち直ったの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%B5%B7%E8%B3%8A%E3%81%A8%E3%82%88%E3%81%B0%E3%82%8C%E3%81%9F%E7%94%B7%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%B5%B7%E8%B3%8A%E3%81%A8%E3%82%88%E3%81%B0%E3%82%8C%E3%81%9F%E7%94%B7%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/kabushikigaisha-majirumie/">株式会社マジルミエ<wbr>（漫画）</a></h3>
@@ -207,7 +211,7 @@ footer a { display: inline-block; }
 <p class="meta">集英社<wbr>「少年ジャンプ+」、<wbr>岩田雪花・青木裕</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span>怪異との<wbr>戦闘場面が<wbr>ある</p>
 <p class="q"><span class="lb">話してみよう</span>ベンチャー企業と<wbr>大企業、<wbr>働き方の<wbr>ちが<wbr>いは？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9E%E3%82%B8%E3%83%AB%E3%83%9F%E3%82%A8%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9E%E3%82%B8%E3%83%AB%E3%83%9F%E3%82%A8%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9E%E3%82%B8%E3%83%AB%E3%83%9F%E3%82%A8%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9E%E3%82%B8%E3%83%AB%E3%83%9F%E3%82%A8%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/kabushikigaisha-majirumie/">株式会社マジルミエ<wbr>（アニメ）</a></h3>
@@ -216,7 +220,7 @@ footer a { display: inline-block; }
 <p class="meta">テレビアニメ<wbr>（2024年、<wbr>日本テレビ系列ほか）</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span>怪異との<wbr>戦闘場面が<wbr>ある</p>
 <p class="q"><span class="lb">話してみよう</span>ベンチャー企業と<wbr>大企業、<wbr>働き方の<wbr>ちが<wbr>いは？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9E%E3%82%B8%E3%83%AB%E3%83%9F%E3%82%A8%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9E%E3%82%B8%E3%83%AB%E3%83%9F%E3%82%A8%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/juuhan-deki/">重版出来!<wbr>（漫画）</a></h3>
@@ -224,7 +228,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">小学館 ビッグコミックス全20巻<wbr>（TBSドラマ2016年）</p>
 <p class="q"><span class="lb">話してみよう</span>1冊の<wbr>本が<wbr>できるまで、<wbr>どんな<wbr>仕事の<wbr>人が<wbr>関わる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%87%8D%E7%89%88%E5%87%BA%E6%9D%A5%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E9%87%8D%E7%89%88%E5%87%BA%E6%9D%A5%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E9%87%8D%E7%89%88%E5%87%BA%E6%9D%A5%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E9%87%8D%E7%89%88%E5%87%BA%E6%9D%A5%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/hataraki-man/">働きマン<wbr>（漫画）</a></h3>
@@ -233,7 +237,7 @@ footer a { display: inline-block; }
 <p class="meta">講談社 モーニング、<wbr>安野モヨコ。<wbr>2007年ドラマ化</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">大人向け（お酒・言葉など）</span><span class="wt">恋愛・性</span>大人の<wbr>恋愛や<wbr>徹夜労働の<wbr>描写が<wbr>ある</p>
 <p class="q"><span class="lb">話してみよう</span>「仕事が<wbr>できる」って<wbr>どういう<wbr>ことだと<wbr>思う？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%83%8D%E3%81%8D%E3%83%9E%E3%83%B3%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%83%8D%E3%81%8D%E3%83%9E%E3%83%B3%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%83%8D%E3%81%8D%E3%83%9E%E3%83%B3%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%83%8D%E3%81%8D%E3%83%9E%E3%83%B3%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/tsuri-baka-nisshi/">釣り<wbr>バカ日誌<wbr>（漫画）</a></h3>
@@ -242,7 +246,7 @@ footer a { display: inline-block; }
 <p class="meta">小学館<wbr>「ビッグコミックオリジナル」、<wbr>やまさき十三・北見けんいち</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">大人向け（お酒・言葉など）</span>大人向けの<wbr>軽い<wbr>下ネタが<wbr>ある</p>
 <p class="q"><span class="lb">話してみよう</span>会社の<wbr>社長と<wbr>ヒラ社員、<wbr>仕事の<wbr>ちが<wbr>いは<wbr>何？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%87%A3%E3%82%8A%E3%83%90%E3%82%AB%E6%97%A5%E8%AA%8C%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E9%87%A3%E3%82%8A%E3%83%90%E3%82%AB%E6%97%A5%E8%AA%8C%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E9%87%A3%E3%82%8A%E3%83%90%E3%82%AB%E6%97%A5%E8%AA%8C%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E9%87%A3%E3%82%8A%E3%83%90%E3%82%AB%E6%97%A5%E8%AA%8C%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li></ul><p class="more"><a href="/theme/shigoto-nogyo/kaisha/">「会社ではたらく」の作品をすべて見る（21作品）</a></p></section>
 <section class="sub"><h2><a href="/theme/shigoto-nogyo/iroirona-shigoto/">いろいろな仕事</a><span class="n">23作品</span></h2>
 <ul class="works"><li class="w k-manga">
@@ -251,7 +255,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">講談社<wbr>（原作 滝沢秀一、<wbr>作画 滝沢友紀、<wbr>2019年〜、<wbr>ミライ編ほか）</p>
 <p class="q"><span class="lb">話してみよう</span>清掃員さんが<wbr>こまる<wbr>ごみの<wbr>出し方って、<wbr>どんな<wbr>もの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%B4%E3%83%9F%E6%B8%85%E6%8E%83%E5%93%A1%E3%81%AE%E6%97%A5%E5%B8%B8%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%82%B4%E3%83%9F%E6%B8%85%E6%8E%83%E5%93%A1%E3%81%AE%E6%97%A5%E5%B8%B8%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%B4%E3%83%9F%E6%B8%85%E6%8E%83%E5%93%A1%E3%81%AE%E6%97%A5%E5%B8%B8%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%B4%E3%83%9F%E6%B8%85%E6%8E%83%E5%93%A1%E3%81%AE%E6%97%A5%E5%B8%B8%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-tv">
 <h3><a href="/work/purofesshonaru-shigoto-no-ryuugi/">プロフェッショナル 仕事の<wbr>流儀</a></h3>
@@ -267,7 +271,7 @@ footer a { display: inline-block; }
 <p class="meta">映画<wbr>（2022年、<wbr>東映）、<wbr>原作 辻村深月、<wbr>主演 吉岡里帆</p>
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="q"><span class="lb">話してみよう</span>一本の<wbr>アニメには<wbr>何人の、<wbr>どんな<wbr>仕事の<wbr>人が<wbr>関わる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%8F%E3%82%B1%E3%83%B3%E3%82%A2%E3%83%8B%E3%83%A1%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%8F%E3%82%B1%E3%83%B3%E3%82%A2%E3%83%8B%E3%83%A1%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/eiga-daisuki-ponpo-san/">映画大好きポンポさん</a></h3>
@@ -276,7 +280,7 @@ footer a { display: inline-block; }
 <p class="meta">アニメ映画<wbr>（2021年）、<wbr>原作 杉谷庄吾【人間<wbr>プラモ】</p>
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="q"><span class="lb">話してみよう</span>映画の<wbr>「編集」は<wbr>何を<wbr>残して<wbr>何を<wbr>切る<wbr>仕事なの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%98%A0%E7%94%BB%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%83%9D%E3%83%B3%E3%83%9D%E3%81%95%E3%82%93%20Blu-ray&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%98%A0%E7%94%BB%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%83%9D%E3%83%B3%E3%83%9D%E3%81%95%E3%82%93%20Blu-ray&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/limit-of-love-umizaru/">LIMIT OF LOVE 海猿</a></h3>
@@ -285,7 +289,7 @@ footer a { display: inline-block; }
 <p class="meta">映画<wbr>（2006年、<wbr>フジテレビ・<wbr>東宝）、<wbr>主演 伊藤英明</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">こわい・つらい</span>事故や<wbr>命の<wbr>危険の<wbr>場面が<wbr>続く</p>
 <p class="q"><span class="lb">話してみよう</span>大きな<wbr>船の<wbr>事故、<wbr>救助する<wbr>人は<wbr>何を<wbr>優先する？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=LIMIT%20OF%20LOVE%20%E6%B5%B7%E7%8C%BF%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=LIMIT%20OF%20LOVE%20%E6%B5%B7%E7%8C%BF%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/kyouno-nekomura-san/">きょうの<wbr>猫村さん</a></h3>
@@ -293,7 +297,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">マガジンハウス、<wbr>ほしより<wbr>こ</p>
 <p class="q"><span class="lb">話してみよう</span>家政婦さんの<wbr>仕事には<wbr>どんな<wbr>気くばりが<wbr>ある？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%8D%E3%82%87%E3%81%86%E3%81%AE%E7%8C%AB%E6%9D%91%E3%81%95%E3%82%93%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%81%8D%E3%82%87%E3%81%86%E3%81%AE%E7%8C%AB%E6%9D%91%E3%81%95%E3%82%93%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%8D%E3%82%87%E3%81%86%E3%81%AE%E7%8C%AB%E6%9D%91%E3%81%95%E3%82%93%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%81%8D%E3%82%87%E3%81%86%E3%81%AE%E7%8C%AB%E6%9D%91%E3%81%95%E3%82%93%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li></ul><p class="more"><a href="/theme/shigoto-nogyo/iroirona-shigoto/">「いろいろな仕事」の作品をすべて見る（23作品）</a></p></section><section class="rel"><h2>つながる単元</h2><ul class="chips"><li><a href="/unit/e1-ikimono/">小1・2 生活「生き物をそだてよう」</a></li><li><a href="/unit/e1-shokubutsu/">小1・2 生活「花や野菜をそだてよう」</a></li><li><a href="/unit/e1-machi/">小1・2 生活「町たんけん」</a></li><li><a href="/unit/r3-shokubutsu/">小3・4 理科「植物の育ち方」</a></li><li><a href="/unit/r4-kisetsu/">小3・4 理科「季節と生き物」</a></li><li><a href="/unit/r4-amamizu/">小3・4 理科「雨水のゆくえと地面のようす」</a></li><li><a href="/unit/s3-shigoto/">小3・4 社会「店・工場・畑ではたらく人」</a></li><li><a href="/unit/s3-anzen/">小3・4 社会「火事や事故からくらしを守る」</a></li><li><a href="/unit/s3-mukashi/">小3・4 社会「市のうつりかわり・昔の道具」</a></li><li><a href="/unit/s4-ken/">小3・4 社会「都道府県」</a></li><li><a href="/unit/s4-gomi/">小3・4 社会「ごみと水」</a></li><li><a href="/unit/s4-dento/">小3・4 社会「県の伝統・文化と先人のはたらき」</a></li><li><a href="/unit/k3-dokusho/">小3・4 国語「物語の読み取り・読書」</a></li><li><a href="/unit/s5-kokudo/">小5・6 社会「日本の国土と気候」</a></li><li><a href="/unit/s5-nougyou/">小5・6 社会「日本の農業」</a></li><li><a href="/unit/s5-kougyou/">小5・6 社会「工業生産」</a></li><li><a href="/unit/s6-rekishi/">小5・6 社会「日本の歴史」</a></li><li><a href="/unit/s5-suisan/">小5・6 社会「水産業」</a></li><li><a href="/unit/s5-joho/">小5・6 社会「情報と産業・メディア」</a></li><li><a href="/unit/s5-kankyo/">小5・6 社会「森林と環境・公害」</a></li><li><a href="/unit/s6-sekai/">小5・6 社会「世界の中の日本・国際協力」</a></li><li><a href="/unit/k5-setsumei/">小5・6 国語「説明文・意見文・物語」</a></li><li><a href="/unit/h5-katei/">小5・6 家庭「食事と調理」</a></li><li><a href="/unit/hk56-hoken/">小5・6 保健「病気の予防・心の健康」</a></li><li><a href="/unit/g56-prog/">小5・6 総合「プログラミング・情報」</a></li><li><a href="/unit/j-butsuri/">中学 理科「物理（電流・運動）」</a></li><li><a href="/unit/j-chiri/">中学 社会「地理」</a></li><li><a href="/unit/j-rekishi/">中学 社会「歴史」</a></li><li><a href="/unit/j-heiwa/">中学 社会「近現代の戦争と平和」</a></li><li><a href="/unit/j-koumin/">中学 社会「公民（政治・経済）」</a></li><li><a href="/unit/j-gijutsu/">中学 技術「情報とプログラミング」</a></li><li><a href="/unit/j-katei/">中学 家庭「食生活・衣生活・家族」</a></li><li><a href="/unit/h-butsuri/">高校 理科「物理」</a></li><li><a href="/unit/h-seibutsu/">高校 理科「生物」</a></li><li><a href="/unit/h-nihonshi/">高校 地歴「日本史・歴史総合」</a></li><li><a href="/unit/h-chiri/">高校 地歴「地理総合」</a></li><li><a href="/unit/h-kokyo/">高校 公民「公共・政治経済」</a></li><li><a href="/unit/h-rinri/">高校 公民「倫理・哲学」</a></li><li><a href="/unit/h-joho/">高校 情報「情報」</a></li><li><a href="/unit/h-shinro/">高校 総合「進路・探究」</a></li><li><a href="/unit/h-katei/">高校 家庭「家庭基礎（食と生活）」</a></li></ul></section>
 </main>
 <footer><div class="wrap">

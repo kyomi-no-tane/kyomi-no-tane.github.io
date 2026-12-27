@@ -68,8 +68,12 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; border: 0; background: none; pa
 .warn { color: var(--warn); }
 .wt { display: inline-block; margin: 0 6px 4px 0; padding: 0 8px; border: 1px solid var(--warn); border-radius: 12px; font-size: 13px; line-height: 1.7; font-weight: 700; }
 .q { background: var(--soft); border-radius: 4px; padding: 4px 8px; }
-.amz { font-size: .875rem; }
-.amz + .amz { margin-inline-start: 1.2em; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; font-size: .875rem; }
+.go a { display: inline-flex; align-items: center; min-block-size: 44px; line-height: 1.4; }
+.go .ab { padding: 6px 11px; border: 2px solid var(--leaf); border-radius: 999px; background: var(--card); font-weight: 700; text-decoration: none; }
+.go .ab:hover { background: var(--tint); }
+.go .ab small { font-size: 1em; font-weight: 400; }
+.adline { font-size: .875rem; color: var(--sub); margin-block: 0 12px; max-inline-size: 42em; word-break: keep-all; overflow-wrap: anywhere; }
 .more { margin-block-start: 10px; font-weight: 700; }
 .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips a { display: inline-block; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; color: var(--ink); min-block-size: 44px; line-height: 30px; }
@@ -90,14 +94,14 @@ footer a { display: inline-block; }
 <p class="by"><span>更新日：<time datetime="2026-12-27">2026年12月27日</time></span><span><a href="/policy/">作品の選び方と確かめ方</a></span></p>
 <p class="lead">小学4年生の理科で習う「水のすがたと温度」に興味を持つ入口になりそうな作品です。<a href="/?unit=r4-mizu">トップページで種類や見られる所を絞り込む</a></p><nav class="toc" aria-label="種類へ飛ぶ"><ul class="chips"><li><a href="#g-manga">漫画<span class="n">7</span></a></li><li><a href="#g-film">アニメ・映画・ドラマ<span class="n">5</span></a></li><li><a href="#g-book">本・小説<span class="n">5</span></a></li><li><a href="#g-game">ゲーム<span class="n">1</span></a></li></ul></nav>
 <section class="kg" id="g-manga"><h2>漫画<span class="n">7作品</span></h2>
-<ul class="works">
+<p class="adline">Amazonへの<wbr>リンクは<wbr>広告です。<wbr>買い物が<wbr>あると、<wbr>売上の<wbr>一部が<wbr>この<wbr>サイトの<wbr>運営費に<wbr>なります。<wbr>作品の<wbr>選び方や<wbr>年齢の<wbr>目安には<wbr>関係しません。</p><ul class="works">
 <li class="w k-manga">
 <h3><a href="/work/kagakumanga-sabaibarushiriizu/">科学漫画サバイバルシリーズ</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小3から一人で</span></p>
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（朝日新聞出版、<wbr>55テーマ以上）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>主人公たちが<wbr>生きの<wbr>びるのに<wbr>役立った<wbr>科学の<wbr>知識は<wbr>どれ？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/jikken-taiketsu-gakkou-kachi-nuki-sen-11/">実験対決 学校勝ちぬき戦 11<wbr>（水の<wbr>対決）</a></h3>
@@ -105,7 +109,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（朝日新聞出版、<wbr>かがくる<wbr>BOOK 実験対決シリーズ、<wbr>2013年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>水が<wbr>こおると、<wbr>体積は<wbr>どうなる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%AE%9F%E9%A8%93%E5%AF%BE%E6%B1%BA%20%E5%AD%A6%E6%A0%A1%E5%8B%9D%E3%81%A1%E3%81%AC%E3%81%8D%E6%88%A6%2011&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%AE%9F%E9%A8%93%E5%AF%BE%E6%B1%BA%20%E5%AD%A6%E6%A0%A1%E5%8B%9D%E3%81%A1%E3%81%AC%E3%81%8D%E6%88%A6%2011" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%AE%9F%E9%A8%93%E5%AF%BE%E6%B1%BA%20%E5%AD%A6%E6%A0%A1%E5%8B%9D%E3%81%A1%E3%81%AC%E3%81%8D%E6%88%A6%2011&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%AE%9F%E9%A8%93%E5%AF%BE%E6%B1%BA%20%E5%AD%A6%E6%A0%A1%E5%8B%9D%E3%81%A1%E3%81%AC%E3%81%8D%E6%88%A6%2011" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/doraemon-rika-busshitsu/">ドラえもんの<wbr>理科おもしろ<wbr>攻略 物質<wbr>（空気・水・水よう<wbr>液）が<wbr>わかる</a></h3>
@@ -113,7 +117,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（小学館、<wbr>ドラえもんの<wbr>学習シリーズ、<wbr>2024年。<wbr>浜学園監修）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>水は、<wbr>温度が<wbr>変わると<wbr>どんな<wbr>姿に<wbr>なる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%90%86%E7%A7%91%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E7%89%A9%E8%B3%AA%20%E7%A9%BA%E6%B0%97%E3%83%BB%E6%B0%B4%E3%83%BB%E6%B0%B4%E3%82%88%E3%81%86%E6%B6%B2%20%E3%81%8C%E3%82%8F%E3%81%8B%E3%82%8B&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%90%86%E7%A7%91%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E7%89%A9%E8%B3%AA%20%E7%A9%BA%E6%B0%97%E3%83%BB%E6%B0%B4%E3%83%BB%E6%B0%B4%E3%82%88%E3%81%86%E6%B6%B2%20%E3%81%8C%E3%82%8F%E3%81%8B%E3%82%8B" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%90%86%E7%A7%91%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E7%89%A9%E8%B3%AA%20%E7%A9%BA%E6%B0%97%E3%83%BB%E6%B0%B4%E3%83%BB%E6%B0%B4%E3%82%88%E3%81%86%E6%B6%B2%20%E3%81%8C%E3%82%8F%E3%81%8B%E3%82%8B&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%90%86%E7%A7%91%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E7%89%A9%E8%B3%AA%20%E7%A9%BA%E6%B0%97%E3%83%BB%E6%B0%B4%E3%83%BB%E6%B0%B4%E3%82%88%E3%81%86%E6%B6%B2%20%E3%81%8C%E3%82%8F%E3%81%8B%E3%82%8B" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/nobiru-rika-kagaku/">の<wbr>びーる<wbr>理科 化学 空気と<wbr>水・燃焼・水溶液・気体</a></h3>
@@ -121,7 +125,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（KADOKAWA、<wbr>角川まんが<wbr>学習シリーズ、<wbr>2025年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>ろう<wbr>そくに<wbr>コップを<wbr>かぶせると、<wbr>火が<wbr>消えるのは<wbr>なぜ？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%AE%E3%81%B3%E3%83%BC%E3%82%8B%E7%90%86%E7%A7%91%20%E5%8C%96%E5%AD%A6%20%E7%A9%BA%E6%B0%97%E3%81%A8%E6%B0%B4%E3%83%BB%E7%87%83%E7%84%BC%E3%83%BB%E6%B0%B4%E6%BA%B6%E6%B6%B2%E3%83%BB%E6%B0%97%E4%BD%93&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%81%AE%E3%81%B3%E3%83%BC%E3%82%8B%E7%90%86%E7%A7%91%20%E5%8C%96%E5%AD%A6%20%E7%A9%BA%E6%B0%97%E3%81%A8%E6%B0%B4%E3%83%BB%E7%87%83%E7%84%BC%E3%83%BB%E6%B0%B4%E6%BA%B6%E6%B6%B2%E3%83%BB%E6%B0%97%E4%BD%93" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%AE%E3%81%B3%E3%83%BC%E3%82%8B%E7%90%86%E7%A7%91%20%E5%8C%96%E5%AD%A6%20%E7%A9%BA%E6%B0%97%E3%81%A8%E6%B0%B4%E3%83%BB%E7%87%83%E7%84%BC%E3%83%BB%E6%B0%B4%E6%BA%B6%E6%B6%B2%E3%83%BB%E6%B0%97%E4%BD%93&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%81%AE%E3%81%B3%E3%83%BC%E3%82%8B%E7%90%86%E7%A7%91%20%E5%8C%96%E5%AD%A6%20%E7%A9%BA%E6%B0%97%E3%81%A8%E6%B0%B4%E3%83%BB%E7%87%83%E7%84%BC%E3%83%BB%E6%B0%B4%E6%BA%B6%E6%B6%B2%E3%83%BB%E6%B0%97%E4%BD%93" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/gokusamu-no-sabaibaru/">極寒の<wbr>サバイバル</a></h3>
@@ -129,7 +133,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（朝日新聞出版、<wbr>科学漫画サバイバル、<wbr>2012年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>とても<wbr>寒い所で、<wbr>体温を<wbr>守るには<wbr>どうする？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%A5%B5%E5%AF%92%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E6%A5%B5%E5%AF%92%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%A5%B5%E5%AF%92%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%A5%B5%E5%AF%92%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/doraemon-rika-jiyuukenkyuu/">ドラえもんの<wbr>理科おもしろ<wbr>攻略 自由研究アイディア集</a></h3>
@@ -137,7 +141,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（小学館、<wbr>ドラえもんの<wbr>学習シリーズ、<wbr>2014年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>自由研究で<wbr>調べるなら、<wbr>どんな<wbr>「なぜ？」を<wbr>選ぶ？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%90%86%E7%A7%91%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E8%87%AA%E7%94%B1%E7%A0%94%E7%A9%B6%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A3%E3%82%A2%E9%9B%86&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%90%86%E7%A7%91%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E8%87%AA%E7%94%B1%E7%A0%94%E7%A9%B6%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A3%E3%82%A2%E9%9B%86" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%90%86%E7%A7%91%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E8%87%AA%E7%94%B1%E7%A0%94%E7%A9%B6%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A3%E3%82%A2%E9%9B%86&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%90%86%E7%A7%91%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E8%87%AA%E7%94%B1%E7%A0%94%E7%A9%B6%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A3%E3%82%A2%E9%9B%86" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/ooyuki-no-sabaibaru/">大雪の<wbr>サバイバル</a></h3>
@@ -145,7 +149,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">朝日新聞出版 かがくる<wbr>BOOK 科学漫画サバイバルシリーズ 82</p>
 <p class="q"><span class="lb">話してみよう</span>雪が<wbr>たくさん<wbr>ふるのは、<wbr>どんな<wbr>気温と<wbr>雲の<wbr>とき？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%A7%E9%9B%AA%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%A4%A7%E9%9B%AA%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%A4%A7%E9%9B%AA%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%A4%A7%E9%9B%AA%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">5作品</span></h2>
@@ -157,7 +161,7 @@ footer a { display: inline-block; }
 <p class="meta">ディズニー、<wbr>2013年<wbr>（日本2014年）</p>
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="q"><span class="lb">話してみよう</span>雪だるまの<wbr>オラフは、<wbr>夏の<wbr>暑さの<wbr>中では<wbr>どうなる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%8A%E3%81%A8%E9%9B%AA%E3%81%AE%E5%A5%B3%E7%8E%8B%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%8A%E3%81%A8%E9%9B%AA%E3%81%AE%E5%A5%B3%E7%8E%8B%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/mai-eremento/">マイ・エレメント</a></h3>
@@ -167,7 +171,7 @@ footer a { display: inline-block; }
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="warn"><span class="lb">注意</span>主に<wbr>Disney+配信</p>
 <p class="q"><span class="lb">話してみよう</span>火と<wbr>水が<wbr>出会うと<wbr>何が<wbr>起きる？<wbr>それは<wbr>なぜ？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%83%BB%E3%82%A8%E3%83%AC%E3%83%A1%E3%83%B3%E3%83%88%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%83%BB%E3%82%A8%E3%83%AC%E3%83%A1%E3%83%B3%E3%83%88%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/eiga-dora-emon-nobi-ta-no-nankyoku-kachi/">映画ドラえもん の<wbr>び太の<wbr>南極カチコチ大冒険</a></h3>
@@ -176,7 +180,7 @@ footer a { display: inline-block; }
 <p class="meta">2017年公開、<wbr>東宝</p>
 <p><span class="lb">年齢区分</span>映倫G</p>
 <p class="q"><span class="lb">話してみよう</span>南極の<wbr>氷は、<wbr>どうやって<wbr>できて<wbr>どれくらい<wbr>古い？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%20%E5%8D%97%E6%A5%B5%E3%82%AB%E3%83%81%E3%82%B3%E3%83%81%E5%A4%A7%E5%86%92%E9%99%BA%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%20%E5%8D%97%E6%A5%B5%E3%82%AB%E3%83%81%E3%82%B3%E3%83%81%E5%A4%A7%E5%86%92%E9%99%BA%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/majikku-sukuuru-basu/">マジック・スクール・バス<wbr>（アニメ）</a></h3>
@@ -184,7 +188,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>レンタル・購入</p>
 <p class="meta">米PBS 1994年〜。<wbr>新シリーズ<wbr>（The Magic School Bus Rides Again）は<wbr>Netflix</p>
 <p class="q"><span class="lb">話してみよう</span>バスに<wbr>乗って<wbr>小さくなったら、<wbr>どこを<wbr>探検してみたい？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B9%E3%82%AF%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%90%E3%82%B9%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B9%E3%82%AF%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%90%E3%82%B9%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/kumoritokidoki-miitobooru/">くもりときどきミートボール</a></h3>
@@ -192,7 +196,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>レンタル・購入</p>
 <p class="meta">ソニー・ピクチャーズ アニメーション、<wbr>2009年<wbr>（日本2009年）</p>
 <p class="q"><span class="lb">話してみよう</span>本物の<wbr>雨や<wbr>雪は、<wbr>空の<wbr>上で<wbr>何から<wbr>できている？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%8F%E3%82%82%E3%82%8A%E3%81%A8%E3%81%8D%E3%81%A9%E3%81%8D%E3%83%9F%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%8F%E3%82%82%E3%82%8A%E3%81%A8%E3%81%8D%E3%81%A9%E3%81%8D%E3%83%9F%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-book"><h2>本・小説<span class="n">5作品</span></h2>
@@ -203,7 +207,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">講談社<wbr>（講談社文庫・青い<wbr>鳥文庫）、<wbr>トーベ・ヤンソン作</p>
 <p class="q"><span class="lb">話してみよう</span>冬の<wbr>生き物は、<wbr>寒さを<wbr>どうやってしの<wbr>いでいた？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%A0%E3%83%BC%E3%83%9F%E3%83%B3%E8%B0%B7%E3%81%AE%E5%86%AC%20%E8%AC%9B%E8%AB%87%E7%A4%BE&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%83%A0%E3%83%BC%E3%83%9F%E3%83%B3%E8%B0%B7%E3%81%AE%E5%86%AC%20%E8%AC%9B%E8%AB%87%E7%A4%BE" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%A0%E3%83%BC%E3%83%9F%E3%83%B3%E8%B0%B7%E3%81%AE%E5%86%AC%20%E8%AC%9B%E8%AB%87%E7%A4%BE&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%83%A0%E3%83%BC%E3%83%9F%E3%83%B3%E8%B0%B7%E3%81%AE%E5%86%AC%20%E8%AC%9B%E8%AB%87%E7%A4%BE" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-book">
 <h3><a href="/work/kagaku-no-arubamu-mizu-meguru-mizu-nohim/">科学の<wbr>アルバム 水 めぐる<wbr>水の<wbr>ひみつ</a></h3>
@@ -211,7 +215,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">あかね書房 科学の<wbr>アルバム<wbr>（新装版2005年）</p>
 <p class="q"><span class="lb">話してみよう</span>山に<wbr>ふった<wbr>雨は、<wbr>どんな<wbr>道すじで<wbr>海まで<wbr>行く？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%A7%91%E5%AD%A6%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%20%E6%B0%B4%20%E3%82%81%E3%81%90%E3%82%8B%E6%B0%B4%E3%81%AE%E3%81%B2%E3%81%BF%E3%81%A4&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E7%A7%91%E5%AD%A6%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%20%E6%B0%B4%20%E3%82%81%E3%81%90%E3%82%8B%E6%B0%B4%E3%81%AE%E3%81%B2%E3%81%BF%E3%81%A4" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E7%A7%91%E5%AD%A6%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%20%E6%B0%B4%20%E3%82%81%E3%81%90%E3%82%8B%E6%B0%B4%E3%81%AE%E3%81%B2%E3%81%BF%E3%81%A4&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E7%A7%91%E5%AD%A6%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%20%E6%B0%B4%20%E3%82%81%E3%81%90%E3%82%8B%E6%B0%B4%E3%81%AE%E3%81%B2%E3%81%BF%E3%81%A4" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-book">
 <h3><a href="/work/yuki-nohitohira/">雪の<wbr>ひとひら</a></h3>
@@ -219,7 +223,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">新潮文庫、<wbr>ポール・ギャリコ<wbr>（矢川澄子 訳）。<wbr>雪の<wbr>一粒が<wbr>川から<wbr>海へめぐる<wbr>一生の<wbr>物語</p>
 <p class="q"><span class="lb">話してみよう</span>空から<wbr>降った<wbr>雪は、<wbr>その<wbr>あと<wbr>どこへ<wbr>旅を<wbr>するの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%9B%AA%E3%81%AE%E3%81%B2%E3%81%A8%E3%81%B2%E3%82%89%20%E3%82%AE%E3%83%A3%E3%83%AA%E3%82%B3&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E9%9B%AA%E3%81%AE%E3%81%B2%E3%81%A8%E3%81%B2%E3%82%89%20%E3%82%AE%E3%83%A3%E3%83%AA%E3%82%B3" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E9%9B%AA%E3%81%AE%E3%81%B2%E3%81%A8%E3%81%B2%E3%82%89%20%E3%82%AE%E3%83%A3%E3%83%AA%E3%82%B3&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E9%9B%AA%E3%81%AE%E3%81%B2%E3%81%A8%E3%81%B2%E3%82%89%20%E3%82%AE%E3%83%A3%E3%83%AA%E3%82%B3" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-book">
 <h3><a href="/work/kagaku-to-kagakusha-nohanashi-terada-tor/">科学と<wbr>科学者のは<wbr>なし 寺田寅彦エッセイ集</a></h3>
@@ -227,7 +231,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">岩波少年文庫、<wbr>寺田寅彦著、<wbr>池内了編</p>
 <p class="q"><span class="lb">話してみよう</span>茶わんの<wbr>湯気から、<wbr>何が<wbr>わかるだろう？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%A7%91%E5%AD%A6%E3%81%A8%E7%A7%91%E5%AD%A6%E8%80%85%E3%81%AE%E3%81%AF%E3%81%AA%E3%81%97%20%E5%AF%BA%E7%94%B0%E5%AF%85%E5%BD%A6&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E7%A7%91%E5%AD%A6%E3%81%A8%E7%A7%91%E5%AD%A6%E8%80%85%E3%81%AE%E3%81%AF%E3%81%AA%E3%81%97%20%E5%AF%BA%E7%94%B0%E5%AF%85%E5%BD%A6" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E7%A7%91%E5%AD%A6%E3%81%A8%E7%A7%91%E5%AD%A6%E8%80%85%E3%81%AE%E3%81%AF%E3%81%AA%E3%81%97%20%E5%AF%BA%E7%94%B0%E5%AF%85%E5%BD%A6&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E7%A7%91%E5%AD%A6%E3%81%A8%E7%A7%91%E5%AD%A6%E8%80%85%E3%81%AE%E3%81%AF%E3%81%AA%E3%81%97%20%E5%AF%BA%E7%94%B0%E5%AF%85%E5%BD%A6" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-book">
 <h3><a href="/work/yuki-ha-ten-karano-tegami-nakatani-ukich/">雪は<wbr>天からの<wbr>手紙 中谷宇吉郎エッセイ集</a></h3>
@@ -235,7 +239,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">岩波少年文庫、<wbr>中谷宇吉郎、<wbr>2002年</p>
 <p class="q"><span class="lb">話してみよう</span>雪の<wbr>結晶の<wbr>形は、<wbr>空の<wbr>上の<wbr>何で<wbr>決まるのかな？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%9B%AA%E3%81%AF%E5%A4%A9%E3%81%8B%E3%82%89%E3%81%AE%E6%89%8B%E7%B4%99%20%E5%B2%A9%E6%B3%A2%E5%B0%91%E5%B9%B4%E6%96%87%E5%BA%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E9%9B%AA%E3%81%AF%E5%A4%A9%E3%81%8B%E3%82%89%E3%81%AE%E6%89%8B%E7%B4%99%20%E5%B2%A9%E6%B3%A2%E5%B0%91%E5%B9%B4%E6%96%87%E5%BA%AB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E9%9B%AA%E3%81%AF%E5%A4%A9%E3%81%8B%E3%82%89%E3%81%AE%E6%89%8B%E7%B4%99%20%E5%B2%A9%E6%B3%A2%E5%B0%91%E5%B9%B4%E6%96%87%E5%BA%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E9%9B%AA%E3%81%AF%E5%A4%A9%E3%81%8B%E3%82%89%E3%81%AE%E6%89%8B%E7%B4%99%20%E5%B2%A9%E6%B3%A2%E5%B0%91%E5%B9%B4%E6%96%87%E5%BA%AB" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-game"><h2>ゲーム<span class="n">1作品</span></h2>
@@ -248,7 +252,7 @@ footer a { display: inline-block; }
 <p><span class="lb">年齢区分</span>CERO B</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span>CERO B<wbr>（12才以上）。<wbr>剣で<wbr>魔物と<wbr>戦う</p>
 <p class="q"><span class="lb">話してみよう</span>マグネキャッチで<wbr>動かせたのは<wbr>何で<wbr>できた<wbr>物？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%20%E3%83%96%E3%83%AC%E3%82%B9%20%E3%82%AA%E3%83%96%20%E3%82%B6%20%E3%83%AF%E3%82%A4%E3%83%AB%E3%83%89%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC%20%E3%83%96%E3%83%AC%E3%82%B9%20%E3%82%AA%E3%83%96%20%E3%82%B6%20%E3%83%AF%E3%82%A4%E3%83%AB%E3%83%89%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section><section class="rel"><h2>小3・4 理科のほかの単元</h2><ul class="chips"><li><a href="/unit/r3-mushi/">小3・4 理科「こん虫の体と育ち方」</a></li><li><a href="/unit/r3-shokubutsu/">小3・4 理科「植物の育ち方」</a></li><li><a href="/unit/r3-kage/">小3・4 理科「かげと太陽」</a></li><li><a href="/unit/r3-hikari/">小3・4 理科「光の性質」</a></li><li><a href="/unit/r3-oto/">小3・4 理科「音の性質」</a></li><li><a href="/unit/r3-jishaku/">小3・4 理科「じしゃくの性質」</a></li><li><a href="/unit/r3-denki/">小3・4 理科「電気の通り道」</a></li><li><a href="/unit/r4-kisetsu/">小3・4 理科「季節と生き物」</a></li><li><a href="/unit/r4-hone/">小3・4 理科「人の体のつくりと運動」</a></li><li><a href="/unit/r4-tsuki/">小3・4 理科「月と星」</a></li><li><a href="/unit/r4-tenki/">小3・4 理科「天気と気温」</a></li><li><a href="/unit/r4-denryu/">小3・4 理科「電流のはたらき（かん電池・モーター）」</a></li><li><a href="/unit/r4-kuki/">小3・4 理科「空気と水の性質・もののあたたまり方」</a></li><li><a href="/unit/r4-amamizu/">小3・4 理科「雨水のゆくえと地面のようす」</a></li></ul></section><section class="rel"><h2>この単元の作品があるテーマ</h2><ul class="chips"><li><a href="/theme/fushigi/">ふしぎを見つける</a></li><li><a href="/theme/shizen-kankyo/">地球の自然と環境</a></li><li><a href="/theme/tenki-bosai/">天気と地震と防災</a></li><li><a href="/theme/kagaku/">ものの性質と化学</a></li></ul></section>
 </main>

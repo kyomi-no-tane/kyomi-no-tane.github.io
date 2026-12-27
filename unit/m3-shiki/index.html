@@ -68,8 +68,12 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; border: 0; background: none; pa
 .warn { color: var(--warn); }
 .wt { display: inline-block; margin: 0 6px 4px 0; padding: 0 8px; border: 1px solid var(--warn); border-radius: 12px; font-size: 13px; line-height: 1.7; font-weight: 700; }
 .q { background: var(--soft); border-radius: 4px; padding: 4px 8px; }
-.amz { font-size: .875rem; }
-.amz + .amz { margin-inline-start: 1.2em; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; font-size: .875rem; }
+.go a { display: inline-flex; align-items: center; min-block-size: 44px; line-height: 1.4; }
+.go .ab { padding: 6px 11px; border: 2px solid var(--leaf); border-radius: 999px; background: var(--card); font-weight: 700; text-decoration: none; }
+.go .ab:hover { background: var(--tint); }
+.go .ab small { font-size: 1em; font-weight: 400; }
+.adline { font-size: .875rem; color: var(--sub); margin-block: 0 12px; max-inline-size: 42em; word-break: keep-all; overflow-wrap: anywhere; }
 .more { margin-block-start: 10px; font-weight: 700; }
 .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .chips a { display: inline-block; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; color: var(--ink); min-block-size: 44px; line-height: 30px; }
@@ -90,14 +94,14 @@ footer a { display: inline-block; }
 <p class="by"><span>更新日：<time datetime="2026-12-27">2026年12月27日</time></span><span><a href="/policy/">作品の選び方と確かめ方</a></span></p>
 <p class="lead">小学3・4年生の算数で習う「□を使った式・文章題」に興味を持つ入口になりそうな作品です。<a href="/?unit=m3-shiki">トップページで種類や見られる所を絞り込む</a></p><nav class="toc" aria-label="種類へ飛ぶ"><ul class="chips"><li><a href="#g-manga">漫画<span class="n">10</span></a></li><li><a href="#g-film">アニメ・映画・ドラマ<span class="n">3</span></a></li><li><a href="#g-book">本・小説<span class="n">7</span></a></li><li><a href="#g-game">ゲーム<span class="n">4</span></a></li><li><a href="#g-tv">番組・動画<span class="n">1</span></a></li></ul></nav>
 <section class="kg" id="g-manga"><h2>漫画<span class="n">10作品</span></h2>
-<ul class="works">
+<p class="adline">Amazonへの<wbr>リンクは<wbr>広告です。<wbr>買い物が<wbr>あると、<wbr>売上の<wbr>一部が<wbr>この<wbr>サイトの<wbr>運営費に<wbr>なります。<wbr>作品の<wbr>選び方や<wbr>年齢の<wbr>目安には<wbr>関係しません。</p><ul class="works">
 <li class="w k-manga">
 <h3><a href="/work/doraemon-shougi/">ドラえもんの<wbr>小学校の<wbr>勉強おもしろ<wbr>攻略 はじめての<wbr>将棋</a></h3>
 <p class="meta"><span class="kd">学習漫画</span> <span>おすすめ：小1から一人で</span></p>
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（小学館、<wbr>ドラえもんの<wbr>学習シリーズ、<wbr>2020年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>3手先まで<wbr>考えると、<wbr>相手は<wbr>どう<wbr>動きそう？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E5%B0%8F%E5%AD%A6%E6%A0%A1%E3%81%AE%E5%8B%89%E5%BC%B7%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E5%B0%86%E6%A3%8B&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E5%B0%8F%E5%AD%A6%E6%A0%A1%E3%81%AE%E5%8B%89%E5%BC%B7%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E5%B0%86%E6%A3%8B" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E5%B0%8F%E5%AD%A6%E6%A0%A1%E3%81%AE%E5%8B%89%E5%BC%B7%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E5%B0%86%E6%A3%8B&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E5%B0%8F%E5%AD%A6%E6%A0%A1%E3%81%AE%E5%8B%89%E5%BC%B7%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E5%B0%86%E6%A3%8B" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/sansuu-atama-wotsukuruhimitsu/">算数頭を<wbr>つくる<wbr>ひみつ</a></h3>
@@ -105,7 +109,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">学研まんが<wbr> 新ひみつシリーズ<wbr>（2007年、<wbr>多湖輝 監修）</p>
 <p class="q"><span class="lb">話してみよう</span>文章題を<wbr>図に<wbr>すると、<wbr>なぜ<wbr>解きやすくなるの？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%AE%97%E6%95%B0%E9%A0%AD%E3%82%92%E3%81%A4%E3%81%8F%E3%82%8B%E3%81%B2%E3%81%BF%E3%81%A4%20%E5%AD%A6%E7%A0%94&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E7%AE%97%E6%95%B0%E9%A0%AD%E3%82%92%E3%81%A4%E3%81%8F%E3%82%8B%E3%81%B2%E3%81%BF%E3%81%A4%20%E5%AD%A6%E7%A0%94" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E7%AE%97%E6%95%B0%E9%A0%AD%E3%82%92%E3%81%A4%E3%81%8F%E3%82%8B%E3%81%B2%E3%81%BF%E3%81%A4%20%E5%AD%A6%E7%A0%94&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E7%AE%97%E6%95%B0%E9%A0%AD%E3%82%92%E3%81%A4%E3%81%8F%E3%82%8B%E3%81%B2%E3%81%BF%E3%81%A4%20%E5%AD%A6%E7%A0%94" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/doraemon-bunshoudai/">ドラえもんの<wbr>算数おもしろ<wbr>攻略 文章題が<wbr>わかる</a></h3>
@@ -113,7 +117,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（小学館、<wbr>ドラえもんの<wbr>学習シリーズ。<wbr>1991年、<wbr>新版2002年。<wbr>『続・文章題が<wbr>わかる』も<wbr>ある）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>この<wbr>問題を<wbr>絵や<wbr>図に<wbr>すると、<wbr>どうなる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%AE%97%E6%95%B0%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E6%96%87%E7%AB%A0%E9%A1%8C%E3%81%8C%E3%82%8F%E3%81%8B%E3%82%8B&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%AE%97%E6%95%B0%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E6%96%87%E7%AB%A0%E9%A1%8C%E3%81%8C%E3%82%8F%E3%81%8B%E3%82%8B" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%AE%97%E6%95%B0%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E6%96%87%E7%AB%A0%E9%A1%8C%E3%81%8C%E3%82%8F%E3%81%8B%E3%82%8B&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%AE%97%E6%95%B0%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E6%96%87%E7%AB%A0%E9%A1%8C%E3%81%8C%E3%82%8F%E3%81%8B%E3%82%8B" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/doraemon-sansuu-puzzle/">ドラえもんの<wbr>算数おもしろ<wbr>攻略 算数パズルで<wbr>遊ぼう</a></h3>
@@ -121,7 +125,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（小学館、<wbr>ドラえもんの<wbr>学習シリーズ、<wbr>2014年）、<wbr>図書館</p>
 <p class="q"><span class="lb">話してみよう</span>自分でも<wbr>パズルの<wbr>問題を<wbr>作れる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%AE%97%E6%95%B0%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E7%AE%97%E6%95%B0%E3%83%91%E3%82%BA%E3%83%AB%E3%81%A7%E9%81%8A%E3%81%BC%E3%81%86&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%AE%97%E6%95%B0%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E7%AE%97%E6%95%B0%E3%83%91%E3%82%BA%E3%83%AB%E3%81%A7%E9%81%8A%E3%81%BC%E3%81%86" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%AE%97%E6%95%B0%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E7%AE%97%E6%95%B0%E3%83%91%E3%82%BA%E3%83%AB%E3%81%A7%E9%81%8A%E3%81%BC%E3%81%86&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E7%AE%97%E6%95%B0%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E6%94%BB%E7%95%A5%20%E7%AE%97%E6%95%B0%E3%83%91%E3%82%BA%E3%83%AB%E3%81%A7%E9%81%8A%E3%81%BC%E3%81%86" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/meitantei-konan/">名探偵コナン<wbr>（漫画）</a></h3>
@@ -130,7 +134,7 @@ footer a { display: inline-block; }
 <p class="meta">本<wbr>（小学館、<wbr>週刊少年サンデー）</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">死・別れ</span><span class="wt">暴力・戦い</span>殺人事件が<wbr>中心</p>
 <p class="q"><span class="lb">話してみよう</span>コナンが<wbr>気づいた<wbr>手が<wbr>かりは<wbr>何だった？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/hikaru-no-go/">ヒカルの<wbr>碁</a></h3>
@@ -138,7 +142,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">本<wbr>（集英社、<wbr>週刊少年ジャンプ、<wbr>全23巻）</p>
 <p class="q"><span class="lb">話してみよう</span>相手の<wbr>次の<wbr>手を、<wbr>何手先まで<wbr>考えられる？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%92%E3%82%AB%E3%83%AB%E3%81%AE%E7%A2%81&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%83%92%E3%82%AB%E3%83%AB%E3%81%AE%E7%A2%81" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%92%E3%82%AB%E3%83%AB%E3%81%AE%E7%A2%81&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%83%92%E3%82%AB%E3%83%AB%E3%81%AE%E7%A2%81" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/usotsuki-gokuoo-kun/">ウソツキ!ゴクオーくん</a></h3>
@@ -146,7 +150,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">小学館<wbr>「月刊コロコロコミック」、<wbr>吉もと<wbr>誠</p>
 <p class="q"><span class="lb">話してみよう</span>う<wbr>そを<wbr>見ぬくには、<wbr>話の<wbr>どこが<wbr>合わないかを<wbr>探せばいい？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%BD%E3%83%84%E3%82%AD%21%E3%82%B4%E3%82%AF%E3%82%AA%E3%83%BC%E3%81%8F%E3%82%93%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%82%A6%E3%82%BD%E3%83%84%E3%82%AD%21%E3%82%B4%E3%82%AF%E3%82%AA%E3%83%BC%E3%81%8F%E3%82%93%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%BD%E3%83%84%E3%82%AD%21%E3%82%B4%E3%82%AF%E3%82%AA%E3%83%BC%E3%81%8F%E3%82%93%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%A6%E3%82%BD%E3%83%84%E3%82%AD%21%E3%82%B4%E3%82%AF%E3%82%AA%E3%83%BC%E3%81%8F%E3%82%93%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/kaitou-jookaa/">怪盗ジョーカー<wbr>（漫画）</a></h3>
@@ -154,7 +158,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">小学館<wbr>「月刊コロコロコミック」、<wbr>たかは<wbr>しひでやす</p>
 <p class="q"><span class="lb">話してみよう</span>マジックの<wbr>トリックは、<wbr>どんな<wbr>思いこみを<wbr>使っている？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%80%AA%E7%9B%97%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%AB%E3%83%BC%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E6%80%AA%E7%9B%97%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%AB%E3%83%BC%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%80%AA%E7%9B%97%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%AB%E3%83%BC%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%80%AA%E7%9B%97%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%AB%E3%83%BC%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/deyueru-masutaazu/">デュエル・マスターズ</a></h3>
@@ -162,7 +166,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">小学館<wbr>「月刊コロコロコミック」、<wbr>松本しげの<wbr>ぶ</p>
 <p class="q"><span class="lb">話してみよう</span>デッキの<wbr>カードの<wbr>数と<wbr>引きやすさには、<wbr>どんな<wbr>関係が<wbr>ある？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%87%E3%83%A5%E3%82%A8%E3%83%AB%E3%83%BB%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%83%87%E3%83%A5%E3%82%A8%E3%83%AB%E3%83%BB%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%87%E3%83%A5%E3%82%A8%E3%83%AB%E3%83%BB%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%83%87%E3%83%A5%E3%82%A8%E3%83%AB%E3%83%BB%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-manga">
 <h3><a href="/work/wasan-ni-koishi-ta-shoujo/">和算に<wbr>恋した<wbr>少女</a></h3>
@@ -170,7 +174,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">漫画<wbr>（江戸の<wbr>和算ミステリー、<wbr>2巻以上・電子版あり）</p>
 <p class="q"><span class="lb">話してみよう</span>江戸の<wbr>人は<wbr>どんな<wbr>問題を<wbr>算数で<wbr>解いていた？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%92%8C%E7%AE%97%E3%81%AB%E6%81%8B%E3%81%97%E3%81%9F%E5%B0%91%E5%A5%B3%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%92%8C%E7%AE%97%E3%81%AB%E6%81%8B%E3%81%97%E3%81%9F%E5%B0%91%E5%A5%B3%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%92%8C%E7%AE%97%E3%81%AB%E6%81%8B%E3%81%97%E3%81%9F%E5%B0%91%E5%A5%B3%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%92%8C%E7%AE%97%E3%81%AB%E6%81%8B%E3%81%97%E3%81%9F%E5%B0%91%E5%A5%B3%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">3作品</span></h2>
@@ -181,7 +185,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>Amazonプライムで<wbr>見放題</p>
 <p class="meta">アニメは<wbr>Amazonプライム。<wbr>本は<wbr>ポプラ社</p>
 <p class="q"><span class="lb">話してみよう</span>犯人が<wbr>わかった<wbr>手が<wbr>かりは？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%8A%E3%81%97%E3%82%8A%E3%81%9F%E3%82%93%E3%81%A6%E3%81%84&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%8A%E3%81%97%E3%82%8A%E3%81%9F%E3%82%93%E3%81%A6%E3%81%84&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/meitantei-konan/">名探偵コナン<wbr>（アニメ）</a></h3>
@@ -190,7 +194,7 @@ footer a { display: inline-block; }
 <p class="meta">テレビアニメ<wbr>（1996年、<wbr>読売テレビ・日本テレビ系列ほか）</p>
 <p class="warn"><span class="lb">注意</span><span class="wt">死・別れ</span><span class="wt">暴力・戦い</span>殺人事件が<wbr>中心</p>
 <p class="q"><span class="lb">話してみよう</span>コナンが<wbr>気づいた<wbr>手が<wbr>かりは<wbr>何だった？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-film">
 <h3><a href="/work/kaitou-jookaa/">怪盗ジョーカー<wbr>（アニメ）</a></h3>
@@ -198,7 +202,7 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>レンタル・購入</p>
 <p class="meta">テレビアニメ<wbr>（2014年、<wbr>TOKYO MX、<wbr>キッズステーションほか）</p>
 <p class="q"><span class="lb">話してみよう</span>マジックの<wbr>トリックは、<wbr>どんな<wbr>思いこみを<wbr>使っている？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%80%AA%E7%9B%97%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%AB%E3%83%BC%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%80%AA%E7%9B%97%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%AB%E3%83%BC%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-book"><h2>本・小説<span class="n">7作品</span></h2>
@@ -209,7 +213,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">講談社青い<wbr>鳥文庫、<wbr>は<wbr>やみねか<wbr>おる</p>
 <p class="q"><span class="lb">話してみよう</span>夢水さんが<wbr>謎を<wbr>解く<wbr>前に、<wbr>自分なら<wbr>どんな<wbr>答えを<wbr>考えた？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%90%8D%E6%8E%A2%E5%81%B5%E5%A4%A2%E6%B0%B4%E6%B8%85%E5%BF%97%E9%83%8E%E4%BA%8B%E4%BB%B6%E3%83%8E%E3%83%BC%E3%83%88%20%E3%81%AF%E3%82%84%E3%81%BF%E3%81%AD%E3%81%8B%E3%81%8A%E3%82%8B&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%90%8D%E6%8E%A2%E5%81%B5%E5%A4%A2%E6%B0%B4%E6%B8%85%E5%BF%97%E9%83%8E%E4%BA%8B%E4%BB%B6%E3%83%8E%E3%83%BC%E3%83%88%20%E3%81%AF%E3%82%84%E3%81%BF%E3%81%AD%E3%81%8B%E3%81%8A%E3%82%8B" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%90%8D%E6%8E%A2%E5%81%B5%E5%A4%A2%E6%B0%B4%E6%B8%85%E5%BF%97%E9%83%8E%E4%BA%8B%E4%BB%B6%E3%83%8E%E3%83%BC%E3%83%88%20%E3%81%AF%E3%82%84%E3%81%BF%E3%81%AD%E3%81%8B%E3%81%8A%E3%82%8B&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%90%8D%E6%8E%A2%E5%81%B5%E5%A4%A2%E6%B0%B4%E6%B8%85%E5%BF%97%E9%83%8E%E4%BA%8B%E4%BB%B6%E3%83%8E%E3%83%BC%E3%83%88%20%E3%81%AF%E3%82%84%E3%81%BF%E3%81%AD%E3%81%8B%E3%81%8A%E3%82%8B" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-book">
 <h3><a href="/work/angou-kurabu/">暗号クラブ</a></h3>
@@ -217,7 +221,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">メディアファクトリー→KADOKAWA、<wbr>ペニー・ワーナー作、<wbr>番由美子訳</p>
 <p class="q"><span class="lb">話してみよう</span>自分たちだけの<wbr>暗号を<wbr>作るなら、<wbr>どんな<wbr>決まりに<wbr>する？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%9A%97%E5%8F%B7%E3%82%AF%E3%83%A9%E3%83%96%20%E3%83%9A%E3%83%8B%E3%83%BC%E3%83%BB%E3%83%AF%E3%83%BC%E3%83%8A%E3%83%BC&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E6%9A%97%E5%8F%B7%E3%82%AF%E3%83%A9%E3%83%96%20%E3%83%9A%E3%83%8B%E3%83%BC%E3%83%BB%E3%83%AF%E3%83%BC%E3%83%8A%E3%83%BC" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%9A%97%E5%8F%B7%E3%82%AF%E3%83%A9%E3%83%96%20%E3%83%9A%E3%83%8B%E3%83%BC%E3%83%BB%E3%83%AF%E3%83%BC%E3%83%8A%E3%83%BC&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%9A%97%E5%8F%B7%E3%82%AF%E3%83%A9%E3%83%96%20%E3%83%9A%E3%83%8B%E3%83%BC%E3%83%BB%E3%83%AF%E3%83%BC%E3%83%8A%E3%83%BC" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-book">
 <h3><a href="/work/houkago-misuterikurabu/">放課後ミステリクラブ</a></h3>
@@ -225,7 +229,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">ライツ社、<wbr>知念実希人、<wbr>シリーズ</p>
 <p class="q"><span class="lb">話してみよう</span>名探偵に<wbr>なるには、<wbr>何を<wbr>どう<wbr>見ればいいと<wbr>思う？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%94%BE%E8%AA%B2%E5%BE%8C%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%82%AF%E3%83%A9%E3%83%96%20%E7%9F%A5%E5%BF%B5%E5%AE%9F%E5%B8%8C%E4%BA%BA&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E6%94%BE%E8%AA%B2%E5%BE%8C%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%82%AF%E3%83%A9%E3%83%96%20%E7%9F%A5%E5%BF%B5%E5%AE%9F%E5%B8%8C%E4%BA%BA" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%94%BE%E8%AA%B2%E5%BE%8C%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%82%AF%E3%83%A9%E3%83%96%20%E7%9F%A5%E5%BF%B5%E5%AE%9F%E5%B8%8C%E4%BA%BA&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%94%BE%E8%AA%B2%E5%BE%8C%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%82%AF%E3%83%A9%E3%83%96%20%E7%9F%A5%E5%BF%B5%E5%AE%9F%E5%B8%8C%E4%BA%BA" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-book">
 <h3><a href="/work/iq-tantei-muu/">IQ探偵ムー</a></h3>
@@ -233,7 +237,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">深沢美潮作、<wbr>山田J太絵。<wbr>ポプラ社<wbr>（ポプラカラフル文庫）。<wbr>シリーズ</p>
 <p class="q"><span class="lb">話してみよう</span>ムーのように<wbr>筋道を<wbr>立てて<wbr>考えるには、<wbr>何から<wbr>始める？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=IQ%E6%8E%A2%E5%81%B5%E3%83%A0%E3%83%BC%20%E6%B7%B1%E6%B2%A2%E7%BE%8E%E6%BD%AE&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=IQ%E6%8E%A2%E5%81%B5%E3%83%A0%E3%83%BC%20%E6%B7%B1%E6%B2%A2%E7%BE%8E%E6%BD%AE" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=IQ%E6%8E%A2%E5%81%B5%E3%83%A0%E3%83%BC%20%E6%B7%B1%E6%B2%A2%E7%BE%8E%E6%BD%AE&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=IQ%E6%8E%A2%E5%81%B5%E3%83%A0%E3%83%BC%20%E6%B7%B1%E6%B2%A2%E7%BE%8E%E6%BD%AE" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-book">
 <h3><a href="/work/pasuwaadoshiriizu/">パスワードシリーズ</a></h3>
@@ -241,7 +245,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">松原秀行作、<wbr>梶山直美絵。<wbr>講談社青い<wbr>鳥文庫。<wbr>『パスワードは、<wbr>ひ・み・つ』ほか<wbr>多数</p>
 <p class="q"><span class="lb">話してみよう</span>パソコン通信の<wbr>暗号や<wbr>パズル、<wbr>自分なら<wbr>どう<wbr>解く？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%20%E6%9D%BE%E5%8E%9F%E7%A7%80%E8%A1%8C%20%E9%9D%92%E3%81%84%E9%B3%A5%E6%96%87%E5%BA%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%20%E6%9D%BE%E5%8E%9F%E7%A7%80%E8%A1%8C%20%E9%9D%92%E3%81%84%E9%B3%A5%E6%96%87%E5%BA%AB" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%20%E6%9D%BE%E5%8E%9F%E7%A7%80%E8%A1%8C%20%E9%9D%92%E3%81%84%E9%B3%A5%E6%96%87%E5%BA%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%20%E6%9D%BE%E5%8E%9F%E7%A7%80%E8%A1%8C%20%E9%9D%92%E3%81%84%E9%B3%A5%E6%96%87%E5%BA%AB" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-book">
 <h3><a href="/work/sanpou-shoujo/">算法少女</a></h3>
@@ -249,7 +253,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">ちくま学芸文庫<wbr>（遠藤寛子、<wbr>2006年。<wbr>元は<wbr>1973年 岩崎書店）</p>
 <p class="q"><span class="lb">話してみよう</span>江戸時代の<wbr>子どもは、<wbr>どんな<wbr>算数の<wbr>問題を<wbr>解いてた？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%AE%97%E6%B3%95%E5%B0%91%E5%A5%B3%20%E9%81%A0%E8%97%A4%E5%AF%9B%E5%AD%90&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E7%AE%97%E6%B3%95%E5%B0%91%E5%A5%B3%20%E9%81%A0%E8%97%A4%E5%AF%9B%E5%AD%90" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E7%AE%97%E6%B3%95%E5%B0%91%E5%A5%B3%20%E9%81%A0%E8%97%A4%E5%AF%9B%E5%AD%90&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E7%AE%97%E6%B3%95%E5%B0%91%E5%A5%B3%20%E9%81%A0%E8%97%A4%E5%AF%9B%E5%AD%90" rel="noopener">図書館で借りる</a></p>
 </li>
 <li class="w k-book">
 <h3><a href="/work/kokugo-suugaku-rika-yuukai/">国語、<wbr>数学、<wbr>理科、<wbr>誘拐</a></h3>
@@ -257,7 +261,7 @@ footer a { display: inline-block; }
 <p><span class="lb">読める所</span>本屋・図書館</p>
 <p class="meta">青柳碧人作。<wbr>文藝春秋<wbr>（文春文庫）。<wbr>塾が<wbr>舞台の<wbr>誘拐ミステリー</p>
 <p class="q"><span class="lb">話してみよう</span>暗号の<wbr>問題を<wbr>解く<wbr>カギは、<wbr>どの<wbr>教科の<wbr>知識だった？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%9B%BD%E8%AA%9E%E3%80%81%E6%95%B0%E5%AD%A6%E3%80%81%E7%90%86%E7%A7%91%E3%80%81%E8%AA%98%E6%8B%90%20%E9%9D%92%E6%9F%B3%E7%A2%A7%E4%BA%BA&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%9B%BD%E8%AA%9E%E3%80%81%E6%95%B0%E5%AD%A6%E3%80%81%E7%90%86%E7%A7%91%E3%80%81%E8%AA%98%E6%8B%90%20%E9%9D%92%E6%9F%B3%E7%A2%A7%E4%BA%BA" rel="noopener">図書館で借りる</a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%9B%BD%E8%AA%9E%E3%80%81%E6%95%B0%E5%AD%A6%E3%80%81%E7%90%86%E7%A7%91%E3%80%81%E8%AA%98%E6%8B%90%20%E9%9D%92%E6%9F%B3%E7%A2%A7%E4%BA%BA&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%9B%BD%E8%AA%9E%E3%80%81%E6%95%B0%E5%AD%A6%E3%80%81%E7%90%86%E7%A7%91%E3%80%81%E8%AA%98%E6%8B%90%20%E9%9D%92%E6%9F%B3%E7%A2%A7%E4%BA%BA" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-game"><h2>ゲーム<span class="n">4作品</span></h2>
@@ -269,7 +273,7 @@ footer a { display: inline-block; }
 <p class="meta">Switch<wbr>（2020年発売）</p>
 <p><span class="lb">年齢区分</span>CERO A</p>
 <p class="q"><span class="lb">話してみよう</span>勝つ<wbr>ために、<wbr>どんな<wbr>作戦を<wbr>考えた？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%B8%96%E7%95%8C%E3%81%AE%E3%82%A2%E3%82%BD%E3%83%93%E5%A4%A7%E5%85%A851%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E4%B8%96%E7%95%8C%E3%81%AE%E3%82%A2%E3%82%BD%E3%83%93%E5%A4%A7%E5%85%A851%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-game">
 <h3><a href="/work/hakobooi-hakogaaru/">ハコボーイ！<wbr>＆ハコガール！</a></h3>
@@ -278,7 +282,7 @@ footer a { display: inline-block; }
 <p class="meta">Nintendo Switch<wbr>（任天堂・HAL研究所、<wbr>2019年）</p>
 <p><span class="lb">年齢区分</span>CERO A</p>
 <p class="q"><span class="lb">話してみよう</span>箱を<wbr>いくつ、<wbr>どの<wbr>順に<wbr>出せば<wbr>ゴールに<wbr>届く？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%8F%E3%82%B3%E3%83%9C%E3%83%BC%E3%82%A4%EF%BC%81%EF%BC%86%E3%83%8F%E3%82%B3%E3%82%AC%E3%83%BC%E3%83%AB%EF%BC%81%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%8F%E3%82%B3%E3%83%9C%E3%83%BC%E3%82%A4%EF%BC%81%EF%BC%86%E3%83%8F%E3%82%B3%E3%82%AC%E3%83%BC%E3%83%AB%EF%BC%81%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-game">
 <h3><a href="/work/yawarakaatama-juku-isshoni-atamano-sutor/">やわらか<wbr>あたま塾 いっしょに<wbr> あたまの<wbr>ストレッチ</a></h3>
@@ -287,7 +291,7 @@ footer a { display: inline-block; }
 <p class="meta">Nintendo Switch<wbr>（任天堂、<wbr>2022年）</p>
 <p><span class="lb">年齢区分</span>CERO A</p>
 <p class="q"><span class="lb">話してみよう</span>一番むずかしかった<wbr>問題、<wbr>どう<wbr>考えたら<wbr>解けた？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%84%E3%82%8F%E3%82%89%E3%81%8B%E3%81%82%E3%81%9F%E3%81%BE%E5%A1%BE%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%84%E3%82%8F%E3%82%89%E3%81%8B%E3%81%82%E3%81%9F%E3%81%BE%E5%A1%BE%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 <li class="w k-game">
 <h3><a href="/work/mario-no-pikurosu/">マリオの<wbr>ピクロス</a></h3>
@@ -295,7 +299,7 @@ footer a { display: inline-block; }
 <p><span class="lb">遊べる所</span>ゲームボーイなど<wbr>（家の<wbr>Switchでは<wbr>遊べません）</p>
 <p class="meta">1995年、<wbr>ゲームボーイ、<wbr>任天堂</p>
 <p class="q"><span class="lb">話してみよう</span>数字の<wbr>ヒントから、<wbr>確実に<wbr>塗れる<wbr>マスは<wbr>どこ？</p>
-<p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%9E%E3%83%AA%E3%82%AA%E3%81%AE%E3%83%94%E3%82%AF%E3%83%AD%E3%82%B9&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%9E%E3%83%AA%E3%82%AA%E3%81%AE%E3%83%94%E3%82%AF%E3%83%AD%E3%82%B9&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
 <section class="kg" id="g-tv"><h2>番組・動画<span class="n">1作品</span></h2>
