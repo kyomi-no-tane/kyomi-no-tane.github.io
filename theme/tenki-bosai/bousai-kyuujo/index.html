@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "興味のたね", "item": "https://kyomi-no-tane.github.io/"}, {"@type": "ListItem", "position": 2, "name": "テーマ一覧", "item": "https://kyomi-no-tane.github.io/list/"}, {"@type": "ListItem", "position": 3, "name": "天気と地震と防災", "item": "https://kyomi-no-tane.github.io/theme/tenki-bosai/"}, {"@type": "ListItem", "position": 4, "name": "防災・救助", "item": "https://kyomi-no-tane.github.io/theme/tenki-bosai/bousai-kyuujo/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "興味のたね", "item": "https://kyomi-no-tane.github.io/"}, {"@type": "ListItem", "position": 2, "name": "テーマ一覧", "item": "https://kyomi-no-tane.github.io/list/"}, {"@type": "ListItem", "position": 3, "name": "天気と地震と防災", "item": "https://kyomi-no-tane.github.io/theme/tenki-bosai/"}, {"@type": "ListItem", "position": 4, "name": "防災・救助", "item": "https://kyomi-no-tane.github.io/theme/tenki-bosai/bousai-kyuujo/"}]}, {"@type": "CollectionPage", "name": "防災・救助の漫画・アニメ・映画・本など おすすめ22作品", "url": "https://kyomi-no-tane.github.io/theme/tenki-bosai/bousai-kyuujo/", "inLanguage": "ja", "dateModified": "2026-12-27", "isPartOf": {"@type": "WebSite", "name": "興味のたね", "url": "https://kyomi-no-tane.github.io/"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://kyomi-no-tane.github.io/work/kyodaijishin-no-sabaibaru/"}, {"@type": "ListItem", "position": 2, "url": "https://kyomi-no-tane.github.io/work/suigai-no-sabaibaru/"}, {"@type": "ListItem", "position": 3, "url": "https://kyomi-no-tane.github.io/work/yamabi-koto-no-sabaibaru/"}, {"@type": "ListItem", "position": 4, "url": "https://kyomi-no-tane.github.io/work/me-kuno-daigo/"}, {"@type": "ListItem", "position": 5, "url": "https://kyomi-no-tane.github.io/work/gaku-minnano-yama/"}, {"@type": "ListItem", "position": 6, "url": "https://kyomi-no-tane.github.io/work/kasai-no-sabaibaru/"}, {"@type": "ListItem", "position": 7, "url": "https://kyomi-no-tane.github.io/work/kamigami-no-sanrei/"}, {"@type": "ListItem", "position": 8, "url": "https://kyomi-no-tane.github.io/work/dr-dmat/"}, {"@type": "ListItem", "position": 9, "url": "https://kyomi-no-tane.github.io/work/sabaibaru-saitou-takawo/"}, {"@type": "ListItem", "position": 10, "url": "https://kyomi-no-tane.github.io/work/fire-boys-me-kuno-daigo/"}, {"@type": "ListItem", "position": 11, "url": "https://kyomi-no-tane.github.io/work/me-kuno-daigo-kajiba-no-bakayaroo/"}, {"@type": "ListItem", "position": 12, "url": "https://kyomi-no-tane.github.io/work/robokaaporii/"}, {"@type": "ListItem", "position": 13, "url": "https://kyomi-no-tane.github.io/work/kodomo-jishin-sabaibarumanyuaru/"}, {"@type": "ListItem", "position": 14, "url": "https://kyomi-no-tane.github.io/work/inochiwomamoru-zukan-saikyou-no-pinchi-d/"}, {"@type": "ListItem", "position": 15, "url": "https://kyomi-no-tane.github.io/work/kodomoanzen-zukan/"}, {"@type": "ListItem", "position": 16, "url": "https://kyomi-no-tane.github.io/work/himitsunotokkun-oshigotonoohanashi-shoub/"}, {"@type": "ListItem", "position": 17, "url": "https://kyomi-no-tane.github.io/work/toukyoudai-kouzui/"}, {"@type": "ListItem", "position": 18, "url": "https://kyomi-no-tane.github.io/work/tensai-to-kokubou/"}, {"@type": "ListItem", "position": 19, "url": "https://kyomi-no-tane.github.io/work/zettaizetsumei-toshi/"}, {"@type": "ListItem", "position": 20, "url": "https://kyomi-no-tane.github.io/work/nhk-for-school-kimi-mo-bousai-sabaibaa/"}]}}]}</script>
 <style>
 :root { color-scheme: light; --paper: #fff; --card: #fff; --tint: #f5f3ee; --soft: #fdf1e0; --ink: #333; --sub: #5f5f5f; --line: #e4e1da; --leaf: #1f6b4a; --accent: #e8892b; --warn: #9a2a1e;
   --display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
@@ -34,6 +34,21 @@ a { color: var(--leaf); text-underline-offset: 3px; }
 .wrap { max-inline-size: 1080px; margin-inline: auto; padding-inline: 16px; }
 .top { border-block-end: 1px solid var(--line); padding-block: 12px; }
 .logo { font-family: var(--display); font-weight: 700; font-size: 1.25rem; color: var(--ink); text-decoration: none; }
+.gnav ul, .sw ul { list-style: none; margin: 0; padding: 0; display: flex; }
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; column-gap: 28px; }
+.gnav { min-inline-size: 0; max-inline-size: 100%; overflow-x: auto; scrollbar-width: none; }
+.gnav ul { column-gap: 14px; }
+@media (min-width: 640px) { .gnav ul { column-gap: 20px; } }
+.gnav a { display: block; padding-block: 10px; white-space: nowrap; font-size: .9375rem; line-height: 24px; color: var(--ink); text-decoration: none; }
+.gnav a:hover { color: var(--leaf); }
+.gnav [aria-current] { color: var(--leaf); font-weight: 700; box-shadow: inset 0 -3px var(--accent); }
+.by { display: flex; flex-wrap: wrap; column-gap: 18px; font-size: .875rem; color: var(--sub); margin-block-end: 10px; }
+.sw { margin-block-end: 12px; }
+.sw ul { flex-wrap: wrap; column-gap: 4px; margin-inline-start: -2px; }
+.sw a { display: block; padding: 10px; font-size: .9375rem; line-height: 24px; white-space: nowrap; text-decoration: none; border-radius: 6px; }
+.sw a:hover { background: var(--tint); }
+.sw [aria-current] { background: var(--leaf); color: #fff; font-weight: 700; }
+.toc { margin-block: 14px 0; }
 .crumb { font-size: .875rem; color: var(--sub); margin-block: 16px 8px; }
 h1 { font-size: 1.6rem; margin-block: 4px 12px; }
 .lead { margin-block-end: 12px; max-inline-size: 42em; }
@@ -68,11 +83,13 @@ footer a { display: inline-block; }
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="logo" href="/">興味のたね</a></div></header>
+<header class="top"><div class="wrap"><a class="logo" href="/">興味のたね</a><nav class="gnav" aria-label="おもなページ"><ul><li><a href="/grade/e12/">小1・2</a></li><li><a href="/grade/e34/">小3・4</a></li><li><a href="/grade/e56/">小5・6</a></li><li><a href="/grade/jh/">中学</a></li><li><a href="/grade/hs/">高校</a></li><li><a href="/list/">テーマ</a></li><li><a href="/nansai/">何歳から？</a></li></ul></nav></div></header>
 <main class="wrap">
 <nav class="crumb"><a href="/">トップ</a> › <a href="/list/">テーマ一覧</a> › <a href="/theme/tenki-bosai/">天気と地震と防災</a> › <span>防災・救助</span></nav>
 <h1>防災・救助の<wbr>漫画・アニメ・映画・本など<wbr> おすすめ22作品</h1>
-<p class="lead">「天気と地震と防災」のテーマのうち、「防災・救助」につながる作品です。小学生から楽しめる作品を先に並べました。</p><section class="kg"><h2>漫画<span class="n">9作品</span></h2>
+<p class="by"><span>更新日：<time datetime="2026-12-27">2026年12月27日</time></span><span><a href="/policy/">作品の選び方と確かめ方</a></span></p>
+<p class="lead">「天気と地震と防災」のテーマのうち、「防災・救助」につながる作品です。小学生から楽しめる作品を先に並べました。</p><nav class="toc" aria-label="種類へ飛ぶ"><ul class="chips"><li><a href="#g-manga">漫画<span class="n">9</span></a></li><li><a href="#g-film">アニメ・映画・ドラマ<span class="n">5</span></a></li><li><a href="#g-book">本・小説<span class="n">6</span></a></li><li><a href="#g-game">ゲーム<span class="n">1</span></a></li><li><a href="#g-tv">番組・動画<span class="n">1</span></a></li></ul></nav>
+<section class="kg" id="g-manga"><h2>漫画<span class="n">9作品</span></h2>
 <ul class="works">
 <li class="w k-manga">
 <h3><a href="/work/kyodaijishin-no-sabaibaru/">巨大地震の<wbr>サバイバル</a></h3>
@@ -152,7 +169,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E3%81%95%E3%81%84%E3%81%A8%E3%81%86%E3%83%BB%E3%81%9F%E3%81%8B%E3%82%92%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E3%81%95%E3%81%84%E3%81%A8%E3%81%86%E3%83%BB%E3%81%9F%E3%81%8B%E3%82%92%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>アニメ・映画・ドラマ<span class="n">5作品</span></h2>
+<section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">5作品</span></h2>
 <ul class="works">
 <li class="w k-film">
 <h3><a href="/work/fire-boys-me-kuno-daigo/">FIRE BOYS 〜め組の<wbr>大吾〜<wbr>（ドラマ）</a></h3>
@@ -200,7 +217,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=Dr.DMAT%E3%80%9C%E7%93%A6%E7%A4%AB%E3%81%AE%E4%B8%8B%E3%81%AE%E3%83%92%E3%83%9D%E3%82%AF%E3%83%A9%E3%83%86%E3%82%B9%E3%80%9C%20%E3%83%89%E3%83%A9%E3%83%9E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>本・小説<span class="n">6作品</span></h2>
+<section class="kg" id="g-book"><h2>本・小説<span class="n">6作品</span></h2>
 <ul class="works">
 <li class="w k-book">
 <h3><a href="/work/kodomo-jishin-sabaibarumanyuaru/">こども<wbr>地震サバイバルマニュアル</a></h3>
@@ -252,7 +269,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%A4%A9%E7%81%BD%E3%81%A8%E5%9B%BD%E9%98%B2%20%E5%AF%BA%E7%94%B0%E5%AF%85%E5%BD%A6&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%A4%A9%E7%81%BD%E3%81%A8%E5%9B%BD%E9%98%B2%20%E5%AF%BA%E7%94%B0%E5%AF%85%E5%BD%A6" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>ゲーム<span class="n">1作品</span></h2>
+<section class="kg" id="g-game"><h2>ゲーム<span class="n">1作品</span></h2>
 <ul class="works">
 <li class="w k-game">
 <h3><a href="/work/zettaizetsumei-toshi/">絶体絶命都市</a></h3>
@@ -264,7 +281,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E7%B5%B6%E4%BD%93%E7%B5%B6%E5%91%BD%E9%83%BD%E5%B8%82%20PS2&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>番組・動画<span class="n">1作品</span></h2>
+<section class="kg" id="g-tv"><h2>番組・動画<span class="n">1作品</span></h2>
 <ul class="works">
 <li class="w k-tv">
 <h3><a href="/work/nhk-for-school-kimi-mo-bousai-sabaibaa/">NHK for School<wbr>「キミも<wbr>防災サバイバー!」</a></h3>

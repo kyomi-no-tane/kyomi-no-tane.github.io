@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "興味のたね", "item": "https://kyomi-no-tane.github.io/"}, {"@type": "ListItem", "position": 2, "name": "小1・2", "item": "https://kyomi-no-tane.github.io/grade/e12/"}, {"@type": "ListItem", "position": 3, "name": "音楽「うたと けんばんハーモニカ」", "item": "https://kyomi-no-tane.github.io/unit/e1-ongaku/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "興味のたね", "item": "https://kyomi-no-tane.github.io/"}, {"@type": "ListItem", "position": 2, "name": "小1・2", "item": "https://kyomi-no-tane.github.io/grade/e12/"}, {"@type": "ListItem", "position": 3, "name": "音楽「うたと けんばんハーモニカ」", "item": "https://kyomi-no-tane.github.io/unit/e1-ongaku/"}]}, {"@type": "CollectionPage", "name": "小学1・2年生の音楽「うたと けんばんハーモニカ」につながるアニメ・映画・ゲーム・番組 10作品", "url": "https://kyomi-no-tane.github.io/unit/e1-ongaku/", "inLanguage": "ja", "dateModified": "2026-12-26", "isPartOf": {"@type": "WebSite", "name": "興味のたね", "url": "https://kyomi-no-tane.github.io/"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://kyomi-no-tane.github.io/work/eiga-dora-emon-nobi-ta-no-chikyuu-koukyo/"}, {"@type": "ListItem", "position": 2, "url": "https://kyomi-no-tane.github.io/work/aikatsu/"}, {"@type": "ListItem", "position": 3, "url": "https://kyomi-no-tane.github.io/work/puripara/"}, {"@type": "ListItem", "position": 4, "url": "https://kyomi-no-tane.github.io/work/kukkin-aidoru-ai-mai-main/"}, {"@type": "ListItem", "position": 5, "url": "https://kyomi-no-tane.github.io/work/taiko-no-tatsujin-dondafurufesuteibaru/"}, {"@type": "ListItem", "position": 6, "url": "https://kyomi-no-tane.github.io/work/rizumu-tengoku-mirakurusutaazu/"}, {"@type": "ListItem", "position": 7, "url": "https://kyomi-no-tane.github.io/work/taiko-no-tatsujin-nintendo-switch-ba-jon/"}, {"@type": "ListItem", "position": 8, "url": "https://kyomi-no-tane.github.io/work/wii-music/"}, {"@type": "ListItem", "position": 9, "url": "https://kyomi-no-tane.github.io/work/mujika-pikkoriino/"}, {"@type": "ListItem", "position": 10, "url": "https://kyomi-no-tane.github.io/work/hatchipotchisuteeshon/"}]}}]}</script>
 <style>
 :root { color-scheme: light; --paper: #fff; --card: #fff; --tint: #f5f3ee; --soft: #fdf1e0; --ink: #333; --sub: #5f5f5f; --line: #e4e1da; --leaf: #1f6b4a; --accent: #e8892b; --warn: #9a2a1e;
   --display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
@@ -34,6 +34,21 @@ a { color: var(--leaf); text-underline-offset: 3px; }
 .wrap { max-inline-size: 1080px; margin-inline: auto; padding-inline: 16px; }
 .top { border-block-end: 1px solid var(--line); padding-block: 12px; }
 .logo { font-family: var(--display); font-weight: 700; font-size: 1.25rem; color: var(--ink); text-decoration: none; }
+.gnav ul, .sw ul { list-style: none; margin: 0; padding: 0; display: flex; }
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; column-gap: 28px; }
+.gnav { min-inline-size: 0; max-inline-size: 100%; overflow-x: auto; scrollbar-width: none; }
+.gnav ul { column-gap: 14px; }
+@media (min-width: 640px) { .gnav ul { column-gap: 20px; } }
+.gnav a { display: block; padding-block: 10px; white-space: nowrap; font-size: .9375rem; line-height: 24px; color: var(--ink); text-decoration: none; }
+.gnav a:hover { color: var(--leaf); }
+.gnav [aria-current] { color: var(--leaf); font-weight: 700; box-shadow: inset 0 -3px var(--accent); }
+.by { display: flex; flex-wrap: wrap; column-gap: 18px; font-size: .875rem; color: var(--sub); margin-block-end: 10px; }
+.sw { margin-block-end: 12px; }
+.sw ul { flex-wrap: wrap; column-gap: 4px; margin-inline-start: -2px; }
+.sw a { display: block; padding: 10px; font-size: .9375rem; line-height: 24px; white-space: nowrap; text-decoration: none; border-radius: 6px; }
+.sw a:hover { background: var(--tint); }
+.sw [aria-current] { background: var(--leaf); color: #fff; font-weight: 700; }
+.toc { margin-block: 14px 0; }
 .crumb { font-size: .875rem; color: var(--sub); margin-block: 16px 8px; }
 h1 { font-size: 1.6rem; margin-block: 4px 12px; }
 .lead { margin-block-end: 12px; max-inline-size: 42em; }
@@ -68,11 +83,12 @@ footer a { display: inline-block; }
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="logo" href="/">興味のたね</a></div></header>
+<header class="top"><div class="wrap"><a class="logo" href="/">興味のたね</a><nav class="gnav" aria-label="おもなページ"><ul><li><a href="/grade/e12/">小1・2</a></li><li><a href="/grade/e34/">小3・4</a></li><li><a href="/grade/e56/">小5・6</a></li><li><a href="/grade/jh/">中学</a></li><li><a href="/grade/hs/">高校</a></li><li><a href="/list/">テーマ</a></li><li><a href="/nansai/">何歳から？</a></li></ul></nav></div></header>
 <main class="wrap">
 <nav class="crumb"><a href="/">トップ</a> › <a href="/grade/e12/">小1・2</a> › <span>音楽「うたと けんばんハーモニカ」</span></nav>
 <h1>小学1・2年生の音楽「うたと けんばんハーモニカ」につながるアニメ・映画・ゲーム・番組 10作品</h1>
-<p class="lead">小学1・2年生の音楽で習う「うたと けんばんハーモニカ」に興味を持つ入口になりそうな作品です。<a href="/?unit=e1-ongaku">トップページで種類や見られる所を絞り込む</a></p><section class="kg"><h2>アニメ・映画・ドラマ<span class="n">4作品</span></h2>
+<p class="by"><span>更新日：<time datetime="2026-12-26">2026年12月26日</time></span><span><a href="/policy/">作品の選び方と確かめ方</a></span></p>
+<p class="lead">小学1・2年生の音楽で習う「うたと けんばんハーモニカ」に興味を持つ入口になりそうな作品です。<a href="/?unit=e1-ongaku">トップページで種類や見られる所を絞り込む</a></p><section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">4作品</span></h2>
 <ul class="works">
 <li class="w k-film">
 <h3><a href="/work/eiga-dora-emon-nobi-ta-no-chikyuu-koukyo/">映画ドラえもん の<wbr>び太の<wbr>地球交響楽<wbr>（2024年）</a></h3>
@@ -108,7 +124,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%83%E3%82%AD%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%20%E3%82%A2%E3%82%A4%21%E3%83%9E%E3%82%A4%21%E3%81%BE%E3%81%84%E3%82%93%21%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>ゲーム<span class="n">4作品</span></h2>
+<section class="kg" id="g-game"><h2>ゲーム<span class="n">4作品</span></h2>
 <ul class="works">
 <li class="w k-game">
 <h3><a href="/work/taiko-no-tatsujin-dondafurufesuteibaru/">太鼓の<wbr>達人 ドンダフルフェスティバル</a></h3>
@@ -146,7 +162,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=Wii%20Music&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>番組・動画<span class="n">2作品</span></h2>
+<section class="kg" id="g-tv"><h2>番組・動画<span class="n">2作品</span></h2>
 <ul class="works">
 <li class="w k-tv">
 <h3><a href="/work/mujika-pikkoriino/">ムジカ・ピッコリーノ</a></h3>

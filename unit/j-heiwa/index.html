@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "興味のたね", "item": "https://kyomi-no-tane.github.io/"}, {"@type": "ListItem", "position": 2, "name": "中学", "item": "https://kyomi-no-tane.github.io/grade/jh/"}, {"@type": "ListItem", "position": 3, "name": "社会「近現代の戦争と平和」", "item": "https://kyomi-no-tane.github.io/unit/j-heiwa/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "興味のたね", "item": "https://kyomi-no-tane.github.io/"}, {"@type": "ListItem", "position": 2, "name": "中学", "item": "https://kyomi-no-tane.github.io/grade/jh/"}, {"@type": "ListItem", "position": 3, "name": "社会「近現代の戦争と平和」", "item": "https://kyomi-no-tane.github.io/unit/j-heiwa/"}]}, {"@type": "CollectionPage", "name": "中学の社会「近現代の戦争と平和」につながる漫画・アニメ・映画・本など 137作品", "url": "https://kyomi-no-tane.github.io/unit/j-heiwa/", "inLanguage": "ja", "dateModified": "2026-12-26", "isPartOf": {"@type": "WebSite", "name": "興味のたね", "url": "https://kyomi-no-tane.github.io/"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://kyomi-no-tane.github.io/work/sengo-he-taimuwaapu/"}, {"@type": "ListItem", "position": 2, "url": "https://kyomi-no-tane.github.io/work/hadashino-gen/"}, {"@type": "ListItem", "position": 3, "url": "https://kyomi-no-tane.github.io/work/yuunagi-no-machi-sakura-no-kuni/"}, {"@type": "ListItem", "position": 4, "url": "https://kyomi-no-tane.github.io/work/periryuu-rakuen-no-gerunikaa/"}, {"@type": "ListItem", "position": 5, "url": "https://kyomi-no-tane.github.io/work/jipangu/"}, {"@type": "ListItem", "position": 6, "url": "https://kyomi-no-tane.github.io/work/souin-gyokusai-seyo/"}, {"@type": "ListItem", "position": 7, "url": "https://kyomi-no-tane.github.io/work/atokatano-machi/"}, {"@type": "ListItem", "position": 8, "url": "https://kyomi-no-tane.github.io/work/koori-no-tenohira-shiberia-yokuryuu-ki/"}, {"@type": "ListItem", "position": 9, "url": "https://kyomi-no-tane.github.io/work/cocoon/"}, {"@type": "ListItem", "position": 10, "url": "https://kyomi-no-tane.github.io/work/nijiiro-no-torotsukii/"}, {"@type": "ListItem", "position": 11, "url": "https://kyomi-no-tane.github.io/work/senjou-manga-shiriizu/"}, {"@type": "ListItem", "position": 12, "url": "https://kyomi-no-tane.github.io/work/ishi-no-hana/"}, {"@type": "ListItem", "position": 13, "url": "https://kyomi-no-tane.github.io/work/gekiga-hittoraa/"}, {"@type": "ListItem", "position": 14, "url": "https://kyomi-no-tane.github.io/work/sensou-ha-onna-no-kao-woshiteinai/"}, {"@type": "ListItem", "position": 15, "url": "https://kyomi-no-tane.github.io/work/shidenkai-no-taka/"}, {"@type": "ListItem", "position": 16, "url": "https://kyomi-no-tane.github.io/work/0-sen-hayato/"}, {"@type": "ListItem", "position": 17, "url": "https://kyomi-no-tane.github.io/work/tokkou-no-shima/"}, {"@type": "ListItem", "position": 18, "url": "https://kyomi-no-tane.github.io/work/sensou-meshi/"}, {"@type": "ListItem", "position": 19, "url": "https://kyomi-no-tane.github.io/work/shounenjidai/"}, {"@type": "ListItem", "position": 20, "url": "https://kyomi-no-tane.github.io/work/kuubo-ibuki/"}]}}]}</script>
 <style>
 :root { color-scheme: light; --paper: #fff; --card: #fff; --tint: #f5f3ee; --soft: #fdf1e0; --ink: #333; --sub: #5f5f5f; --line: #e4e1da; --leaf: #1f6b4a; --accent: #e8892b; --warn: #9a2a1e;
   --display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
@@ -34,6 +34,21 @@ a { color: var(--leaf); text-underline-offset: 3px; }
 .wrap { max-inline-size: 1080px; margin-inline: auto; padding-inline: 16px; }
 .top { border-block-end: 1px solid var(--line); padding-block: 12px; }
 .logo { font-family: var(--display); font-weight: 700; font-size: 1.25rem; color: var(--ink); text-decoration: none; }
+.gnav ul, .sw ul { list-style: none; margin: 0; padding: 0; display: flex; }
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; column-gap: 28px; }
+.gnav { min-inline-size: 0; max-inline-size: 100%; overflow-x: auto; scrollbar-width: none; }
+.gnav ul { column-gap: 14px; }
+@media (min-width: 640px) { .gnav ul { column-gap: 20px; } }
+.gnav a { display: block; padding-block: 10px; white-space: nowrap; font-size: .9375rem; line-height: 24px; color: var(--ink); text-decoration: none; }
+.gnav a:hover { color: var(--leaf); }
+.gnav [aria-current] { color: var(--leaf); font-weight: 700; box-shadow: inset 0 -3px var(--accent); }
+.by { display: flex; flex-wrap: wrap; column-gap: 18px; font-size: .875rem; color: var(--sub); margin-block-end: 10px; }
+.sw { margin-block-end: 12px; }
+.sw ul { flex-wrap: wrap; column-gap: 4px; margin-inline-start: -2px; }
+.sw a { display: block; padding: 10px; font-size: .9375rem; line-height: 24px; white-space: nowrap; text-decoration: none; border-radius: 6px; }
+.sw a:hover { background: var(--tint); }
+.sw [aria-current] { background: var(--leaf); color: #fff; font-weight: 700; }
+.toc { margin-block: 14px 0; }
 .crumb { font-size: .875rem; color: var(--sub); margin-block: 16px 8px; }
 h1 { font-size: 1.6rem; margin-block: 4px 12px; }
 .lead { margin-block-end: 12px; max-inline-size: 42em; }
@@ -68,11 +83,13 @@ footer a { display: inline-block; }
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="logo" href="/">興味のたね</a></div></header>
+<header class="top"><div class="wrap"><a class="logo" href="/">興味のたね</a><nav class="gnav" aria-label="おもなページ"><ul><li><a href="/grade/e12/">小1・2</a></li><li><a href="/grade/e34/">小3・4</a></li><li><a href="/grade/e56/">小5・6</a></li><li><a href="/grade/jh/">中学</a></li><li><a href="/grade/hs/">高校</a></li><li><a href="/list/">テーマ</a></li><li><a href="/nansai/">何歳から？</a></li></ul></nav></div></header>
 <main class="wrap">
 <nav class="crumb"><a href="/">トップ</a> › <a href="/grade/jh/">中学</a> › <span>社会「近現代の戦争と平和」</span></nav>
 <h1>中学の社会「近現代の戦争と平和」につながる漫画・アニメ・映画・本など 137作品</h1>
-<p class="lead">中学の社会で習う「近現代の戦争と平和」に興味を持つ入口になりそうな作品です。<a href="/?unit=j-heiwa">トップページで種類や見られる所を絞り込む</a></p><section class="kg"><h2>漫画<span class="n">26作品</span></h2>
+<p class="by"><span>更新日：<time datetime="2026-12-26">2026年12月26日</time></span><span><a href="/policy/">作品の選び方と確かめ方</a></span></p>
+<p class="lead">中学の社会で習う「近現代の戦争と平和」に興味を持つ入口になりそうな作品です。<a href="/?unit=j-heiwa">トップページで種類や見られる所を絞り込む</a></p><nav class="toc" aria-label="種類へ飛ぶ"><ul class="chips"><li><a href="#g-manga">漫画<span class="n">26</span></a></li><li><a href="#g-film">アニメ・映画・ドラマ<span class="n">70</span></a></li><li><a href="#g-book">本・小説<span class="n">40</span></a></li><li><a href="#g-tv">番組・動画<span class="n">1</span></a></li></ul></nav>
+<section class="kg" id="g-manga"><h2>漫画<span class="n">26作品</span></h2>
 <ul class="works">
 <li class="w k-manga">
 <h3><a href="/work/sengo-he-taimuwaapu/">戦後へ<wbr>タイムワープ</a></h3>
@@ -305,7 +322,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%82%E3%82%8C%E3%82%88%E6%98%9F%E5%B1%91%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%81%82%E3%82%8C%E3%82%88%E6%98%9F%E5%B1%91%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>アニメ・映画・ドラマ<span class="n">70作品</span></h2>
+<section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">70作品</span></h2>
 <ul class="works">
 <li class="w k-film">
 <h3><a href="/work/kono-sekai-no-saraniikutsumono-katasumi/">この<wbr>世界の<wbr>（さらに<wbr>いくつ<wbr>もの）<wbr>片隅に</a></h3>
@@ -952,7 +969,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%A9%E3%82%B9%E3%83%88%E3%82%A8%E3%83%B3%E3%83%9A%E3%83%A9%E3%83%BC%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>本・小説<span class="n">40作品</span></h2>
+<section class="kg" id="g-book"><h2>本・小説<span class="n">40作品</span></h2>
 <ul class="works">
 <li class="w k-book">
 <h3><a href="/work/doushi-shoujo-yo-kanawo-ute/">同志少女よ、<wbr>敵を<wbr>撃て</a></h3>
@@ -1301,7 +1318,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%BA%8C%E3%81%A4%E3%81%AE%E5%B1%B1%E6%B2%B3%20%E4%B8%AD%E6%9D%91%E5%BD%B0%E5%BD%A6&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E4%BA%8C%E3%81%A4%E3%81%AE%E5%B1%B1%E6%B2%B3%20%E4%B8%AD%E6%9D%91%E5%BD%B0%E5%BD%A6" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>番組・動画<span class="n">1作品</span></h2>
+<section class="kg" id="g-tv"><h2>番組・動画<span class="n">1作品</span></h2>
 <ul class="works">
 <li class="w k-tv">
 <h3><a href="/work/eizou-no-seiki/">映像の<wbr>世紀</a></h3>

@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "興味のたね", "item": "https://kyomi-no-tane.github.io/"}, {"@type": "ListItem", "position": 2, "name": "テーマ一覧", "item": "https://kyomi-no-tane.github.io/list/"}, {"@type": "ListItem", "position": 3, "name": "地図と日本の地理", "item": "https://kyomi-no-tane.github.io/theme/nihon-chiri/"}, {"@type": "ListItem", "position": 4, "name": "鉄道と旅", "item": "https://kyomi-no-tane.github.io/theme/nihon-chiri/tetsudou-to-tabi/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "興味のたね", "item": "https://kyomi-no-tane.github.io/"}, {"@type": "ListItem", "position": 2, "name": "テーマ一覧", "item": "https://kyomi-no-tane.github.io/list/"}, {"@type": "ListItem", "position": 3, "name": "地図と日本の地理", "item": "https://kyomi-no-tane.github.io/theme/nihon-chiri/"}, {"@type": "ListItem", "position": 4, "name": "鉄道と旅", "item": "https://kyomi-no-tane.github.io/theme/nihon-chiri/tetsudou-to-tabi/"}]}, {"@type": "CollectionPage", "name": "鉄道と旅の漫画・アニメ・映画・本など おすすめ24作品", "url": "https://kyomi-no-tane.github.io/theme/nihon-chiri/tetsudou-to-tabi/", "inLanguage": "ja", "dateModified": "2026-12-27", "isPartOf": {"@type": "WebSite", "name": "興味のたね", "url": "https://kyomi-no-tane.github.io/"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://kyomi-no-tane.github.io/work/tetsuko-no-tabi/"}, {"@type": "ListItem", "position": 2, "url": "https://kyomi-no-tane.github.io/work/mono/"}, {"@type": "ListItem", "position": 3, "url": "https://kyomi-no-tane.github.io/work/yuru-kyan/"}, {"@type": "ListItem", "position": 4, "url": "https://kyomi-no-tane.github.io/work/zatsu-tabi-that-s-journey/"}, {"@type": "ListItem", "position": 5, "url": "https://kyomi-no-tane.github.io/work/chikatetsu-no-sabaibaru/"}, {"@type": "ListItem", "position": 6, "url": "https://kyomi-no-tane.github.io/work/shinkansen-henkei-robo-shinkarion/"}, {"@type": "ListItem", "position": 7, "url": "https://kyomi-no-tane.github.io/work/tabi-neko-ripooto/"}, {"@type": "ListItem", "position": 8, "url": "https://kyomi-no-tane.github.io/work/densha-de-iko-u/"}, {"@type": "ListItem", "position": 9, "url": "https://kyomi-no-tane.github.io/work/toukaidou-naka-hiza-kurige/"}, {"@type": "ListItem", "position": 10, "url": "https://kyomi-no-tane.github.io/work/jikokuhyou-2-man-kiro/"}, {"@type": "ListItem", "position": 11, "url": "https://kyomi-no-tane.github.io/work/okunohoso-michi/"}, {"@type": "ListItem", "position": 12, "url": "https://kyomi-no-tane.github.io/work/tetsudou-in-poppoya/"}, {"@type": "ListItem", "position": 13, "url": "https://kyomi-no-tane.github.io/work/ten-to-sen/"}, {"@type": "ListItem", "position": 14, "url": "https://kyomi-no-tane.github.io/work/ahouressha/"}, {"@type": "ListItem", "position": 15, "url": "https://kyomi-no-tane.github.io/work/nippon-okuchi-kikou/"}, {"@type": "ListItem", "position": 16, "url": "https://kyomi-no-tane.github.io/work/a-ressha-de-iko-u-hajimaru-kankou-keikak/"}, {"@type": "ListItem", "position": 17, "url": "https://kyomi-no-tane.github.io/work/sekai-no-shasou-kara/"}, {"@type": "ListItem", "position": 18, "url": "https://kyomi-no-tane.github.io/work/sekai-fureai-machiaruki/"}, {"@type": "ListItem", "position": 19, "url": "https://kyomi-no-tane.github.io/work/tsurube-no-kazoku-ni-kanpai/"}, {"@type": "ListItem", "position": 20, "url": "https://kyomi-no-tane.github.io/work/rookaru-rosen-basu-noritsugi-no-tabi/"}]}}]}</script>
 <style>
 :root { color-scheme: light; --paper: #fff; --card: #fff; --tint: #f5f3ee; --soft: #fdf1e0; --ink: #333; --sub: #5f5f5f; --line: #e4e1da; --leaf: #1f6b4a; --accent: #e8892b; --warn: #9a2a1e;
   --display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
@@ -34,6 +34,21 @@ a { color: var(--leaf); text-underline-offset: 3px; }
 .wrap { max-inline-size: 1080px; margin-inline: auto; padding-inline: 16px; }
 .top { border-block-end: 1px solid var(--line); padding-block: 12px; }
 .logo { font-family: var(--display); font-weight: 700; font-size: 1.25rem; color: var(--ink); text-decoration: none; }
+.gnav ul, .sw ul { list-style: none; margin: 0; padding: 0; display: flex; }
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; column-gap: 28px; }
+.gnav { min-inline-size: 0; max-inline-size: 100%; overflow-x: auto; scrollbar-width: none; }
+.gnav ul { column-gap: 14px; }
+@media (min-width: 640px) { .gnav ul { column-gap: 20px; } }
+.gnav a { display: block; padding-block: 10px; white-space: nowrap; font-size: .9375rem; line-height: 24px; color: var(--ink); text-decoration: none; }
+.gnav a:hover { color: var(--leaf); }
+.gnav [aria-current] { color: var(--leaf); font-weight: 700; box-shadow: inset 0 -3px var(--accent); }
+.by { display: flex; flex-wrap: wrap; column-gap: 18px; font-size: .875rem; color: var(--sub); margin-block-end: 10px; }
+.sw { margin-block-end: 12px; }
+.sw ul { flex-wrap: wrap; column-gap: 4px; margin-inline-start: -2px; }
+.sw a { display: block; padding: 10px; font-size: .9375rem; line-height: 24px; white-space: nowrap; text-decoration: none; border-radius: 6px; }
+.sw a:hover { background: var(--tint); }
+.sw [aria-current] { background: var(--leaf); color: #fff; font-weight: 700; }
+.toc { margin-block: 14px 0; }
 .crumb { font-size: .875rem; color: var(--sub); margin-block: 16px 8px; }
 h1 { font-size: 1.6rem; margin-block: 4px 12px; }
 .lead { margin-block-end: 12px; max-inline-size: 42em; }
@@ -68,11 +83,13 @@ footer a { display: inline-block; }
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="logo" href="/">興味のたね</a></div></header>
+<header class="top"><div class="wrap"><a class="logo" href="/">興味のたね</a><nav class="gnav" aria-label="おもなページ"><ul><li><a href="/grade/e12/">小1・2</a></li><li><a href="/grade/e34/">小3・4</a></li><li><a href="/grade/e56/">小5・6</a></li><li><a href="/grade/jh/">中学</a></li><li><a href="/grade/hs/">高校</a></li><li><a href="/list/">テーマ</a></li><li><a href="/nansai/">何歳から？</a></li></ul></nav></div></header>
 <main class="wrap">
 <nav class="crumb"><a href="/">トップ</a> › <a href="/list/">テーマ一覧</a> › <a href="/theme/nihon-chiri/">地図と日本の地理</a> › <span>鉄道と旅</span></nav>
 <h1>鉄道と<wbr>旅の<wbr>漫画・アニメ・映画・本など<wbr> おすすめ24作品</h1>
-<p class="lead">「地図と日本の地理」のテーマのうち、「鉄道と旅」につながる作品です。小学生から楽しめる作品を先に並べました。</p><section class="kg"><h2>漫画<span class="n">5作品</span></h2>
+<p class="by"><span>更新日：<time datetime="2026-12-27">2026年12月27日</time></span><span><a href="/policy/">作品の選び方と確かめ方</a></span></p>
+<p class="lead">「地図と日本の地理」のテーマのうち、「鉄道と旅」につながる作品です。小学生から楽しめる作品を先に並べました。</p><nav class="toc" aria-label="種類へ飛ぶ"><ul class="chips"><li><a href="#g-manga">漫画<span class="n">5</span></a></li><li><a href="#g-film">アニメ・映画・ドラマ<span class="n">4</span></a></li><li><a href="#g-book">本・小説<span class="n">9</span></a></li><li><a href="#g-game">ゲーム<span class="n">1</span></a></li><li><a href="#g-tv">番組・動画<span class="n">5</span></a></li></ul></nav>
+<section class="kg" id="g-manga"><h2>漫画<span class="n">5作品</span></h2>
 <ul class="works">
 <li class="w k-manga">
 <h3><a href="/work/tetsuko-no-tabi/">鉄子の<wbr>旅<wbr>（漫画）</a></h3>
@@ -115,7 +132,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E5%9C%B0%E4%B8%8B%E9%89%84%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E5%9C%B0%E4%B8%8B%E9%89%84%E3%81%AE%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB%20%E7%A7%91%E5%AD%A6%E6%BC%AB%E7%94%BB%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>アニメ・映画・ドラマ<span class="n">4作品</span></h2>
+<section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">4作品</span></h2>
 <ul class="works">
 <li class="w k-film">
 <h3><a href="/work/yuru-kyan/">ゆる<wbr>キャン△<wbr>（アニメ）</a></h3>
@@ -150,7 +167,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E9%89%84%E5%AD%90%E3%81%AE%E6%97%85%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>本・小説<span class="n">9作品</span></h2>
+<section class="kg" id="g-book"><h2>本・小説<span class="n">9作品</span></h2>
 <ul class="works">
 <li class="w k-book">
 <h3><a href="/work/tabi-neko-ripooto/">旅猫リポート</a></h3>
@@ -227,7 +244,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E6%97%A5%E6%9C%AC%E5%A5%A5%E5%9C%B0%E7%B4%80%E8%A1%8C%20%E3%82%A4%E3%82%B6%E3%83%99%E3%83%A9%E3%83%BB%E3%83%90%E3%83%BC%E3%83%89&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E6%97%A5%E6%9C%AC%E5%A5%A5%E5%9C%B0%E7%B4%80%E8%A1%8C%20%E3%82%A4%E3%82%B6%E3%83%99%E3%83%A9%E3%83%BB%E3%83%90%E3%83%BC%E3%83%89" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>ゲーム<span class="n">1作品</span></h2>
+<section class="kg" id="g-game"><h2>ゲーム<span class="n">1作品</span></h2>
 <ul class="works">
 <li class="w k-game">
 <h3><a href="/work/a-ressha-de-iko-u-hajimaru-kankou-keikak/">A列車で<wbr>行こう<wbr> はじまる<wbr>観光計画</a></h3>
@@ -240,7 +257,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=A%E5%88%97%E8%BB%8A%E3%81%A7%E8%A1%8C%E3%81%93%E3%81%86%20%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8B%E8%A6%B3%E5%85%89%E8%A8%88%E7%94%BB%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>番組・動画<span class="n">5作品</span></h2>
+<section class="kg" id="g-tv"><h2>番組・動画<span class="n">5作品</span></h2>
 <ul class="works">
 <li class="w k-tv">
 <h3><a href="/work/sekai-no-shasou-kara/">世界の<wbr>車窓から</a></h3>

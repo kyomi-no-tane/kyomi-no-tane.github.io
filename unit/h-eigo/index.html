@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "興味のたね", "item": "https://kyomi-no-tane.github.io/"}, {"@type": "ListItem", "position": 2, "name": "高校", "item": "https://kyomi-no-tane.github.io/grade/hs/"}, {"@type": "ListItem", "position": 3, "name": "英語「英語」", "item": "https://kyomi-no-tane.github.io/unit/h-eigo/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "興味のたね", "item": "https://kyomi-no-tane.github.io/"}, {"@type": "ListItem", "position": 2, "name": "高校", "item": "https://kyomi-no-tane.github.io/grade/hs/"}, {"@type": "ListItem", "position": 3, "name": "英語「英語」", "item": "https://kyomi-no-tane.github.io/unit/h-eigo/"}]}, {"@type": "CollectionPage", "name": "高校の英語につながる漫画・アニメ・映画・本など 36作品", "url": "https://kyomi-no-tane.github.io/unit/h-eigo/", "inLanguage": "ja", "dateModified": "2026-12-26", "isPartOf": {"@type": "WebSite", "name": "興味のたね", "url": "https://kyomi-no-tane.github.io/"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://kyomi-no-tane.github.io/work/karubin-to-hobbusu/"}, {"@type": "ListItem", "position": 2, "url": "https://kyomi-no-tane.github.io/work/burondi/"}, {"@type": "ListItem", "position": 3, "url": "https://kyomi-no-tane.github.io/work/yuukoku-no-moriaatei/"}, {"@type": "ListItem", "position": 4, "url": "https://kyomi-no-tane.github.io/work/ema/"}, {"@type": "ListItem", "position": 5, "url": "https://kyomi-no-tane.github.io/work/risutorante-paradiizo/"}, {"@type": "ListItem", "position": 6, "url": "https://kyomi-no-tane.github.io/work/harii-pottaa-to-kenja-no-ishi/"}, {"@type": "ListItem", "position": 7, "url": "https://kyomi-no-tane.github.io/work/mai-fea-redi/"}, {"@type": "ListItem", "position": 8, "url": "https://kyomi-no-tane.github.io/work/rooma-no-kyuujitsu/"}, {"@type": "ListItem", "position": 9, "url": "https://kyomi-no-tane.github.io/work/purada-wo-kita-akuma/"}, {"@type": "ListItem", "position": 10, "url": "https://kyomi-no-tane.github.io/work/furuhausu/"}, {"@type": "ListItem", "position": 11, "url": "https://kyomi-no-tane.github.io/work/padinton/"}, {"@type": "ListItem", "position": 12, "url": "https://kyomi-no-tane.github.io/work/sutoorii-obu-mairaifu-watashino-wakakusa/"}, {"@type": "ListItem", "position": 13, "url": "https://kyomi-no-tane.github.io/work/akage-no-an/"}, {"@type": "ListItem", "position": 14, "url": "https://kyomi-no-tane.github.io/work/konnichiha-an-before-green-gables/"}, {"@type": "ListItem", "position": 15, "url": "https://kyomi-no-tane.github.io/work/watashi-noashinagaojisan/"}, {"@type": "ListItem", "position": 16, "url": "https://kyomi-no-tane.github.io/work/shoukoujo-seera/"}, {"@type": "ListItem", "position": 17, "url": "https://kyomi-no-tane.github.io/work/kaze-to-tomoni-sari-nu/"}, {"@type": "ListItem", "position": 18, "url": "https://kyomi-no-tane.github.io/work/ran/"}, {"@type": "ListItem", "position": 19, "url": "https://kyomi-no-tane.github.io/work/bakku-tou-za-fuyuuchaa/"}, {"@type": "ListItem", "position": 20, "url": "https://kyomi-no-tane.github.io/work/ana/"}]}}]}</script>
 <style>
 :root { color-scheme: light; --paper: #fff; --card: #fff; --tint: #f5f3ee; --soft: #fdf1e0; --ink: #333; --sub: #5f5f5f; --line: #e4e1da; --leaf: #1f6b4a; --accent: #e8892b; --warn: #9a2a1e;
   --display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
@@ -34,6 +34,21 @@ a { color: var(--leaf); text-underline-offset: 3px; }
 .wrap { max-inline-size: 1080px; margin-inline: auto; padding-inline: 16px; }
 .top { border-block-end: 1px solid var(--line); padding-block: 12px; }
 .logo { font-family: var(--display); font-weight: 700; font-size: 1.25rem; color: var(--ink); text-decoration: none; }
+.gnav ul, .sw ul { list-style: none; margin: 0; padding: 0; display: flex; }
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; column-gap: 28px; }
+.gnav { min-inline-size: 0; max-inline-size: 100%; overflow-x: auto; scrollbar-width: none; }
+.gnav ul { column-gap: 14px; }
+@media (min-width: 640px) { .gnav ul { column-gap: 20px; } }
+.gnav a { display: block; padding-block: 10px; white-space: nowrap; font-size: .9375rem; line-height: 24px; color: var(--ink); text-decoration: none; }
+.gnav a:hover { color: var(--leaf); }
+.gnav [aria-current] { color: var(--leaf); font-weight: 700; box-shadow: inset 0 -3px var(--accent); }
+.by { display: flex; flex-wrap: wrap; column-gap: 18px; font-size: .875rem; color: var(--sub); margin-block-end: 10px; }
+.sw { margin-block-end: 12px; }
+.sw ul { flex-wrap: wrap; column-gap: 4px; margin-inline-start: -2px; }
+.sw a { display: block; padding: 10px; font-size: .9375rem; line-height: 24px; white-space: nowrap; text-decoration: none; border-radius: 6px; }
+.sw a:hover { background: var(--tint); }
+.sw [aria-current] { background: var(--leaf); color: #fff; font-weight: 700; }
+.toc { margin-block: 14px 0; }
 .crumb { font-size: .875rem; color: var(--sub); margin-block: 16px 8px; }
 h1 { font-size: 1.6rem; margin-block: 4px 12px; }
 .lead { margin-block-end: 12px; max-inline-size: 42em; }
@@ -68,11 +83,13 @@ footer a { display: inline-block; }
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="logo" href="/">興味のたね</a></div></header>
+<header class="top"><div class="wrap"><a class="logo" href="/">興味のたね</a><nav class="gnav" aria-label="おもなページ"><ul><li><a href="/grade/e12/">小1・2</a></li><li><a href="/grade/e34/">小3・4</a></li><li><a href="/grade/e56/">小5・6</a></li><li><a href="/grade/jh/">中学</a></li><li><a href="/grade/hs/">高校</a></li><li><a href="/list/">テーマ</a></li><li><a href="/nansai/">何歳から？</a></li></ul></nav></div></header>
 <main class="wrap">
 <nav class="crumb"><a href="/">トップ</a> › <a href="/grade/hs/">高校</a> › <span>英語「英語」</span></nav>
 <h1>高校の英語につながる漫画・アニメ・映画・本など 36作品</h1>
-<p class="lead">高校の英語に興味を持つ入口になりそうな作品です。<a href="/?unit=h-eigo">トップページで種類や見られる所を絞り込む</a></p><section class="kg"><h2>漫画<span class="n">5作品</span></h2>
+<p class="by"><span>更新日：<time datetime="2026-12-26">2026年12月26日</time></span><span><a href="/policy/">作品の選び方と確かめ方</a></span></p>
+<p class="lead">高校の英語に興味を持つ入口になりそうな作品です。<a href="/?unit=h-eigo">トップページで種類や見られる所を絞り込む</a></p><nav class="toc" aria-label="種類へ飛ぶ"><ul class="chips"><li><a href="#g-manga">漫画<span class="n">5</span></a></li><li><a href="#g-film">アニメ・映画・ドラマ<span class="n">16</span></a></li><li><a href="#g-book">本・小説<span class="n">13</span></a></li><li><a href="#g-game">ゲーム<span class="n">1</span></a></li><li><a href="#g-tv">番組・動画<span class="n">1</span></a></li></ul></nav>
+<section class="kg" id="g-manga"><h2>漫画<span class="n">5作品</span></h2>
 <ul class="works">
 <li class="w k-manga">
 <h3><a href="/work/karubin-to-hobbusu/">カルビンと<wbr>ホッブス</a></h3>
@@ -117,7 +134,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%AA%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E3%83%86%E3%83%BB%E3%83%91%E3%83%A9%E3%83%87%E3%82%A3%E3%83%BC%E3%82%BE%20%E6%BC%AB%E7%94%BB&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E3%83%AA%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E3%83%86%E3%83%BB%E3%83%91%E3%83%A9%E3%83%87%E3%82%A3%E3%83%BC%E3%82%BE%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>アニメ・映画・ドラマ<span class="n">16作品</span></h2>
+<section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">16作品</span></h2>
 <ul class="works">
 <li class="w k-film">
 <h3><a href="/work/harii-pottaa-to-kenja-no-ishi/">ハリー・ポッターと<wbr>賢者の<wbr>石</a></h3>
@@ -263,7 +280,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%83%90%E3%83%83%E3%82%AF%E3%83%BB%E3%83%88%E3%82%A5%E3%83%BB%E3%82%B6%E3%83%BB%E3%83%95%E3%83%A5%E3%83%BC%E3%83%81%E3%83%A3%E3%83%BC&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>本・小説<span class="n">13作品</span></h2>
+<section class="kg" id="g-book"><h2>本・小説<span class="n">13作品</span></h2>
 <ul class="works">
 <li class="w k-book">
 <h3><a href="/work/ana/">穴</a></h3>
@@ -373,7 +390,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E4%B9%99%E5%A5%B3%E3%81%AE%E5%AF%86%E5%91%8A%20%E8%B5%A4%E6%9F%93%E6%99%B6%E5%AD%90&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a> <a class="amz" href="https://calil.jp/search?q=%E4%B9%99%E5%A5%B3%E3%81%AE%E5%AF%86%E5%91%8A%20%E8%B5%A4%E6%9F%93%E6%99%B6%E5%AD%90" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>ゲーム<span class="n">1作品</span></h2>
+<section class="kg" id="g-game"><h2>ゲーム<span class="n">1作品</span></h2>
 <ul class="works">
 <li class="w k-game">
 <h3><a href="/work/eigo-ga-nigate-na-otona-no-ds-toreeningu/">英語が<wbr>苦手な<wbr>大人の<wbr>DSトレーニング えい<wbr>ご漬け</a></h3>
@@ -384,7 +401,7 @@ footer a { display: inline-block; }
 <p><a class="amz" href="https://www.amazon.co.jp/s?k=%E3%81%88%E3%81%84%E3%81%94%E6%BC%AC%E3%81%91%20DS&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
 </ul></section>
-<section class="kg"><h2>番組・動画<span class="n">1作品</span></h2>
+<section class="kg" id="g-tv"><h2>番組・動画<span class="n">1作品</span></h2>
 <ul class="works">
 <li class="w k-tv">
 <h3><a href="/work/rajio-eikaiwa/">ラジオ英会話</a></h3>
