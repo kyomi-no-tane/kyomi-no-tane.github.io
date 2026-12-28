@@ -577,8 +577,8 @@ footer { background: var(--tint); }
 <button type="button" class="jump" id="jump" hidden>学年を変える</button>
 <dialog id="work"></dialog>
 
-<script src="/data-1.js?v=f33c8f676a" onerror="kyomiNG()"></script>
-<script src="/data-2.js?v=83514ad3a8" onerror="kyomiNG()"></script>
+<script src="/data-1.js?v=54c2ed7d49" onerror="kyomiNG()"></script>
+<script src="/data-2.js?v=c9800f4c11" onerror="kyomiNG()"></script>
 <script>
 {
 const AMZ_TAG = "kyominotane-22";
@@ -630,9 +630,12 @@ const verb = (k) => /ゲーム/.test(k) ? "遊んだ" : /^(漫画|学習漫画|�
 const LEAD = /^(?:(?:Netflix|Amazonプライム|レンタル・購入（[^）]*）|レンタル・購入|配信は時期で変わります|ほかの配信サービス（[^）]*）(?:で見られます)?|ほかの配信サービスで見られます)[、]?)+(?:。|$)/;
 const bibOf = (w) => (w.where || "").trim().replace(LEAD, "").trim();
 const whereLabel = (k) => /ゲーム/.test(k) ? "遊べる所" : /^(漫画|学習漫画|本|小説)$/.test(k) ? "読める所" : "見られる所";
-const amzLabel = (k) => /漫画/.test(k) ? "Amazonで漫画を探す" : /^(本|小説)/.test(k) ? "Amazonで本を探す" : /ゲーム/.test(k) ? "Amazonでゲームを探す" : "Amazonで探す";
+const amzKw = (w) => (w.az || w.n).replace(/（[^）]*）|「|」/g, " ").trim();
+// 漫画と本は、Amazon の「本」の売り場で探す。売り場を決めないと、同じ名前の映画が先に出る（作品ページの amz_books と同じ決まり）
+const toBooks = (w) => /^(漫画|学習漫画|本|小説|アニメ・本)/.test(w.k) || / (本|絵本)$/.test(amzKw(w));
+const amzLabel = (w) => /漫画/.test(w.k) ? "Amazonで漫画を探す" : toBooks(w) ? "Amazonで本を探す" : /ゲーム/.test(w.k) ? "Amazonでゲームを探す" : "Amazonで探す";
 const isBook = (k) => /^(漫画|学習漫画|本|小説)$/.test(k);
-const lib = (w) => "https://calil.jp/search?q=" + encodeURIComponent((w.az || w.n).replace(/（[^）]*）|「|」/g, " ").trim());
+const lib = (w) => "https://calil.jp/search?q=" + encodeURIComponent(amzKw(w));
 // 作品の紹介（最初の2文）と作品ページの場所。公開版は works.json を初めて小窓を開いたときに読む
 let WJ = null;
 const WORK_BASE = "/work/";
@@ -658,8 +661,7 @@ const AMZ_GOODS = /DVD|Blu-ray|ブルーレイ|書籍|本『|本（|出版|購�
 const amz = (w) => {
   if (/free|school/.test(w.h) && !/buy/.test(w.h)) return "";
   if (AMZ_SHOW.test(w.k) && !AMZ_GOODS.test(w.where || "")) return "";
-  const kw = (w.az || w.n).replace(/（[^）]*）|「|」/g, " ").trim();
-  return "https://www.amazon.co.jp/s?k=" + encodeURIComponent(kw) + (AMZ_TAG ? "&tag=" + encodeURIComponent(AMZ_TAG) : "");
+  return "https://www.amazon.co.jp/s?k=" + encodeURIComponent(amzKw(w)) + (toBooks(w) ? "&i=stripbooks" : "") + (AMZ_TAG ? "&tag=" + encodeURIComponent(AMZ_TAG) : "");
 };
 
 // 学年を選んだときは、作品のおすすめ学年（g の「小3から」など）がその学年までの物だけ出す
@@ -1182,7 +1184,7 @@ function openWork(c, pickW) {
     + `<div class="acts">`
     + (isBook(w.k) ? `<a class="lib" href="${esc(lib(w))}" rel="noopener" target="_blank">図書館で借りる（カーリル）</a>` : "")
     + `<a class="wlink" id="w-link" hidden>作品ページを見る</a>`
-    + (a ? `<a class="amz" href="${esc(a)}" rel="sponsored noopener" target="_blank">${amzLabel(w.k)}${AMZ_TAG ? "<small>（広告）</small>" : ""}</a>` : "")
+    + (a ? `<a class="amz" href="${esc(a)}" rel="sponsored noopener" target="_blank">${amzLabel(w)}${AMZ_TAG ? "<small>（広告）</small>" : ""}</a>` : "")
     + (a && AMZ_TAG ? `<p class="adnote">Amazonへのリンクは広告です。<wbr>買い物があると、<wbr>売上の一部が<wbr>このサイトの<wbr>運営費になります。</p>` : "")
     + `</div><form method="dialog"><button class="closewide">とじる</button></form></div>`;
   dlg.dataset.n = w.n;
