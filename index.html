@@ -629,7 +629,7 @@ const verb = (k) => /ゲーム/.test(k) ? "遊んだ" : /^(漫画|学習漫画|�
 // 「見られる所」の先頭の入手先（Netflix、レンタル・購入… など）を外した残り。入手先は src（build で作る）に出す
 const LEAD = /^(?:(?:Netflix|Amazonプライム|Disney\+|レンタル・購入（[^）]*）|レンタル・購入|配信は時期で変わります|ほかの配信サービス（[^）]*）(?:で見られます)?|ほかの配信サービスで見られます)[、]?)+(?:。|$)/;
 const bibOf = (w) => (w.where || "").trim().replace(LEAD, "").trim();
-const whereLabel = (k) => /ゲーム/.test(k) ? "遊べる所" : /^(漫画|学習漫画|本|小説)$/.test(k) ? "読める所" : "見られる所";
+const whereLabel = (k, src = "") => /ゲーム/.test(k) ? "遊べる所" : /^(漫画|学習漫画|本|小説)$/.test(k) || /^(本屋|図書館)/.test(src) ? "読める所" : "見られる所";
 const amzKw = (w) => (w.az || w.n).replace(/（[^）]*）|「|」/g, " ").trim();
 // 漫画と本は、Amazon の「本」の売り場で探す。売り場を決めないと、同じ名前の映画が先に出る（作品ページの amz_books と同じ決まり）
 const toBooks = (w) => /^(漫画|学習漫画|本|小説|アニメ・本)/.test(w.k) || / (本|絵本)$/.test(amzKw(w));
@@ -1177,7 +1177,7 @@ function openWork(c, pickW) {
     + `<div class="intro" id="w-intro" hidden></div>`
     + forms
     + (w.q ? `<div class="talk"><span>${verb(w.k)}あとに、話してみよう</span><p>${wb(w.qb || w.q)}</p></div>` : "")
-    + `<dl class="facts"><div><dt>${whereLabel(w.k)}</dt><dd>${esc(w.src || w.where)}</dd></div>${bibOf(w) ? `<div><dt>くわしく</dt><dd>${esc(bibOf(w))}</dd></div>` : ""}${w.also && !members ? `<div><dt>ほかの形</dt><dd>${esc(w.also)}もあります${w.also !== "漫画" ? "（見られる所は時期で変わります）" : ""}</dd></div>` : ""}${age}${warn}<div><dt>つながる単元</dt><dd><ul class="ulinks">${units}</ul></dd></div></dl>`
+    + `<dl class="facts"><div><dt>${whereLabel(w.k, w.src)}</dt><dd>${esc(w.src || w.where)}</dd></div>${bibOf(w) ? `<div><dt>くわしく</dt><dd>${esc(bibOf(w))}</dd></div>` : ""}${w.also && !members ? `<div><dt>ほかの形</dt><dd>${esc(w.also)}もあります${w.also !== "漫画" ? "（見られる所は時期で変わります）" : ""}</dd></div>` : ""}${age}${warn}<div><dt>つながる単元</dt><dd><ul class="ulinks">${units}</ul></dd></div></dl>`
     + (th.memo ? `<p class="memo">${wb(th.mb || th.memo)}</p>` : "")
     + `<div class="markbtns"><button type="button" data-mark="fav" aria-pressed="${MARKS.fav.has(w.n)}">★ お気に入り</button><button type="button" data-mark="done" aria-pressed="${MARKS.done.has(w.n)}">✓ ${verb(w.k)}</button></div>`
     + `<div id="next">${nextStep(w)}</div>`
