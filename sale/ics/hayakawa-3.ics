@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-hayakawa-3-2027-01-21@kyomi-no-tane.github.io
+DTSTAMP:20261231T044000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:きょうまで｜『アルジャーノンに花束を』値引き 
+ この1冊
+DESCRIPTION:ハヤカワ年末年始リレーセール 第3弾\n『アル
+ ジャーノンに花束を』値引き 新装版\nくわしく: https://k
+ yomi-no-tane.github.io/sale/#hayakawa-3
+URL:https://kyomi-no-tane.github.io/sale/#hayakawa-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜『アルジャーノンに花束を』値引
+ き この1冊
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-webry-ekiden-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20261231T044000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜サンデー漫画駅伝（日がわりで、1日
+ だけ全話無料）
+DESCRIPTION:サンデー漫画駅伝（日がわりで、1日だけ全話
+ 無料）\nくわしく: https://kyomi-no-tane.github.io/sale/#webry-ekide
+ n
+URL:https://kyomi-no-tane.github.io/sale/#webry-ekiden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜サンデー漫画駅伝（日がわりで、
+ 1日だけ全話無料）
+END:VALARM
+END:VEVENT
+END:VCALENDAR
