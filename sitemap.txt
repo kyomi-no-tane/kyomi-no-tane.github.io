@@ -3291,6 +3291,8 @@ https://kyomi-no-tane.github.io/work/mikata-taiiku/
 https://kyomi-no-tane.github.io/work/mikata-olympic/
 https://kyomi-no-tane.github.io/work/samuraimarason/
 https://kyomi-no-tane.github.io/work/doraemon-suiei/
+https://kyomi-no-tane.github.io/work/catenaccio/
+https://kyomi-no-tane.github.io/work/nikaidou-jigoku-golf/
 https://kyomi-no-tane.github.io/work/chuu-wataru-kyoushitsu/
 https://kyomi-no-tane.github.io/work/kaze-wotsukamaeta-shounen/
 https://kyomi-no-tane.github.io/work/denki-to-hatsuden-nokotoga-issatsu-demar/
@@ -4141,6 +4143,8 @@ https://kyomi-no-tane.github.io/work/isekai-samurai/
 https://kyomi-no-tane.github.io/work/baasasu/
 https://kyomi-no-tane.github.io/work/gunslinger-girl/
 https://kyomi-no-tane.github.io/work/bii-bappu-haisukuuru/
+https://kyomi-no-tane.github.io/work/tokyo-ghoul/
+https://kyomi-no-tane.github.io/work/tokyo-ghoul-re/
 https://kyomi-no-tane.github.io/work/inuyashiki/
 https://kyomi-no-tane.github.io/work/imuri/
 https://kyomi-no-tane.github.io/work/yasha/
