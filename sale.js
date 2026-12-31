@@ -115,7 +115,10 @@
   // スマホの Amazon のアプリでは Kindle 本を買えない（iPhone も Android も）。サイトからアプリを開かせないことはできず、
   // 自動で切りかえるページは Amazon の決まりで使えないので、押したら、ブラウザで開くやり方をその場に出す（2026-12-31）
   const UA = navigator.userAgent, IOS = /iPhone|iPad|iPod/.test(UA) || (navigator.maxTouchPoints > 1 && !/Android|Windows|CrOS|Linux/.test(UA));
-  const KW = "kyomi-amazon-web", SAFARI = IOS && /Version\/.*Safari\//.test(UA) && !/CriOS|FxiOS|EdgiOS|Line\//.test(UA);
+  // ほかのアプリの中のブラウザ（LINE、X、Instagram など）には、タブが無い。先に、いつものブラウザで開いてもらう
+  const LINE = /\bLine\//.test(UA), INAPP = LINE || /Instagram|FBA[NV]|FB_IAB|Twitter|GSA\/|YJApp|MicroMessenger|KAKAOTALK|BytedanceWebview|musical_ly|; wv\)/.test(UA) || (IOS && !/Safari\//.test(UA));
+  const KW = "kyomi-amazon-web", SAFARI = IOS && !INAPP && /Version\/.*Safari\//.test(UA) && !/CriOS|FxiOS|EdgiOS/.test(UA), PHONE = IOS || /Android/.test(UA);
+  const TAB = SAFARI ? "新規タブで開く" : "新しいタブで開く", BR = IOS ? "Safari" : "Chrome", OUT = IOS ? "SafariかChromeで" : "Chromeなどの<wbr>ブラウザで";
   // この端末では押すとブラウザのまま開く（アプリが入っていない）と分かったら覚えて、次からは案内を出さない
   const web = (v) => { try { if (v === undefined) return localStorage.getItem(KW) === "1"; if (v) localStorage.setItem(KW, "1"); else localStorage.removeItem(KW); } catch (e) { /* 保存できない設定 */ } return false; };
   let gone = null; // いま押して開いたボタン。ページが切りかわればブラウザ、画面がかくれただけならアプリ
@@ -123,21 +126,31 @@
   document.addEventListener("visibilitychange", () => { if (document.hidden || !gone) return; const a = gone; gone = null; web(false); if (!a.closest(".kp")) how(a); });
   function how(a) {
     document.querySelector(".kp")?.remove();
-    const d = document.createElement("div"), at = a.closest(".bk") || a.closest("p, li") || a, b = document.createElement("a"), tab = SAFARI ? "新規タブで開く" : "新しいタブで開く";
+    const d = document.createElement("div"), at = a.closest(".bk") || a.closest("p, li") || a, b = document.createElement("a"), here = new URL(location.href);
+    here.searchParams.set("openExternalBrowser", "1"); // LINE の公式の決まり。この印を付けた住所は、LINE の外のブラウザで開く
     d.className = "kp"; d.tabIndex = -1; d.setAttribute("role", "group"); d.setAttribute("aria-labelledby", "kp-t");
-    d.innerHTML = `<p class="kp-t" id="kp-t">Amazonの<wbr>アプリでは、<wbr>Kindle本を<wbr>買えません</p><p>次のように<wbr>開くと、<wbr>ブラウザで<wbr>買えます。</p>`
-      + `<ol><li>下の<wbr>ボタンを、<wbr>指で<wbr>長押しする<span class="kp-a"><svg viewBox="0 0 32 40" aria-hidden="true"><path d="M11 23V6.500a3 3 0 0 1 6 0V18l8.600 2.200a4 4 0 0 1 2.900 4.500l-1.300 8.300a6 6 0 0 1-5.900 5h-6a6 6 0 0 1-5-2.700L3.900 26.500a2.500 2.500 0 0 1 3.800-3.200z"/></svg></span></li>`
-      + `<li>出てきた<wbr>一覧の<wbr><span class="kp-i"><b>「${tab}」</b>を<wbr>えらぶ</span><span class="kp-m" aria-hidden="true"><i>${tab}</i><i></i></span></li>`
-      + (SAFARI ? "" : `<li>画面の<wbr>${/iPhone.*CriOS/.test(UA) ? "下" : "はし"}に<wbr>ある、<wbr>数字の<wbr>入った<wbr><span class="kp-i">四角<span class="kp-n" aria-hidden="true">2</span>を</span><wbr>押して、<wbr>Amazonの<wbr>ページに<wbr>うつる</li>`)
-      + `</ol><p class="kp-f">Amazonの<wbr>アプリを<wbr>入れて<wbr>いない<wbr>ときは、<wbr>ボタンを<wbr>ふつうに<wbr>押しても<wbr>開きます。</p><p class="kp-x"><button type="button">とじる</button></p>`;
+    const no = `<p class="kp-t" id="kp-t">Amazonの<wbr>アプリでは、<wbr>Kindle本を<wbr>買えません</p>`, end = `<p class="kp-x"><button type="button">とじる</button></p>`;
+    d.innerHTML = INAPP
+      ? `${no}<p>この<wbr>ページを、<wbr>いつもの<wbr>ブラウザで<wbr>開くと<wbr>買えます。</p><ol>`
+        + (LINE ? `<li>下の<wbr>ボタンを<wbr>押す<span class="kp-a"><a href="${here.pathname + here.search}">いつもの<wbr>ブラウザで<wbr>開く</a></span></li>`
+          : `<li>この<wbr>アプリの<wbr>メニュー<wbr><span class="kp-i">（「…」や</span><wbr>共有の<wbr>マーク）から、<wbr><span class="kp-i"><b>「ブラウザで<wbr>開く」</b>か</span><wbr><span class="kp-i"><b>「${BR}で<wbr>開く」</b>を</span><wbr>えらぶ<span class="kp-m" aria-hidden="true"><i>${BR}で開く</i><i></i></span></li>`)
+        + `<li>開いた<wbr>ページで、<wbr>もう一度<wbr>Kindleの<wbr>ボタンを<wbr>押す</li></ol><p class="kp-f">Amazonの<wbr>アプリを<wbr>入れて<wbr>いない<wbr>ときは、<wbr>ここからでも<wbr>買えます。</p><p class="kp-a kp-b"></p>${end}`
+      : `${no}<p>次のように<wbr>開くと、<wbr>ブラウザで<wbr>買えます。</p>`
+        + `<ol><li>下の<wbr>ボタンを、<wbr>指で<wbr>長押しする<span class="kp-a kp-b"><svg viewBox="0 0 32 40" aria-hidden="true"><path d="M11 23V6.500a3 3 0 0 1 6 0V18l8.600 2.200a4 4 0 0 1 2.900 4.500l-1.300 8.300a6 6 0 0 1-5.900 5h-6a6 6 0 0 1-5-2.700L3.900 26.500a2.500 2.500 0 0 1 3.800-3.200z"/></svg></span></li>`
+        + `<li>出てきた<wbr>一覧の<wbr><span class="kp-i"><b>「${TAB}」</b>を<wbr>えらぶ</span><span class="kp-m" aria-hidden="true"><i>${TAB}</i><i></i></span></li>`
+        + (SAFARI ? "" : `<li>画面の<wbr>${/iPhone.*CriOS/.test(UA) ? "下" : "はし"}に<wbr>ある、<wbr>数字の<wbr>入った<wbr><span class="kp-i">四角<span class="kp-n" aria-hidden="true">2</span>を</span><wbr>押して、<wbr>Amazonの<wbr>ページに<wbr>うつる</li>`)
+        + `</ol><p class="kp-f"><span class="kp-i"><span class="kp-i">「${TAB}」が</span><wbr>出ない<wbr>ときは、<wbr>この<wbr>ページを<wbr>${OUT}<wbr>開いて<wbr>から、<wbr>もう一度<wbr>押して<wbr>ください。</span><wbr><span class="kp-i">Amazonの<wbr>アプリを<wbr>入れて<wbr>いない<wbr>ときは、<wbr>ボタンを<wbr>ふつうに<wbr>押しても<wbr>開きます。</span></p>${end}`;
     b.href = a.getAttribute("href"); b.rel = "sponsored noopener"; b.innerHTML = a.innerHTML; if (a.target) b.target = a.target;
-    d.querySelector(".kp-a").prepend(b);
+    d.querySelector(".kp-b").prepend(b);
     d.querySelector("button").addEventListener("click", () => { d.remove(); a.focus({ preventScroll: true }); });
     if (at.matches("li")) at.append(d); else at.after(d);
     d.focus({ preventScroll: true });
     d.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   }
-  if (IOS || /Android/.test(UA)) document.addEventListener("click", (e) => {
+  // まとめのページには、押す前から見える所にも一言出す（競合の「きんどう」のやり方）。パソコンと、アプリが入っていないと分かった端末には出さない
+  const SL = document.getElementById("sl-list");
+  if (SL && PHONE && !web()) SL.insertAdjacentHTML("beforebegin", `<p class="kp-l"><b>スマホで<wbr>Kindle本を<wbr>買うとき</b>Amazonの<wbr>アプリでは<wbr>買えません。<wbr><span class="kp-i">${INAPP ? `この<wbr>ページを<wbr>${OUT}<wbr>開いてから、<wbr>ボタンを<wbr>押して<wbr>ください。` : `ボタンを<wbr>長押しして、<wbr><span class="kp-i">「${TAB}」を</span><wbr>えらんで<wbr>ください。`}</span></p>`);
+  if (PHONE) document.addEventListener("click", (e) => {
     const a = e.target.closest?.("a[href]");
     if (!a || !/amazon\.co\.jp\/(?:s\?.*digital-text|kindle-dbs\/|b\?node=)/.test(a.href)) return;
     if (a.closest(".kp") || web()) { gone = a.target ? null : a; return; } // 別のタブで開く形は、見分けられないので覚えない
@@ -183,6 +196,9 @@
 .kp-n { display: inline-grid; place-items: center; inline-size: 26px; block-size: 26px; margin-inline: 6px; border: 2px solid #333; border-radius: 6px; font-size: .875rem; font-weight: 700; line-height: 1; vertical-align: -4px; }
 .kp .kp-f { font-size: .8125rem; color: #5f5f5f; line-height: 1.6; }
 .kp .kp-x { text-align: end; }
+.kp p.kp-b { margin-block: 8px 0; }
+.kp-l { margin: 0 0 14px; padding: 10px 12px; border-radius: 8px; background: #eef5f0; font-size: .875rem; line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere; }
+.kp-l b { display: block; color: #1f6b4a; }
 .kp-x button { min-block-size: 44px; padding: 0 6px; border: 0; background: none; color: #1f6b4a; font: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .slb { background: #fdf1e0; border-radius: 8px; padding: 12px 14px 4px; margin-block: 4px 14px; min-inline-size: 0; }
 .slb h2 { margin: 0 0 6px; padding: 0; border: 0; background: none; font-size: 15px; line-height: 1.5; }
