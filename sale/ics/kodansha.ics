@@ -8,7 +8,7 @@ UID:one-end-kodansha-2026-12-31@kyomi-no-tane.github.io
 DTSTAMP:20261231T030500Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:きょうまで｜値引き：『進撃の巨人』1〜3巻など10
+SUMMARY:きょうまで｜値引き：『進撃の巨人』1〜3巻など12
  作品（講談社の年末セール）
 DESCRIPTION:講談社「冬電書2027」年末読み納めセール\n『進
  撃の巨人』値引き 1〜3巻\n『ちはやふる』値引き 1〜3巻
@@ -16,15 +16,17 @@ DESCRIPTION:講談社「冬電書2027」年末読み納めセール\n『進
  カンタービレ』値引き 1〜3巻\n『DAYS』値引き 1〜3巻\n『
  ベイビーステップ』値引き 1〜3巻\n『修羅の刻』値引き
   1〜3巻\n『虚構推理』値引き 1〜3巻\n『ゆびさきと恋々
- 』値引き 1〜2巻\n『盤上のオリオン』値引き 1〜3巻\nく
- わしく: https://kyomi-no-tane.github.io/sale/#kodansha
+ 』値引き 1〜2巻\n『盤上のオリオン』値引き 1〜3巻\n『
+ 東京卍リベンジャーズ』値引き 一部の巻\n『不滅のあ
+ なたへ』値引き 一部の巻\nくわしく: https://kyomi-no-tane.gi
+ thub.io/sale/#kodansha
 URL:https://kyomi-no-tane.github.io/sale/#kodansha
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT5H
 DESCRIPTION:きょうまで｜値引き：『進撃の巨人』1〜3巻な
- ど10作品（講談社の年末セール）
+ ど12作品（講談社の年末セール）
 END:VALARM
 END:VEVENT
 END:VCALENDAR

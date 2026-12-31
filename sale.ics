@@ -14,7 +14,7 @@ UID:end-kodansha-2026-12-31@kyomi-no-tane.github.io
 DTSTAMP:20261231T085000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:きょうまで｜値引き：『進撃の巨人』1〜3巻など10
+SUMMARY:きょうまで｜値引き：『進撃の巨人』1〜3巻など12
  作品（講談社の年末セール）
 DESCRIPTION:講談社「冬電書2027」年末読み納めセール\n『進
  撃の巨人』値引き 1〜3巻\n『ちはやふる』値引き 1〜3巻
@@ -22,8 +22,10 @@ DESCRIPTION:講談社「冬電書2027」年末読み納めセール\n『進
  カンタービレ』値引き 1〜3巻\n『DAYS』値引き 1〜3巻\n『
  ベイビーステップ』値引き 1〜3巻\n『修羅の刻』値引き
   1〜3巻\n『虚構推理』値引き 1〜3巻\n『ゆびさきと恋々
- 』値引き 1〜2巻\n『盤上のオリオン』値引き 1〜3巻\nく
- わしく: https://kyomi-no-tane.github.io/sale/#kodansha
+ 』値引き 1〜2巻\n『盤上のオリオン』値引き 1〜3巻\n『
+ 東京卍リベンジャーズ』値引き 一部の巻\n『不滅のあ
+ なたへ』値引き 一部の巻\nくわしく: https://kyomi-no-tane.gi
+ thub.io/sale/#kodansha
 URL:https://kyomi-no-tane.github.io/sale/#kodansha
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -48,13 +50,27 @@ URL:https://kyomi-no-tane.github.io/sale/#afternoon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:end-abyss-2027-01-03@kyomi-no-tane.github.io
+DTSTAMP:20261231T085000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:きょうまで｜『メイドインアビス』値引き 1〜15巻
+DESCRIPTION:『メイドインアビス』電子書籍版特別セール\n
+ 『メイドインアビス』値引き 1〜15巻\nくわしく: https://k
+ yomi-no-tane.github.io/sale/#abyss
+URL:https://kyomi-no-tane.github.io/sale/#abyss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:end-kadokawa-2027-01-07@kyomi-no-tane.github.io
 DTSTAMP:20261231T085000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:きょうまで｜カドカワ祭ニューイヤー2027 第1弾
-DESCRIPTION:カドカワ祭ニューイヤー2027 第1弾\nくわしく: ht
- tps://kyomi-no-tane.github.io/sale/#kadokawa
+SUMMARY:きょうまで｜値引き：『異世界おじさん』など2作
+ 品（KADOKAWAのセール）
+DESCRIPTION:カドカワ祭ニューイヤー2027 第1弾\n『異世界お
+ じさん』値引き 1冊\n『令和のダラさん』値引き 1冊\nく
+ わしく: https://kyomi-no-tane.github.io/sale/#kadokawa
 URL:https://kyomi-no-tane.github.io/sale/#kadokawa
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -116,12 +132,12 @@ DTSTAMP:20261231T085000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:きょうまで｜値引き：『ふしぎの国のバード』1〜
- 14巻など3作品（『ハルタ』のセール）
+ 14巻など4作品（『ハルタ』のセール）
 DESCRIPTION:KADOKAWA 年末年始ハルタ尽くしフェア 第1弾\n『
  ふしぎの国のバード』値引き 1〜14巻\n『本なら売るほ
  ど』値引き 1〜3巻\n『碧いホルスの瞳 -男装の女王の物
- 語-』値引き 全9巻\nくわしく: https://kyomi-no-tane.github.io/sa
- le/#kd-haruta
+ 語-』値引き 全9巻\n『ウスズミの果て』値引き 1冊\nく
+ わしく: https://kyomi-no-tane.github.io/sale/#kd-haruta
 URL:https://kyomi-no-tane.github.io/sale/#kd-haruta
 TRANSP:TRANSPARENT
 END:VEVENT

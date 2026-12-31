@@ -8,15 +8,18 @@ UID:one-end-kadokawa-2027-01-07@kyomi-no-tane.github.io
 DTSTAMP:20261231T030500Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:きょうまで｜カドカワ祭ニューイヤー2027 第1弾
-DESCRIPTION:カドカワ祭ニューイヤー2027 第1弾\nくわしく: ht
- tps://kyomi-no-tane.github.io/sale/#kadokawa
+SUMMARY:きょうまで｜値引き：『異世界おじさん』など2作
+ 品（KADOKAWAのセール）
+DESCRIPTION:カドカワ祭ニューイヤー2027 第1弾\n『異世界お
+ じさん』値引き 1冊\n『令和のダラさん』値引き 1冊\nく
+ わしく: https://kyomi-no-tane.github.io/sale/#kadokawa
 URL:https://kyomi-no-tane.github.io/sale/#kadokawa
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT5H
-DESCRIPTION:きょうまで｜カドカワ祭ニューイヤー2027 第1弾
+DESCRIPTION:きょうまで｜値引き：『異世界おじさん』など
+ 2作品（KADOKAWAのセール）
 END:VALARM
 END:VEVENT
 END:VCALENDAR

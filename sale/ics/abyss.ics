@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-abyss-2027-01-03@kyomi-no-tane.github.io
+DTSTAMP:20261231T102000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:きょうまで｜『メイドインアビス』値引き 1〜15巻
+DESCRIPTION:『メイドインアビス』電子書籍版特別セール\n
+ 『メイドインアビス』値引き 1〜15巻\nくわしく: https://k
+ yomi-no-tane.github.io/sale/#abyss
+URL:https://kyomi-no-tane.github.io/sale/#abyss
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜『メイドインアビス』値引き 1〜1
+ 5巻
+END:VALARM
+END:VEVENT
+END:VCALENDAR

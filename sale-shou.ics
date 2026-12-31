@@ -40,17 +40,6 @@ URL:https://kyomi-no-tane.github.io/sale/#afternoon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:end-kadokawa-2027-01-07@kyomi-no-tane.github.io
-DTSTAMP:20261231T085000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:きょうまで｜カドカワ祭ニューイヤー2027 第1弾
-DESCRIPTION:カドカワ祭ニューイヤー2027 第1弾\nくわしく: ht
- tps://kyomi-no-tane.github.io/sale/#kadokawa
-URL:https://kyomi-no-tane.github.io/sale/#kadokawa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:end-hatsuuri-2027-01-07@kyomi-no-tane.github.io
 DTSTAMP:20261231T085000Z
 DTSTART;VALUE=DATE:20270107
