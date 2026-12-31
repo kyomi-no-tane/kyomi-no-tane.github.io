@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-sg-cheese-2027-01-06@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:きょうまで｜無料：『カノジョは嘘を愛しすぎて
+ る』1〜7巻など2作品
+DESCRIPTION:小学館『Cheese!』30周年記念フェア\n『カノジョ
+ は嘘を愛しすぎてる』無料 1〜7巻\n『ぴんとこな』無料
+  1〜5巻\nくわしく: https://kyomi-no-tane.github.io/sale/#sg-cheese
+URL:https://kyomi-no-tane.github.io/sale/#sg-cheese
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜無料：『カノジョは嘘を愛しすぎ
+ てる』1〜7巻など2作品
+END:VALARM
+END:VEVENT
+END:VCALENDAR

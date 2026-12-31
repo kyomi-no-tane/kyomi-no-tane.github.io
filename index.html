@@ -657,7 +657,7 @@ function fillIntro(w) {
     if (x[1]) { box.innerHTML = `<span>どんな作品？</span><p>${esc((x[1].match(/[^。]*。/g) || [x[1]]).slice(0, 2).join(""))}</p>`; box.hidden = false; }
     if (lk) { lk.href = WORK_BASE + x[0] + "/"; lk.hidden = false; }
     // いまセールや無料公開があれば、ボタンの上に出す（中身は /sale.js。作品の漫画がセールのときは、漫画の形を開いているときだけ）
-    const sb = dlg.querySelector("#w-sale"), r = window.kyomiSale && (isBook(w.k) || /ゲーム/.test(w.k)) ? window.kyomiSale(x[0]) : null;
+    const sb = dlg.querySelector("#w-sale"), r = window.kyomiSale && (isBook(w.k) || /ゲーム|アニメ/.test(w.k)) ? window.kyomiSale(x[0], true, /アニメ/.test(w.k)) : null;
     if (sb && r && (r.box || r.rest)) {
       const k = r.kindle && amz(w) ? `<p><a class="amz ab" href="${esc(amz(w).replace("&i=stripbooks", "&i=digital-text"))}" rel="sponsored noopener" target="_blank">Kindle版を探す<small>（広告）</small></a></p>` : "";
       sb.innerHTML = (r.box ? `<div class="sl">${r.box}${k}${r.src}</div>` : "") + r.rest;
@@ -1261,6 +1261,9 @@ if (AMZ_TAG) { document.getElementById("amznote").hidden = false; document.getEl
 // 単元のページから「?unit=単元ID」で来たときは、その単元を選んだ状態で開く
 let startUnit = "";
 try { startUnit = new URLSearchParams(location.search).get("unit") || ""; } catch (e) { /* 読めなければふつうに開く */ }
+// セールのまとめから「?q=言葉」で来たときは、その言葉で探す
+let startQ = "";
+try { startQ = (new URLSearchParams(location.search).get("q") || "").trim().slice(0, 40); } catch (e) { /* 読めなければふつうに開く */ }
 let sharedList = "";
 try { sharedList = new URLSearchParams(location.search).get("list") || ""; } catch (e) { /* 読めなければふつうに開く */ }
 renderMyHome();
@@ -1353,7 +1356,9 @@ if (sharedList) {
   for (const [n, t] of Object.entries(RENAMED)) if (MARKS.shared.has(hashN(n))) MARKS.shared.add(hashN(t));
   F.mine = "shared"; render();
 }
-else if (startUnit && UM[startUnit]) pickUnit(startUnit, true); else render();
+else if (startUnit && UM[startUnit]) pickUnit(startUnit, true);
+else if (startQ) { qInput.value = startQ; setQ(startQ); render(); loadIkeys(); document.getElementById("count").scrollIntoView({ block: "start" }); }
+else render();
 document.documentElement.classList.remove("wait");
 }
 </script>

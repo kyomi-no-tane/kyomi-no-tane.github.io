@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-kobunsha-2027-01-06@kyomi-no-tane.github.io
+DTSTAMP:20261231T040000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:きょうまで｜値引き：『クリスマス・キャロル』
+ など29作品（光文社古典新訳文庫のセール）
+DESCRIPTION:光文社古典新訳文庫20周年記念 年末年始スーパ
+ ー割引\n『クリスマス・キャロル』値引き 光文社古典
+ 新訳文庫版\n『星の王子さま』値引き 光文社古典新訳
+ 文庫版『ちいさな王子』\n『宝島』値引き 光文社古典
+ 新訳文庫版\n『八十日間世界一周』値引き 上下巻\n『地
+ 底旅行』値引き 光文社古典新訳文庫版\n『十五少年漂
+ 流記』値引き 光文社古典新訳文庫版\n『ロビンソン・
+ クルーソー』値引き 光文社古典新訳文庫版\n『ハック
+ ルベリー・フィンの冒険』値引き 上下巻\n『秘密の花
+ 園』値引き 光文社古典新訳文庫版\n『小公子』値引き 
+ 光文社古典新訳文庫版\n『黒馬物語』値引き 光文社古
+ 典新訳文庫版\n『オズの魔法使い』値引き 光文社古典
+ 新訳文庫版\nほか17作品\nくわしく: https://kyomi-no-tane.githu
+ b.io/sale/#kobunsha
+URL:https://kyomi-no-tane.github.io/sale/#kobunsha
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜値引き：『クリスマス・キャロル
+ 』など29作品（光文社古典新訳文庫のセール）
+END:VALARM
+END:VEVENT
+END:VCALENDAR

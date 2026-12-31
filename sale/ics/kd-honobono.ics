@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-kd-honobono-2027-01-10@kyomi-no-tane.github.io
+DTSTAMP:20261231T040000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:きょうまで｜無料：『チーズスイートホーム』1〜
+ 3巻など6作品
+DESCRIPTION:講談社「冬電書2027」の無料お試し版（ほのぼ
+ のマンガ）\n『チーズスイートホーム』無料 1〜3巻\n『
+ いとしのムーコ』無料 1〜3巻\n『とりぱん』無料 1〜3巻
+ \n『ふらいんぐうぃっち』無料 1〜3巻\n『ホクサイと飯
+ さえあれば』無料 1〜2巻\n『黄色い本』無料 1冊\nくわ
+ しく: https://kyomi-no-tane.github.io/sale/#kd-honobono
+URL:https://kyomi-no-tane.github.io/sale/#kd-honobono
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜無料：『チーズスイートホーム』
+ 1〜3巻など6作品
+END:VALARM
+END:VEVENT
+END:VCALENDAR

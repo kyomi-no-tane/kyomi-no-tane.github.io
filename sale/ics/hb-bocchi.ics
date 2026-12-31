@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-hb-bocchi-2027-01-06@kyomi-no-tane.github.io
+DTSTAMP:20261231T040000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:きょうまで｜『ぼっち・ざ・ろっく!』無料 1〜3巻
+ 、値引き 1〜3巻
+DESCRIPTION:芳文社 FUZコミックスの新刊キャンペーン\n『ぼ
+ っち・ざ・ろっく!』無料 1〜3巻、値引き 1〜3巻\nくわ
+ しく: https://kyomi-no-tane.github.io/sale/#hb-bocchi
+URL:https://kyomi-no-tane.github.io/sale/#hb-bocchi
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜『ぼっち・ざ・ろっく!』無料 1〜
+ 3巻、値引き 1〜3巻
+END:VALARM
+END:VEVENT
+END:VCALENDAR

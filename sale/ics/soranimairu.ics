@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-soranimairu-2027-01-10@kyomi-no-tane.github.io
+DTSTAMP:20261231T040000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:きょうまで｜『宙に参る』値引き 1〜6巻
+DESCRIPTION:『宙に参る』完結記念のセール\n『宙に参る』
+ 値引き 1〜6巻\nくわしく: https://kyomi-no-tane.github.io/sale/#so
+ ranimairu
+URL:https://kyomi-no-tane.github.io/sale/#soranimairu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜『宙に参る』値引き 1〜6巻
+END:VALARM
+END:VEVENT
+END:VCALENDAR

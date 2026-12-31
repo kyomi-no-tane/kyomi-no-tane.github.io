@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-kd-shinkan-2027-01-04@kyomi-no-tane.github.io
+DTSTAMP:20261231T040000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:きょうまで｜無料：『ブルーピリオド』1〜2巻な
+ ど6作品
+DESCRIPTION:講談社「冬電書2027」の無料お試し版（アフタ
+ ヌーン・モーニング）\n『ブルーピリオド』無料 1〜2巻
+ \n『おおきく振りかぶって』無料 1〜2巻\n『宝石の国』
+ 無料 1〜2巻\n『ダーウィン事変』無料 1〜3巻\n『ヴィン
+ ランド・サガ』無料 1〜3巻\n『ピアノの森』無料 1〜3巻
+ \nくわしく: https://kyomi-no-tane.github.io/sale/#kd-shinkan
+URL:https://kyomi-no-tane.github.io/sale/#kd-shinkan
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜無料：『ブルーピリオド』1〜2巻
+ など6作品
+END:VALARM
+END:VEVENT
+END:VCALENDAR

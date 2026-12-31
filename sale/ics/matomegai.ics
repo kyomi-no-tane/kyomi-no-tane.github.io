@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-matomegai-2027-01-14@kyomi-no-tane.github.io
+DTSTAMP:20261231T030500Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:きょうまで｜Kindle本 冬の読書応援まとめ買いキャ
+ ンペーン
+DESCRIPTION:Kindle本 冬の読書応援まとめ買いキャンペーン\n
+ くわしく: https://kyomi-no-tane.github.io/sale/#matomegai
+URL:https://kyomi-no-tane.github.io/sale/#matomegai
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜Kindle本 冬の読書応援まとめ買い
+ キャンペーン
+END:VALARM
+END:VEVENT
+END:VCALENDAR

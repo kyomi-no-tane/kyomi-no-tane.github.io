@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-magapoke-2027-01-06@kyomi-no-tane.github.io
+DTSTAMP:20261231T030500Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:きょうまで｜『メダリスト』無料 3巻まで
+DESCRIPTION:『メダリスト』が3巻まで無料\n『メダリスト』
+ 無料 3巻まで\nくわしく: https://kyomi-no-tane.github.io/sale/#mag
+ apoke
+URL:https://kyomi-no-tane.github.io/sale/#magapoke
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜『メダリスト』無料 3巻まで
+END:VALARM
+END:VEVENT
+END:VCALENDAR

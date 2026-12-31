@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-yt-miburo-2027-01-22@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:きょうまで｜『青のミブロ』無料 アニメ第2期の
+ 全14話
+DESCRIPTION:アニメ『青のミブロ』第2期の無料配信\n『青の
+ ミブロ』無料 アニメ第2期の全14話\nくわしく: https://kyom
+ i-no-tane.github.io/sale/#yt-miburo
+URL:https://kyomi-no-tane.github.io/sale/#yt-miburo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜『青のミブロ』無料 アニメ第2期
+ の全14話
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-sq-kusuriya-2027-01-31@kyomi-no-tane.github.io
+DTSTAMP:20261231T040000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:きょうまで｜『薬屋のひとりごと』無料 1〜3巻、
+ 値引き 1〜10巻
+DESCRIPTION:『薬屋のひとりごと』映画公開記念\n『薬屋の
+ ひとりごと』無料 1〜3巻、値引き 1〜10巻\nくわしく: htt
+ ps://kyomi-no-tane.github.io/sale/#sq-kusuriya
+URL:https://kyomi-no-tane.github.io/sale/#sq-kusuriya
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜『薬屋のひとりごと』無料 1〜3巻
+ 、値引き 1〜10巻
+END:VALARM
+END:VEVENT
+END:VCALENDAR

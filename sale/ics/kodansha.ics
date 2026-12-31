@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-kodansha-2026-12-31@kyomi-no-tane.github.io
+DTSTAMP:20261231T030500Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:きょうまで｜値引き：『ちはやふる』1〜3巻など9
+ 作品（講談社の年末セール）
+DESCRIPTION:講談社「冬電書2027」年末読み納めセール\n『ち
+ はやふる』値引き 1〜3巻\n『ダイヤのA』値引き 1〜3巻
+ と『act2』1〜3巻\n『のだめカンタービレ』値引き 1〜3巻
+ \n『DAYS』値引き 1〜3巻\n『ベイビーステップ』値引き 1
+ 〜3巻\n『修羅の刻』値引き 1〜3巻\n『虚構推理』値引き
+  1〜3巻\n『ゆびさきと恋々』値引き 1〜2巻\n『盤上のオ
+ リオン』値引き 1〜3巻\nくわしく: https://kyomi-no-tane.github
+ .io/sale/#kodansha
+URL:https://kyomi-no-tane.github.io/sale/#kodansha
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜値引き：『ちはやふる』1〜3巻な
+ ど9作品（講談社の年末セール）
+END:VALARM
+END:VEVENT
+END:VCALENDAR

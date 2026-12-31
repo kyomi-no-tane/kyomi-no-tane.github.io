@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-hayakawa-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20261231T040000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜値引き：『同志少女よ、敵を撃て』
+ など7作品（早川書房のセール）
+DESCRIPTION:ハヤカワ年末年始リレーセール 第2弾\n『同志
+ 少女よ、敵を撃て』値引き 1冊\n『アンドロメダ病原体
+ 』値引き 1冊\n『夜中に犬に起こった奇妙な事件』値引
+ き 1冊\n『時の娘』値引き 1冊\n『ソロモンの指環』値引
+ き 1冊\n『ホット・ゾーン』値引き 1冊\n『スプーンと元
+ 素周期表』値引き 1冊\nくわしく: https://kyomi-no-tane.github.
+ io/sale/#hayakawa
+URL:https://kyomi-no-tane.github.io/sale/#hayakawa
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜値引き：『同志少女よ、敵を撃て
+ 』など7作品（早川書房のセール）
+END:VALARM
+END:VEVENT
+END:VCALENDAR

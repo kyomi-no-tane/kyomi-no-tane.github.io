@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-hatsuuri-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20261231T030500Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜Amazonの初売り
+DESCRIPTION:Amazonの初売り\nくわしく: https://kyomi-no-tane.github.
+ io/sale/#hatsuuri
+URL:https://kyomi-no-tane.github.io/sale/#hatsuuri
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜Amazonの初売り
+END:VALARM
+END:VEVENT
+END:VCALENDAR

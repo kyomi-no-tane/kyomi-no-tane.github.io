@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-yomeruba-jikanwari-2027-01-31@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:きょうまで｜『時間割男子』の1巻を、まるごと無
+ 料公開
+DESCRIPTION:『時間割男子』の1巻を、まるごと無料公開\nく
+ わしく: https://kyomi-no-tane.github.io/sale/#yomeruba-jikanwari
+URL:https://kyomi-no-tane.github.io/sale/#yomeruba-jikanwari
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜『時間割男子』の1巻を、まるご
+ と無料公開
+END:VALARM
+END:VEVENT
+END:VCALENDAR

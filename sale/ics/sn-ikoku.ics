@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-sn-ikoku-2027-01-13@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:きょうまで｜『違国日記』無料 1〜3巻、値引き 全
+ 11巻
+DESCRIPTION:祥伝社 年末年始の人気作フェア\n『違国日記』
+ 無料 1〜3巻、値引き 全11巻\nくわしく: https://kyomi-no-tane.
+ github.io/sale/#sn-ikoku
+URL:https://kyomi-no-tane.github.io/sale/#sn-ikoku
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜『違国日記』無料 1〜3巻、値引き
+  全11巻
+END:VALARM
+END:VEVENT
+END:VCALENDAR

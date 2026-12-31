@@ -1,0 +1,337 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:セールの終わる日（興味のたね・小学生）
+X-WR-TIMEZONE:Asia/Tokyo
+X-WR-CALDESC:漫画・学習漫画・児童書の電子版のセールと
+ 、期間限定の無料公開が終わる日
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:end-kodansha-2026-12-31@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:きょうまで｜値引き：『ちはやふる』1〜3巻など4
+ 作品（講談社の年末セール）
+DESCRIPTION:講談社「冬電書2027」年末読み納めセール\n『ち
+ はやふる』値引き 1〜3巻\n『ダイヤのA』値引き 1〜3巻
+ と『act2』1〜3巻\n『DAYS』値引き 1〜3巻\n『盤上のオリオ
+ ン』値引き 1〜3巻\nくわしく: https://kyomi-no-tane.github.io/sa
+ le/#kodansha
+URL:https://kyomi-no-tane.github.io/sale/#kodansha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-afternoon-2027-01-04@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:きょうまで｜値引き：『メダリスト』1〜4巻など4
+ 作品（講談社『アフタヌーン』のフェア）
+DESCRIPTION:アフタヌーン40周年ありがとうフェア\n『メダ
+ リスト』値引き 1〜4巻\n『おおきく振りかぶって』値引
+ き 1〜3巻\n『宙のまにまに』値引き 1〜3巻\n『ぼくらの
+ よあけ』値引き 1巻\nくわしく: https://kyomi-no-tane.github.io/
+ sale/#afternoon
+URL:https://kyomi-no-tane.github.io/sale/#afternoon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-kd-hit-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜無料：『宇宙兄弟』1〜3巻など5作品
+DESCRIPTION:講談社「冬電書2027」の無料お試し版（ヒット
+ 作・お仕事・アニメ化）\n『宇宙兄弟』無料 1〜3巻\n『
+ メダリスト』無料 1〜3巻\n『ちいかわ』無料 1〜2巻\n『
+ とんがり帽子のアトリエ』無料 1巻\n『税金で買った本
+ 』無料 1〜3巻\nくわしく: https://kyomi-no-tane.github.io/sale/#kd
+ -hit
+URL:https://kyomi-no-tane.github.io/sale/#kd-hit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-kd-honobono-2027-01-10@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:きょうまで｜無料：『チーズスイートホーム』1〜
+ 3巻など5作品
+DESCRIPTION:講談社「冬電書2027」の無料お試し版（ほのぼ
+ のマンガ）\n『チーズスイートホーム』無料 1〜3巻\n『
+ いとしのムーコ』無料 1〜3巻\n『とりぱん』無料 1〜3巻
+ \n『ふらいんぐうぃっち』無料 1〜3巻\n『ホクサイと飯
+ さえあれば』無料 1〜2巻\nくわしく: https://kyomi-no-tane.git
+ hub.io/sale/#kd-honobono
+URL:https://kyomi-no-tane.github.io/sale/#kd-honobono
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-kd-shinkan-2027-01-04@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:きょうまで｜無料：『おおきく振りかぶって』1〜
+ 2巻など2作品
+DESCRIPTION:講談社「冬電書2027」の無料お試し版（アフタ
+ ヌーン・モーニング）\n『おおきく振りかぶって』無料
+  1〜2巻\n『ピアノの森』無料 1〜3巻\nくわしく: https://kyo
+ mi-no-tane.github.io/sale/#kd-shinkan
+URL:https://kyomi-no-tane.github.io/sale/#kd-shinkan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-kd-josei-2027-01-12@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:きょうまで｜無料：『ちはやふる』1〜3巻など2作
+ 品
+DESCRIPTION:講談社「冬電書2027」の無料お試し版（女性コ
+ ミックなど）\n『ちはやふる』無料 1〜3巻\n『図書館の
+ 大魔術師』無料 1〜2巻\nくわしく: https://kyomi-no-tane.github
+ .io/sale/#kd-josei
+URL:https://kyomi-no-tane.github.io/sale/#kd-josei
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-kadokawa-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜値引き：『日本の歴史』全16巻と別
+ 巻5冊など54作品（KADOKAWAのセール）
+DESCRIPTION:カドカワ祭ニューイヤー2027\n『日本の歴史』値
+ 引き 全16巻と別巻5冊\n『世界の歴史』値引き 全20巻と
+ 別巻2冊\n『どっちが強い!?』値引き 47冊と関連シリーズ
+ \n『恐竜キングダム』値引き 1〜12巻\n『空想科学学園』
+ 値引き 4冊\n『のびーる国語 ことわざ』値引き 1冊\n『
+ のびーる国語 百人一首』値引き 1冊\n『のびーる国語 
+ 無敵の語彙力 分かると差がつく言葉1000』値引き 1冊\n
+ 『のびーる理科 天体と気象 地球・宇宙・天気・自然』
+ 値引き 1冊\n『のびーる理科 エネルギー 音・光・電気
+ ・力』値引き 1冊\n『のびーる理科 化学 空気と水・燃
+ 焼・水溶液・気体』値引き 1冊\n『のびーる社会 政治の
+ しくみ 憲法・選挙・国際社会他』値引き 1冊\nほか42作
+ 品\nくわしく: https://kyomi-no-tane.github.io/sale/#kadokawa
+URL:https://kyomi-no-tane.github.io/sale/#kadokawa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-sc-bunch-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜『沖縄で好きになった子が方言すぎ
+ てツラすぎる』無料 1〜2巻、値引き 3〜7巻
+DESCRIPTION:新潮社 バンチコミックスの注目作品フェア\n『
+ 沖縄で好きになった子が方言すぎてツラすぎる』無料 1
+ 〜2巻、値引き 3〜7巻\nくわしく: https://kyomi-no-tane.github.i
+ o/sale/#sc-bunch
+URL:https://kyomi-no-tane.github.io/sale/#sc-bunch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-atashinchi-2027-01-10@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:きょうまで｜『あたしンち』値引き 『ベスト』1
+ 〜10巻と『SUPER』1〜4巻
+DESCRIPTION:『あたしンち』の割引キャンペーン\n『あたし
+ ンち』値引き 『ベスト』1〜10巻と『SUPER』1〜4巻\nくわ
+ しく: https://kyomi-no-tane.github.io/sale/#atashinchi
+URL:https://kyomi-no-tane.github.io/sale/#atashinchi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-kobunsha-2027-01-06@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:きょうまで｜値引き：『クリスマス・キャロル』
+ など14作品（光文社古典新訳文庫のセール）
+DESCRIPTION:光文社古典新訳文庫20周年記念 年末年始スーパ
+ ー割引\n『クリスマス・キャロル』値引き 光文社古典
+ 新訳文庫版\n『星の王子さま』値引き 光文社古典新訳
+ 文庫版『ちいさな王子』\n『宝島』値引き 光文社古典
+ 新訳文庫版\n『八十日間世界一周』値引き 上下巻\n『地
+ 底旅行』値引き 光文社古典新訳文庫版\n『十五少年漂
+ 流記』値引き 光文社古典新訳文庫版\n『ロビンソン・
+ クルーソー』値引き 光文社古典新訳文庫版\n『秘密の
+ 花園』値引き 光文社古典新訳文庫版\n『小公子』値引
+ き 光文社古典新訳文庫版\n『黒馬物語』値引き 光文社
+ 古典新訳文庫版\n『オズの魔法使い』値引き 光文社古
+ 典新訳文庫版\n『ナルニア国物語』値引き 全7巻\nほか2
+ 作品\nくわしく: https://kyomi-no-tane.github.io/sale/#kobunsha
+URL:https://kyomi-no-tane.github.io/sale/#kobunsha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-arukikata-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜『地球の歩き方 宇宙兄弟』値引き 
+ この1冊
+DESCRIPTION:地球の歩き方 クリスマス・年末年始セール\n『
+ 地球の歩き方 宇宙兄弟』値引き 1冊\nくわしく: https://ky
+ omi-no-tane.github.io/sale/#arukikata
+URL:https://kyomi-no-tane.github.io/sale/#arukikata
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-kindle-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜Kindle本 年末年始セール
+DESCRIPTION:Kindle本 年末年始セール\nくわしく: https://kyomi-no
+ -tane.github.io/sale/#kindle
+URL:https://kyomi-no-tane.github.io/sale/#kindle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-survival-himaraya-2026-12-31@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:きょうまで｜『ヒマラヤのサバイバル』無料 1巻
+DESCRIPTION:『ヒマラヤのサバイバル1』を1冊まるごと無料
+ 公開\n『ヒマラヤのサバイバル』無料 1巻\nくわしく: htt
+ ps://kyomi-no-tane.github.io/sale/#survival-himaraya
+URL:https://kyomi-no-tane.github.io/sale/#survival-himaraya
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-survival-angkor-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜『アンコール・ワットのサバイバル
+ 』無料 1巻
+DESCRIPTION:『アンコール・ワットのサバイバル1』を1冊ま
+ るごと無料公開\n『アンコール・ワットのサバイバル』
+ 無料 1巻\nくわしく: https://kyomi-no-tane.github.io/sale/#survival-
+ angkor
+URL:https://kyomi-no-tane.github.io/sale/#survival-angkor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:start-survival-angkor-2027-01-01@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:きょうから｜『アンコール・ワットのサバイバル
+ 』無料 1巻
+DESCRIPTION:『アンコール・ワットのサバイバル1』を1冊ま
+ るごと無料公開\n『アンコール・ワットのサバイバル』
+ 無料 1巻\nくわしく: https://kyomi-no-tane.github.io/sale/#survival-
+ angkor
+URL:https://kyomi-no-tane.github.io/sale/#survival-angkor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-magapoke-2027-01-06@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:きょうまで｜『メダリスト』無料 3巻まで
+DESCRIPTION:『メダリスト』が3巻まで無料\n『メダリスト』
+ 無料 3巻まで\nくわしく: https://kyomi-no-tane.github.io/sale/#mag
+ apoke
+URL:https://kyomi-no-tane.github.io/sale/#magapoke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-webry-2027-01-12@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:きょうまで｜『MAJOR 2nd』無料 一部の巻
+DESCRIPTION:サンデーうぇぶりの年末年始の無料開放\n『MAJO
+ R 2nd』無料 一部の巻\nくわしく: https://kyomi-no-tane.github.io
+ /sale/#webry
+URL:https://kyomi-no-tane.github.io/sale/#webry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-nintendo-2027-01-11@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:きょうまで｜値引き：『太鼓の達人 ドンダフルフ
+ ェスティバル』ダウンロード版など4作品
+DESCRIPTION:ニンテンドーeショップの新春セール\n『太鼓の
+ 達人 ドンダフルフェスティバル』値引き ダウンロード
+ 版\n『Minecraft』値引き ダウンロード版\n『桃太郎電鉄2 
+ 〜あなたの町も きっとある〜』値引き ダウンロード版
+ \n『A列車で行こう はじまる観光計画』値引き ダウンロ
+ ード版\nくわしく: https://kyomi-no-tane.github.io/sale/#nintendo
+URL:https://kyomi-no-tane.github.io/sale/#nintendo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-hatsuuri-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜Amazonの初売り
+DESCRIPTION:Amazonの初売り\nくわしく: https://kyomi-no-tane.github.
+ io/sale/#hatsuuri
+URL:https://kyomi-no-tane.github.io/sale/#hatsuuri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:start-hatsuuri-2027-01-03@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:きょうから｜Amazonの初売り
+DESCRIPTION:Amazonの初売り\nくわしく: https://kyomi-no-tane.github.
+ io/sale/#hatsuuri
+URL:https://kyomi-no-tane.github.io/sale/#hatsuuri
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-kd-haruta-2027-01-05@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:きょうまで｜『ふしぎの国のバード』値引き 1〜14
+ 巻
+DESCRIPTION:KADOKAWA 年末年始ハルタ尽くしフェア 第1弾\n『
+ ふしぎの国のバード』値引き 1〜14巻\nくわしく: https://k
+ yomi-no-tane.github.io/sale/#kd-haruta
+URL:https://kyomi-no-tane.github.io/sale/#kd-haruta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-sg-sunday-2027-01-05@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:きょうまで｜『最上の命医』無料 1〜3巻
+DESCRIPTION:小学館 少年サンデー漫画特集\n『最上の命医』
+ 無料 1〜3巻\nくわしく: https://kyomi-no-tane.github.io/sale/#sg-su
+ nday
+URL:https://kyomi-no-tane.github.io/sale/#sg-sunday
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-yomeruba-jikanwari-2027-01-31@kyomi-no-tane.github.io
+DTSTAMP:20261231T042000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:きょうまで｜『時間割男子』の1巻を、まるごと無
+ 料公開
+DESCRIPTION:『時間割男子』の1巻を、まるごと無料公開\nく
+ わしく: https://kyomi-no-tane.github.io/sale/#yomeruba-jikanwari
+URL:https://kyomi-no-tane.github.io/sale/#yomeruba-jikanwari
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

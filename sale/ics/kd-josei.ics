@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-kd-josei-2027-01-12@kyomi-no-tane.github.io
+DTSTAMP:20261231T040000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:きょうまで｜無料：『ちはやふる』1〜3巻など7作
+ 品
+DESCRIPTION:講談社「冬電書2027」の無料お試し版（女性コ
+ ミックなど）\n『ちはやふる』無料 1〜3巻\n『ゆびさき
+ と恋々』無料 1〜2巻\n『図書館の大魔術師』無料 1〜2巻
+ \n『スキップとローファー』無料 1〜2巻\n『君と宇宙を
+ 歩くために』無料 1〜2巻\n『ワンダンス』無料 1〜3巻\n
+ 『波よ聞いてくれ』無料 1〜3巻\nくわしく: https://kyomi-no
+ -tane.github.io/sale/#kd-josei
+URL:https://kyomi-no-tane.github.io/sale/#kd-josei
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜無料：『ちはやふる』1〜3巻など7
+ 作品
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-kd-meisaku-2027-01-05@kyomi-no-tane.github.io
+DTSTAMP:20261231T040000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:きょうまで｜無料：『のだめカンタービレ』1〜3
+ 巻など8作品
+DESCRIPTION:講談社「冬電書2027」の無料お試し版（思い出
+ の名作）\n『のだめカンタービレ』無料 1〜3巻\n『柔道
+ 部物語』無料 1〜3巻\n『沈黙の艦隊』無料 1〜3巻\n『へ
+ うげもの』無料 1〜3巻\n『センゴク』無料 1〜3巻\n『は
+ ねバド!』無料 1〜3巻\n『砂の栄冠』無料 1〜3巻\n『ドラ
+ ゴンヘッド』無料 1〜3巻\nくわしく: https://kyomi-no-tane.git
+ hub.io/sale/#kd-meisaku
+URL:https://kyomi-no-tane.github.io/sale/#kd-meisaku
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜無料：『のだめカンタービレ』1
+ 〜3巻など8作品
+END:VALARM
+END:VEVENT
+END:VCALENDAR

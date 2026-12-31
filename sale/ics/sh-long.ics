@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-sh-long-2027-01-11@kyomi-no-tane.github.io
+DTSTAMP:20261231T040000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:きょうまで｜無料・値引き：『Shrink〜精神科医ヨ
+ ワイ〜』など4作品（集英社のセール）
+DESCRIPTION:集英社 未完結ロングセラー特集\n『Shrink〜精神
+ 科医ヨワイ〜』無料 1巻、値引き 2〜5巻\n『ドラフトキ
+ ング』無料 1巻、値引き 2〜5巻\n『ラジエーションハウ
+ ス』無料 1巻、値引き 2〜4巻\n『カモのネギには毒があ
+ る』無料 1巻、値引き 2〜3巻\nくわしく: https://kyomi-no-tan
+ e.github.io/sale/#sh-long
+URL:https://kyomi-no-tane.github.io/sale/#sh-long
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜無料・値引き：『Shrink〜精神科医
+ ヨワイ〜』など4作品（集英社のセール）
+END:VALARM
+END:VEVENT
+END:VCALENDAR

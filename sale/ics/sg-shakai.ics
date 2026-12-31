@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-sg-shakai-2027-01-31@kyomi-no-tane.github.io
+DTSTAMP:20261231T040000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:きょうまで｜無料：『王様達のヴァイキング』1〜
+ 6巻など7作品
+DESCRIPTION:小学館 社会に切り込む漫画フェア\n『王様達の
+ ヴァイキング』無料 1〜6巻\n『二月の勝者-絶対合格の
+ 教室-』無料 1〜6巻\n『クロサギ』無料 1〜6巻\n『健康で
+ 文化的な最低限度の生活』無料 1〜4巻\n『正直不動産』
+ 無料 1〜3巻\n『胚培養士ミズイロ』無料 1〜3巻\n『ちい
+ さいひと 青葉児童相談所物語』無料 1〜2巻\nくわしく: 
+ https://kyomi-no-tane.github.io/sale/#sg-shakai
+URL:https://kyomi-no-tane.github.io/sale/#sg-shakai
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜無料：『王様達のヴァイキング』
+ 1〜6巻など7作品
+END:VALARM
+END:VEVENT
+END:VCALENDAR
