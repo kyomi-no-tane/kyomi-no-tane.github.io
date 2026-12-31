@@ -8,15 +8,18 @@ UID:one-end-kindle-2027-01-07@kyomi-no-tane.github.io
 DTSTAMP:20261231T030500Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:きょうまで｜Kindle本 年末年始セール
-DESCRIPTION:Kindle本 年末年始セール\nくわしく: https://kyomi-no
- -tane.github.io/sale/#kindle
+SUMMARY:きょうまで｜『サピエンス全史』値引き 上下合本
+ 版
+DESCRIPTION:Kindle本 年末年始セール\n『サピエンス全史』値
+ 引き 上下合本版\nくわしく: https://kyomi-no-tane.github.io/sale
+ /#kindle
 URL:https://kyomi-no-tane.github.io/sale/#kindle
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT5H
-DESCRIPTION:きょうまで｜Kindle本 年末年始セール
+DESCRIPTION:きょうまで｜『サピエンス全史』値引き 上下
+ 合本版
 END:VALARM
 END:VEVENT
 END:VCALENDAR
