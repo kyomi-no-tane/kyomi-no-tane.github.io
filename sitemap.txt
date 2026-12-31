@@ -3851,6 +3851,7 @@ https://kyomi-no-tane.github.io/haishin/netflix/
 https://kyomi-no-tane.github.io/haishin/netflix-chukou/
 https://kyomi-no-tane.github.io/haishin/prime/
 https://kyomi-no-tane.github.io/haishin/prime-chukou/
+https://kyomi-no-tane.github.io/sale/
 https://kyomi-no-tane.github.io/list/
 https://kyomi-no-tane.github.io/about/
 https://kyomi-no-tane.github.io/policy/
