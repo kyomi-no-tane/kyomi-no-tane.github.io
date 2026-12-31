@@ -61,7 +61,8 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; border: 0; background: none; pa
 .w { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; display: grid; gap: 4px; align-content: start; font-size: .9375rem; }
 .k-game { --c: #2f5f9e; } .k-manga { --c: #a8521a; } .k-book { --c: #3f7d3a; } .k-film { --c: #6b4a9a; } .k-tv { --c: #1f7d7a; }
 .w h3 { font-size: 1.0625rem; }
-.w h3 a { color: var(--ink); text-decoration-color: var(--line); }
+.w h3 a { color: var(--ink); text-decoration-color: var(--line); display: inline-block; position: relative; min-inline-size: 44px; margin-block: -10px; padding-block: 10px; }
+#g-later .note { max-inline-size: 42em; word-break: keep-all; overflow-wrap: anywhere; }
 .w p { word-break: keep-all; overflow-wrap: anywhere; }
 .meta { color: var(--sub); font-size: .875rem; }
 .kd { font-weight: 700; color: #fff; background: var(--c, var(--leaf)); border-radius: 4px; padding: 1px 8px; margin-inline-end: .6em; }
@@ -93,8 +94,8 @@ footer a { display: inline-block; }
 <nav class="crumb"><a href="/">トップ</a> › <a href="/grade/e56/">小5・<wbr>6</a> › <span>総合<wbr>「プログラミング・情報」</span></nav>
 <h1>小学5・<wbr>6年生の<wbr>総合<wbr>「プログラミング・情報」に<wbr>つながる<wbr>漫画・アニメ・映画・本など<wbr> 81作品</h1>
 <p class="by"><span>更新日：<time datetime="2026-12-31">2026年12月31日</time></span><span><a href="/policy/">作品の選び方と確かめ方</a></span></p>
-<p class="lead">小学5・6年生の総合で習う「プログラミング・情報」に興味を持つ入口になりそうな作品です。<a href="/?unit=g56-prog">トップページで種類や見られる所を絞り込む</a></p><nav class="toc" aria-label="種類へ飛ぶ"><ul class="chips"><li><a href="#g-manga">漫画<span class="n">39</span></a></li><li><a href="#g-film">アニメ・映画・ドラマ<span class="n">18</span></a></li><li><a href="#g-book">本・小説<span class="n">17</span></a></li><li><a href="#g-game">ゲーム<span class="n">3</span></a></li><li><a href="#g-tv">番組・動画<span class="n">4</span></a></li></ul></nav>
-<section class="kg" id="g-manga"><h2>漫画<span class="n">39作品</span></h2>
+<p class="lead">小学5・6年生の総合で習う「プログラミング・情報」に興味を持つ入口になりそうな作品です。<a href="/?unit=g56-prog">トップページで種類や見られる所を絞り込む</a></p><nav class="toc" aria-label="種類へ飛ぶ"><ul class="chips"><li><a href="#g-manga">漫画<span class="n">34</span></a></li><li><a href="#g-film">アニメ・映画・ドラマ<span class="n">14</span></a></li><li><a href="#g-book">本・小説<span class="n">12</span></a></li><li><a href="#g-game">ゲーム<span class="n">3</span></a></li><li><a href="#g-tv">番組・動画<span class="n">4</span></a></li><li><a href="#g-later">中学生から<span class="n">14</span></a></li></ul></nav>
+<section class="kg" id="g-manga"><h2>漫画<span class="n">34作品</span></h2>
 <p class="adline">Amazonへの<wbr>リンクは<wbr>広告です。<wbr>買い物が<wbr>あると、<wbr>売上の<wbr>一部が<wbr>この<wbr>サイトの<wbr>運営費に<wbr>なります。<wbr>作品の<wbr>選び方や<wbr>年齢の<wbr>目安には<wbr>関係しません。</p><ul class="works">
 <li class="w k-manga">
 <h3><a href="/work/shougakukan-horii-yuji/">新学習まんが<wbr>人物館 堀井雄二 ドラゴンクエストの<wbr>生みの<wbr>親</a></h3>
@@ -373,52 +374,8 @@ footer a { display: inline-block; }
 <p class="q"><span class="lb">話してみよう</span>動画に<wbr>出ている<wbr>ことは、<wbr>どこまで<wbr>本当だと<wbr>思う？</p>
 <p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
-<li class="w k-manga">
-<h3><a href="/work/watashiha-shingo/">わたしは<wbr>真悟</a></h3>
-<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から一人で</span>　<span>全10巻</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">小学館<wbr>（ビッグコミック<wbr>スピリッツ）、<wbr>楳図かず<wbr>お</p>
-<p class="warn"><span class="lb">注意</span><span class="wt">こわい・つらい</span>こわい<wbr>場面が<wbr>ある<wbr>（楳図かず<wbr>お）</p>
-<p class="q"><span class="lb">話してみよう</span>ロボットに<wbr>教えた<wbr>プログラムは、<wbr>どこまで<wbr>育つ？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AF%E7%9C%9F%E6%82%9F%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AF%E7%9C%9F%E6%82%9F%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-manga">
-<h3><a href="/work/new-game/">NEW GAME!</a></h3>
-<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から一人で</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">芳文社<wbr>（まんが<wbr>タイムきらら）、<wbr>全13巻、<wbr>得能正太郎、<wbr>2016年アニメ化</p>
-<p class="q"><span class="lb">話してみよう</span>ゲーム1本を<wbr>作るのに、<wbr>どんな<wbr>仕事の<wbr>人が<wbr>要る？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=NEW%20GAME%21%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=NEW%20GAME%21%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-manga">
-<h3><a href="/work/16bit-senseeshon/">16bitセンセーション</a></h3>
-<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">KADOKAWA、<wbr>みつみ美里・甘露樹ほか</p>
-<p class="warn"><span class="lb">注意</span><span class="wt">大人向け（お酒・言葉など）</span>1990年代の<wbr>美少女ゲーム業界が<wbr>舞台で、<wbr>大人向けゲームの<wbr>話題が<wbr>出る</p>
-<p class="q"><span class="lb">話してみよう</span>昔の<wbr>パソコンゲームは、<wbr>少ない<wbr>色や<wbr>音で<wbr>どう<wbr>工夫していた？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=16bit%E3%82%BB%E3%83%B3%E3%82%BB%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=16bit%E3%82%BB%E3%83%B3%E3%82%BB%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-manga">
-<h3><a href="/work/haisukoagaaru/">ハイスコアガール<wbr>（漫画）</a></h3>
-<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">スクウェア・エニックス<wbr>「月刊ビッグガンガン」、<wbr>押切蓮介、<wbr>全10巻</p>
-<p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span>けんかや<wbr>乱暴な<wbr>描写が<wbr>少し<wbr>ある</p>
-<p class="q"><span class="lb">話してみよう</span>格闘ゲームの<wbr>技や<wbr>ルールは、<wbr>どんな<wbr>しくみで<wbr>動いている？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%8F%E3%82%A4%E3%82%B9%E3%82%B3%E3%82%A2%E3%82%AC%E3%83%BC%E3%83%AB%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%83%8F%E3%82%A4%E3%82%B9%E3%82%B3%E3%82%A2%E3%82%AC%E3%83%BC%E3%83%AB%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-manga">
-<h3><a href="/work/pluto/">PLUTO<wbr>（漫画）</a></h3>
-<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から親と一緒に</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">本<wbr>（小学館、<wbr>ビッグコミック<wbr>オリジナル、<wbr>全8巻）。<wbr>作：浦沢直樹×手塚治虫</p>
-<p class="warn"><span class="lb">注意</span><span class="wt">死・別れ</span><span class="wt">暴力・戦い</span>殺人事件・戦争の<wbr>描写が<wbr>ある</p>
-<p class="q"><span class="lb">話してみよう</span>ロボットや<wbr>AIに<wbr>心は<wbr>もてる？<wbr>人と<wbr>どう<wbr>ちがう？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=PLUTO%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=PLUTO%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
-</li>
 </ul></section>
-<section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">18作品</span></h2>
+<section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">14作品</span></h2>
 <ul class="works">
 <li class="w k-film">
 <h3><a href="/work/mitchieru-ie-to-mashin-no-hanran/">ミッチェル家と<wbr>マシンの<wbr>反乱</a></h3>
@@ -543,43 +500,8 @@ footer a { display: inline-block; }
 <p class="q"><span class="lb">話してみよう</span>からくりロボットは<wbr>どんな<wbr>しくみで<wbr>動く？</p>
 <p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%86%E3%83%AC%E3%83%84%E5%A4%A7%E7%99%BE%E7%A7%91%20%E3%83%89%E3%83%A9%E3%83%9E&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
-<li class="w k-film">
-<h3><a href="/work/pluto/">PLUTO<wbr>（アニメ）</a></h3>
-<p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から親と一緒に</span></p>
-<p><span class="lb">見られる所</span>Netflixで<wbr>見放題</p>
-<p class="meta">2023年、<wbr>原作 浦沢直樹×手塚治虫</p>
-<p class="warn"><span class="lb">注意</span><span class="wt">死・別れ</span><span class="wt">暴力・戦い</span>殺人事件・戦争の<wbr>描写が<wbr>ある</p>
-<p class="q"><span class="lb">話してみよう</span>ロボットや<wbr>AIに<wbr>心は<wbr>もてる？<wbr>人と<wbr>どう<wbr>ちがう？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=PLUTO%20%E3%82%A2%E3%83%8B%E3%83%A1%20Netflix&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
-</li>
-<li class="w k-film">
-<h3><a href="/work/robotics-notes/">ROBOTICS;NOTES<wbr>（アニメ）</a></h3>
-<p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から一人で</span></p>
-<p><span class="lb">見られる所</span>配信・レンタル<wbr>（時期で<wbr>変わります）</p>
-<p class="meta">フジテレビ ノイタミナ<wbr>（2012年）、<wbr>原作 5pb.<wbr>（ゲーム）</p>
-<p class="q"><span class="lb">話してみよう</span>巨大ロボットを<wbr>作るには、<wbr>どんな<wbr>技術が<wbr>要る？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=ROBOTICS%3BNOTES%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
-</li>
-<li class="w k-film">
-<h3><a href="/work/16bit-senseeshon-another-layer/">16bitセンセーション ANOTHER LAYER<wbr>（アニメ）</a></h3>
-<p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">見られる所</span>配信・レンタル<wbr>（時期で<wbr>変わります）</p>
-<p class="meta">テレビアニメ<wbr>（2023年、<wbr>TOKYO MXほか）</p>
-<p class="warn"><span class="lb">注意</span><span class="wt">大人向け（お酒・言葉など）</span>1990年代の<wbr>美少女ゲーム業界が<wbr>舞台で、<wbr>大人向けゲームの<wbr>話題が<wbr>出る</p>
-<p class="q"><span class="lb">話してみよう</span>昔の<wbr>パソコンゲームは、<wbr>少ない<wbr>色や<wbr>音で<wbr>どう<wbr>工夫していた？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=16bit%E3%82%BB%E3%83%B3%E3%82%BB%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
-</li>
-<li class="w k-film">
-<h3><a href="/work/haisukoagaaru/">ハイスコアガール<wbr>（アニメ）</a></h3>
-<p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">見られる所</span>Netflixで<wbr>見放題</p>
-<p class="meta">テレビアニメ<wbr>（2018年、<wbr>TOKYO MXほか）</p>
-<p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span>けんかや<wbr>乱暴な<wbr>描写が<wbr>少し<wbr>ある</p>
-<p class="q"><span class="lb">話してみよう</span>格闘ゲームの<wbr>技や<wbr>ルールは、<wbr>どんな<wbr>しくみで<wbr>動いている？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%8F%E3%82%A4%E3%82%B9%E3%82%B3%E3%82%A2%E3%82%AC%E3%83%BC%E3%83%AB%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
-</li>
 </ul></section>
-<section class="kg" id="g-book"><h2>本・小説<span class="n">17作品</span></h2>
+<section class="kg" id="g-book"><h2>本・小説<span class="n">12作品</span></h2>
 <ul class="works">
 <li class="w k-book">
 <h3><a href="/work/pasuwaadoshiriizu/">パスワードシリーズ</a></h3>
@@ -677,46 +599,6 @@ footer a { display: inline-block; }
 <p class="q"><span class="lb">話してみよう</span>「apple」を、<wbr>手元を<wbr>見ないで<wbr>打てる？</p>
 <p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%B3%E3%82%A6%E3%83%9A%E3%83%B3%E3%81%A1%E3%82%83%E3%82%93%20%E3%82%BF%E3%82%A4%E3%83%94%E3%83%B3%E3%82%B0%E8%8B%B1%E8%AA%9E&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%B3%E3%82%A6%E3%83%9A%E3%83%B3%E3%81%A1%E3%82%83%E3%82%93%20%E3%82%BF%E3%82%A4%E3%83%94%E3%83%B3%E3%82%B0%E8%8B%B1%E8%AA%9E" rel="noopener">図書館で借りる</a></p>
 </li>
-<li class="w k-book">
-<h3><a href="/work/wareha-robotto/">われは<wbr>ロボット</a></h3>
-<p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">アイザック・アシモフ作、<wbr>小尾芙佐訳。<wbr>早川書房<wbr>（ハヤカワ文庫SF）。<wbr>短編集</p>
-<p class="q"><span class="lb">話してみよう</span>ロボット三原則どうしが<wbr>ぶつかったら、<wbr>どう<wbr>動く？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%8F%E3%82%8C%E3%81%AF%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%20%E3%82%A2%E3%82%B7%E3%83%A2%E3%83%95&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%8F%E3%82%8C%E3%81%AF%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%20%E3%82%A2%E3%82%B7%E3%83%A2%E3%83%95" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-book">
-<h3><a href="/work/ni-sen-douka/">二銭銅貨</a></h3>
-<p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">江戸川乱歩作。<wbr>創元推理文庫・春陽文庫などの<wbr>短編集に<wbr>所収</p>
-<p class="q"><span class="lb">話してみよう</span>点字のように、<wbr>文字を<wbr>「ある・ない」の<wbr>組で<wbr>表せる？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E4%BA%8C%E9%8A%AD%E9%8A%85%E8%B2%A8%20%E6%B1%9F%E6%88%B8%E5%B7%9D%E4%B9%B1%E6%AD%A9&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E4%BA%8C%E9%8A%AD%E9%8A%85%E8%B2%A8%20%E6%B1%9F%E6%88%B8%E5%B7%9D%E4%B9%B1%E6%AD%A9" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-book">
-<h3><a href="/work/arugorizumu-zukan/">アルゴリズム図鑑</a></h3>
-<p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">石田保輝・宮崎修一著。<wbr>翔泳社</p>
-<p class="q"><span class="lb">話してみよう</span>並べかえの<wbr>やり方で、<wbr>いちばん<wbr>速いのは<wbr>どれ？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%AB%E3%82%B4%E3%83%AA%E3%82%BA%E3%83%A0%E5%9B%B3%E9%91%91%20%E7%BF%94%E6%B3%B3%E7%A4%BE&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%A2%E3%83%AB%E3%82%B4%E3%83%AA%E3%82%BA%E3%83%A0%E5%9B%B3%E9%91%91%20%E7%BF%94%E6%B3%B3%E7%A4%BE" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-book">
-<h3><a href="/work/puyopuyo-programming/">すぐ<wbr>わかる!ぷよぷよ<wbr>プログラミング SEGA公式ガイドブック</a></h3>
-<p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">本<wbr>（技術評論社、<wbr>2025年）、<wbr>図書館</p>
-<p class="q"><span class="lb">話してみよう</span>「ぷよ」が<wbr>4つ<wbr>そろったら、<wbr>どうやって<wbr>消す？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%99%E3%81%90%E3%82%8F%E3%81%8B%E3%82%8B%20%E3%81%B7%E3%82%88%E3%81%B7%E3%82%88%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%81%99%E3%81%90%E3%82%8F%E3%81%8B%E3%82%8B%20%E3%81%B7%E3%82%88%E3%81%B7%E3%82%88%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-book">
-<h3><a href="/work/natsu-heno-tobira/">夏への<wbr>扉</a></h3>
-<p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">早川書房<wbr>（ハヤカワ文庫SF）、<wbr>ロバート・A・ハインライン作</p>
-<p class="q"><span class="lb">話してみよう</span>家事を<wbr>楽に<wbr>する<wbr>発明、<wbr>きみなら<wbr>何を<wbr>つくる？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%A4%8F%E3%81%B8%E3%81%AE%E6%89%89%20%E3%83%8F%E3%82%A4%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%A4%8F%E3%81%B8%E3%81%AE%E6%89%89%20%E3%83%8F%E3%82%A4%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3" rel="noopener">図書館で借りる</a></p>
-</li>
 </ul></section>
 <section class="kg" id="g-game"><h2>ゲーム<span class="n">3作品</span></h2>
 <ul class="works">
@@ -780,6 +662,129 @@ footer a { display: inline-block; }
 <p class="meta">NHK Eテレ、<wbr>NHK for School<wbr>（無料）</p>
 <p><span class="lb">年齢区分</span>学校向け</p>
 <p class="q"><span class="lb">話してみよう</span>調べ学習や<wbr>発表で<wbr>「しまった！」と<wbr>思った<wbr>こと、<wbr>どうすれば<wbr>防げたかな？</p>
+</li>
+</ul></section>
+<section class="kg" id="g-later"><h2>中学生からが<wbr>目安の<wbr>作品<span class="n">14作品</span></h2>
+<p class="note">この<wbr>サイトの<wbr>目安では、<wbr>小学生には<wbr>まだ<wbr>早めの<wbr>作品です。<wbr>お子さんにすすめる<wbr>ときは、<wbr>保護者の<wbr>方が<wbr>先に<wbr>内容を<wbr>確かめてください。</p>
+<ul class="works">
+<li class="w k-film">
+<h3><a href="/work/pluto/">PLUTO<wbr>（アニメ）</a></h3>
+<p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から親と一緒に</span></p>
+<p><span class="lb">見られる所</span>Netflixで<wbr>見放題</p>
+<p class="meta">2023年、<wbr>原作 浦沢直樹×手塚治虫</p>
+<p class="warn"><span class="lb">注意</span><span class="wt">死・別れ</span><span class="wt">暴力・戦い</span>殺人事件・戦争の<wbr>描写が<wbr>ある</p>
+<p class="q"><span class="lb">話してみよう</span>ロボットや<wbr>AIに<wbr>心は<wbr>もてる？<wbr>人と<wbr>どう<wbr>ちがう？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=PLUTO%20%E3%82%A2%E3%83%8B%E3%83%A1%20Netflix&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+</li>
+<li class="w k-manga">
+<h3><a href="/work/watashiha-shingo/">わたしは<wbr>真悟</a></h3>
+<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から一人で</span>　<span>全10巻</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">小学館<wbr>（ビッグコミック<wbr>スピリッツ）、<wbr>楳図かず<wbr>お</p>
+<p class="warn"><span class="lb">注意</span><span class="wt">こわい・つらい</span>こわい<wbr>場面が<wbr>ある<wbr>（楳図かず<wbr>お）</p>
+<p class="q"><span class="lb">話してみよう</span>ロボットに<wbr>教えた<wbr>プログラムは、<wbr>どこまで<wbr>育つ？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AF%E7%9C%9F%E6%82%9F%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AF%E7%9C%9F%E6%82%9F%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-film">
+<h3><a href="/work/robotics-notes/">ROBOTICS;NOTES<wbr>（アニメ）</a></h3>
+<p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から一人で</span></p>
+<p><span class="lb">見られる所</span>配信・レンタル<wbr>（時期で<wbr>変わります）</p>
+<p class="meta">フジテレビ ノイタミナ<wbr>（2012年）、<wbr>原作 5pb.<wbr>（ゲーム）</p>
+<p class="q"><span class="lb">話してみよう</span>巨大ロボットを<wbr>作るには、<wbr>どんな<wbr>技術が<wbr>要る？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=ROBOTICS%3BNOTES%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+</li>
+<li class="w k-manga">
+<h3><a href="/work/new-game/">NEW GAME!</a></h3>
+<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から一人で</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">芳文社<wbr>（まんが<wbr>タイムきらら）、<wbr>全13巻、<wbr>得能正太郎、<wbr>2016年アニメ化</p>
+<p class="q"><span class="lb">話してみよう</span>ゲーム1本を<wbr>作るのに、<wbr>どんな<wbr>仕事の<wbr>人が<wbr>要る？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=NEW%20GAME%21%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=NEW%20GAME%21%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-manga">
+<h3><a href="/work/16bit-senseeshon/">16bitセンセーション</a></h3>
+<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">KADOKAWA、<wbr>みつみ美里・甘露樹ほか</p>
+<p class="warn"><span class="lb">注意</span><span class="wt">大人向け（お酒・言葉など）</span>1990年代の<wbr>美少女ゲーム業界が<wbr>舞台で、<wbr>大人向けゲームの<wbr>話題が<wbr>出る</p>
+<p class="q"><span class="lb">話してみよう</span>昔の<wbr>パソコンゲームは、<wbr>少ない<wbr>色や<wbr>音で<wbr>どう<wbr>工夫していた？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=16bit%E3%82%BB%E3%83%B3%E3%82%BB%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=16bit%E3%82%BB%E3%83%B3%E3%82%BB%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-manga">
+<h3><a href="/work/haisukoagaaru/">ハイスコアガール<wbr>（漫画）</a></h3>
+<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">スクウェア・エニックス<wbr>「月刊ビッグガンガン」、<wbr>押切蓮介、<wbr>全10巻</p>
+<p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span>けんかや<wbr>乱暴な<wbr>描写が<wbr>少し<wbr>ある</p>
+<p class="q"><span class="lb">話してみよう</span>格闘ゲームの<wbr>技や<wbr>ルールは、<wbr>どんな<wbr>しくみで<wbr>動いている？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%8F%E3%82%A4%E3%82%B9%E3%82%B3%E3%82%A2%E3%82%AC%E3%83%BC%E3%83%AB%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%83%8F%E3%82%A4%E3%82%B9%E3%82%B3%E3%82%A2%E3%82%AC%E3%83%BC%E3%83%AB%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-manga">
+<h3><a href="/work/pluto/">PLUTO<wbr>（漫画）</a></h3>
+<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から親と一緒に</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">本<wbr>（小学館、<wbr>ビッグコミック<wbr>オリジナル、<wbr>全8巻）。<wbr>作：浦沢直樹×手塚治虫</p>
+<p class="warn"><span class="lb">注意</span><span class="wt">死・別れ</span><span class="wt">暴力・戦い</span>殺人事件・戦争の<wbr>描写が<wbr>ある</p>
+<p class="q"><span class="lb">話してみよう</span>ロボットや<wbr>AIに<wbr>心は<wbr>もてる？<wbr>人と<wbr>どう<wbr>ちがう？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=PLUTO%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=PLUTO%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-film">
+<h3><a href="/work/16bit-senseeshon-another-layer/">16bitセンセーション ANOTHER LAYER<wbr>（アニメ）</a></h3>
+<p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">見られる所</span>配信・レンタル<wbr>（時期で<wbr>変わります）</p>
+<p class="meta">テレビアニメ<wbr>（2023年、<wbr>TOKYO MXほか）</p>
+<p class="warn"><span class="lb">注意</span><span class="wt">大人向け（お酒・言葉など）</span>1990年代の<wbr>美少女ゲーム業界が<wbr>舞台で、<wbr>大人向けゲームの<wbr>話題が<wbr>出る</p>
+<p class="q"><span class="lb">話してみよう</span>昔の<wbr>パソコンゲームは、<wbr>少ない<wbr>色や<wbr>音で<wbr>どう<wbr>工夫していた？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=16bit%E3%82%BB%E3%83%B3%E3%82%BB%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+</li>
+<li class="w k-film">
+<h3><a href="/work/haisukoagaaru/">ハイスコアガール<wbr>（アニメ）</a></h3>
+<p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">見られる所</span>Netflixで<wbr>見放題</p>
+<p class="meta">テレビアニメ<wbr>（2018年、<wbr>TOKYO MXほか）</p>
+<p class="warn"><span class="lb">注意</span><span class="wt">暴力・戦い</span>けんかや<wbr>乱暴な<wbr>描写が<wbr>少し<wbr>ある</p>
+<p class="q"><span class="lb">話してみよう</span>格闘ゲームの<wbr>技や<wbr>ルールは、<wbr>どんな<wbr>しくみで<wbr>動いている？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%8F%E3%82%A4%E3%82%B9%E3%82%B3%E3%82%A2%E3%82%AC%E3%83%BC%E3%83%AB%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+</li>
+<li class="w k-book">
+<h3><a href="/work/wareha-robotto/">われは<wbr>ロボット</a></h3>
+<p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">アイザック・アシモフ作、<wbr>小尾芙佐訳。<wbr>早川書房<wbr>（ハヤカワ文庫SF）。<wbr>短編集</p>
+<p class="q"><span class="lb">話してみよう</span>ロボット三原則どうしが<wbr>ぶつかったら、<wbr>どう<wbr>動く？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%8F%E3%82%8C%E3%81%AF%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%20%E3%82%A2%E3%82%B7%E3%83%A2%E3%83%95&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%8F%E3%82%8C%E3%81%AF%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%20%E3%82%A2%E3%82%B7%E3%83%A2%E3%83%95" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-book">
+<h3><a href="/work/ni-sen-douka/">二銭銅貨</a></h3>
+<p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">江戸川乱歩作。<wbr>創元推理文庫・春陽文庫などの<wbr>短編集に<wbr>所収</p>
+<p class="q"><span class="lb">話してみよう</span>点字のように、<wbr>文字を<wbr>「ある・ない」の<wbr>組で<wbr>表せる？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E4%BA%8C%E9%8A%AD%E9%8A%85%E8%B2%A8%20%E6%B1%9F%E6%88%B8%E5%B7%9D%E4%B9%B1%E6%AD%A9&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E4%BA%8C%E9%8A%AD%E9%8A%85%E8%B2%A8%20%E6%B1%9F%E6%88%B8%E5%B7%9D%E4%B9%B1%E6%AD%A9" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-book">
+<h3><a href="/work/arugorizumu-zukan/">アルゴリズム図鑑</a></h3>
+<p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">石田保輝・宮崎修一著。<wbr>翔泳社</p>
+<p class="q"><span class="lb">話してみよう</span>並べかえの<wbr>やり方で、<wbr>いちばん<wbr>速いのは<wbr>どれ？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%AB%E3%82%B4%E3%83%AA%E3%82%BA%E3%83%A0%E5%9B%B3%E9%91%91%20%E7%BF%94%E6%B3%B3%E7%A4%BE&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%A2%E3%83%AB%E3%82%B4%E3%83%AA%E3%82%BA%E3%83%A0%E5%9B%B3%E9%91%91%20%E7%BF%94%E6%B3%B3%E7%A4%BE" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-book">
+<h3><a href="/work/puyopuyo-programming/">すぐ<wbr>わかる!ぷよぷよ<wbr>プログラミング SEGA公式ガイドブック</a></h3>
+<p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">本<wbr>（技術評論社、<wbr>2025年）、<wbr>図書館</p>
+<p class="q"><span class="lb">話してみよう</span>「ぷよ」が<wbr>4つ<wbr>そろったら、<wbr>どうやって<wbr>消す？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%99%E3%81%90%E3%82%8F%E3%81%8B%E3%82%8B%20%E3%81%B7%E3%82%88%E3%81%B7%E3%82%88%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%81%99%E3%81%90%E3%82%8F%E3%81%8B%E3%82%8B%20%E3%81%B7%E3%82%88%E3%81%B7%E3%82%88%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-book">
+<h3><a href="/work/natsu-heno-tobira/">夏への<wbr>扉</a></h3>
+<p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">早川書房<wbr>（ハヤカワ文庫SF）、<wbr>ロバート・A・ハインライン作</p>
+<p class="q"><span class="lb">話してみよう</span>家事を<wbr>楽に<wbr>する<wbr>発明、<wbr>きみなら<wbr>何を<wbr>つくる？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%A4%8F%E3%81%B8%E3%81%AE%E6%89%89%20%E3%83%8F%E3%82%A4%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%A4%8F%E3%81%B8%E3%81%AE%E6%89%89%20%E3%83%8F%E3%82%A4%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section><nav class="rel" aria-label="キャラクターから選ぶ"><h2 class="sm">好きなキャラクターから選ぶ</h2><ul class="chips"><li><a href="/chara/doraemon/#puro">ドラえもん</a></li><li><a href="/chara/disney/#rika">ディズニーとピクサー</a></li><li><a href="/chara/shinchan/#puro">クレヨンしんちゃん</a></li><li><a href="/chara/conan/#puro">名探偵コナン</a></li><li><a href="/chara/tensura/#puro">転生したらスライムだった件</a></li><li><a href="/chara/minecraft/#puro">マインクラフト</a></li><li><a href="/chara/pokemon/#puro">ポケモン</a></li><li><a href="/chara/kirby/#puro">星のカービィ</a></li><li><a href="/chara/sanrio/#kurashi">サンリオのキャラクター</a></li><li><a href="/chara/koupen/#eigo">コウペンちゃん</a></li><li><a href="/chara/">すべてのキャラクター</a></li></ul></nav><nav class="rel" aria-label="小5・6のおすすめ一覧"><h2>小5・6のおすすめ一覧</h2><ul class="chips"><li><a href="/pick/e56-manga/">漫画</a></li><li><a href="/pick/e56-film/">アニメ・映画</a></li><li><a href="/pick/e56-book/">本</a></li><li><a href="/pick/e56-game/">ゲーム</a></li></ul></nav><section class="rel"><h2>この単元の作品があるテーマ</h2><ul class="chips"><li><a href="/theme/fushigi/">ふしぎを見つける</a></li><li><a href="/theme/shigoto-nogyo/">はたらく人とお店と農業</a></li><li><a href="/theme/sugaku/">考える力と数学</a></li><li><a href="/theme/programming/">プログラミング</a></li><li><a href="/theme/eigo/">英語に親しむ</a></li><li><a href="/theme/mangashou-no-ninki-saku/">漫画賞の人気作</a></li></ul></section>
 </main>

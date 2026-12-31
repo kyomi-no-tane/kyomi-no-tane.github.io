@@ -61,7 +61,8 @@ h2.sm { font-size: 1rem; margin-block: 20px 8px; border: 0; background: none; pa
 .w { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; display: grid; gap: 4px; align-content: start; font-size: .9375rem; }
 .k-game { --c: #2f5f9e; } .k-manga { --c: #a8521a; } .k-book { --c: #3f7d3a; } .k-film { --c: #6b4a9a; } .k-tv { --c: #1f7d7a; }
 .w h3 { font-size: 1.0625rem; }
-.w h3 a { color: var(--ink); text-decoration-color: var(--line); }
+.w h3 a { color: var(--ink); text-decoration-color: var(--line); display: inline-block; position: relative; min-inline-size: 44px; margin-block: -10px; padding-block: 10px; }
+#g-later .note { max-inline-size: 42em; word-break: keep-all; overflow-wrap: anywhere; }
 .w p { word-break: keep-all; overflow-wrap: anywhere; }
 .meta { color: var(--sub); font-size: .875rem; }
 .kd { font-weight: 700; color: #fff; background: var(--c, var(--leaf)); border-radius: 4px; padding: 1px 8px; margin-inline-end: .6em; }
@@ -93,8 +94,8 @@ footer a { display: inline-block; }
 <nav class="crumb"><a href="/">トップ</a> › <a href="/grade/e56/">小5・<wbr>6</a> › <span>理科<wbr>「生物と<wbr>環境」</span></nav>
 <h1>小学6年生の<wbr>理科<wbr>「生物と<wbr>環境」に<wbr>つながる<wbr>漫画・アニメ・映画・本など<wbr> 139作品</h1>
 <p class="by"><span>更新日：<time datetime="2026-12-31">2026年12月31日</time></span><span><a href="/policy/">作品の選び方と確かめ方</a></span></p>
-<p class="lead">小学6年生の理科で習う「生物と環境」に興味を持つ入口になりそうな作品です。<a href="/?unit=r6-kankyo">トップページで種類や見られる所を絞り込む</a></p><nav class="toc" aria-label="種類へ飛ぶ"><ul class="chips"><li><a href="#g-manga">漫画<span class="n">51</span></a></li><li><a href="#g-film">アニメ・映画・ドラマ<span class="n">44</span></a></li><li><a href="#g-book">本・小説<span class="n">27</span></a></li><li><a href="#g-game">ゲーム<span class="n">10</span></a></li><li><a href="#g-tv">番組・動画<span class="n">7</span></a></li></ul></nav>
-<section class="kg" id="g-manga"><h2>漫画<span class="n">51作品</span></h2>
+<p class="lead">小学6年生の理科で習う「生物と環境」に興味を持つ入口になりそうな作品です。<a href="/?unit=r6-kankyo">トップページで種類や見られる所を絞り込む</a></p><nav class="toc" aria-label="種類へ飛ぶ"><ul class="chips"><li><a href="#g-manga">漫画<span class="n">46</span></a></li><li><a href="#g-film">アニメ・映画・ドラマ<span class="n">42</span></a></li><li><a href="#g-book">本・小説<span class="n">20</span></a></li><li><a href="#g-game">ゲーム<span class="n">9</span></a></li><li><a href="#g-tv">番組・動画<span class="n">7</span></a></li><li><a href="#g-later">中学生から<span class="n">15</span></a></li></ul></nav>
+<section class="kg" id="g-manga"><h2>漫画<span class="n">46作品</span></h2>
 <p class="adline">Amazonへの<wbr>リンクは<wbr>広告です。<wbr>買い物が<wbr>あると、<wbr>売上の<wbr>一部が<wbr>この<wbr>サイトの<wbr>運営費に<wbr>なります。<wbr>作品の<wbr>選び方や<wbr>年齢の<wbr>目安には<wbr>関係しません。</p><ul class="works">
 <li class="w k-manga">
 <h3><a href="/work/mujin-shima-no-sabaibaru/">無人島の<wbr>サバイバル</a></h3>
@@ -470,52 +471,8 @@ footer a { display: inline-block; }
 <p class="q"><span class="lb">話してみよう</span>地上を<wbr>はなれ宇宙に<wbr>住むくらしは、<wbr>何が<wbr>大変？</p>
 <p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E5%9C%9F%E6%98%9F%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E5%9C%9F%E6%98%9F%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
-<li class="w k-manga">
-<h3><a href="/work/kuma-uchi-no-onna/">クマ撃ちの<wbr>女</a></h3>
-<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">新潮社<wbr>「くらげバンチ」、<wbr>安島薮太</p>
-<p class="warn"><span class="lb">注意</span><span class="wt">こわい・つらい</span><span class="wt">暴力・戦い</span>クマに<wbr>よる<wbr>襲撃・解体など<wbr>残酷な<wbr>描写が<wbr>ある</p>
-<p class="q"><span class="lb">話してみよう</span>クマが<wbr>人の<wbr>住む<wbr>所に<wbr>出てくるのは、<wbr>どんな<wbr>とき？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%9E%E6%92%83%E3%81%A1%E3%81%AE%E5%A5%B3%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%AF%E3%83%9E%E6%92%83%E3%81%A1%E3%81%AE%E5%A5%B3%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-manga">
-<h3><a href="/work/7seeds/">7SEEDS<wbr>（漫画）</a></h3>
-<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">小学館<wbr>「別冊少女コミック」<wbr>ほか、<wbr>田村由美、<wbr>全35巻</p>
-<p class="warn"><span class="lb">注意</span><span class="wt">死・別れ</span><span class="wt">暴力・戦い</span>暴力・死の<wbr>描写が<wbr>ある</p>
-<p class="q"><span class="lb">話してみよう</span>人類が<wbr>いなくなった<wbr>後、<wbr>生き物の<wbr>世界は<wbr>どう<wbr>変わる？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=7SEEDS%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=7SEEDS%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-manga">
-<h3><a href="/work/hyouryuu-kyoushitsu/">漂流教室</a></h3>
-<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span>　<span>全11巻</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">小学館<wbr>「週刊少年サンデー」、<wbr>楳図かず<wbr>お</p>
-<p class="warn"><span class="lb">注意</span><span class="wt">こわい・つらい</span><span class="wt">暴力・戦い</span>暴力・恐怖の<wbr>描写が<wbr>多い</p>
-<p class="q"><span class="lb">話してみよう</span>汚染で<wbr>荒れはてた<wbr>未来の<wbr>地球に、<wbr>何が<wbr>残る？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%BC%82%E6%B5%81%E6%95%99%E5%AE%A4%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%BC%82%E6%B5%81%E6%95%99%E5%AE%A4%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-manga">
-<h3><a href="/work/mai-no-mushi-gurashi/">麻衣の<wbr>虫ぐらし</a></h3>
-<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から一人で</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">竹書房<wbr>（まんがくらぶ）、<wbr>本編2巻＋特別編、<wbr>雨がっぱ少女群</p>
-<p class="q"><span class="lb">話してみよう</span>畑の<wbr>虫は、<wbr>作物に<wbr>とって<wbr>敵？<wbr>味方？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E9%BA%BB%E8%A1%A3%E3%81%AE%E8%99%AB%E3%81%90%E3%82%89%E3%81%97%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E9%BA%BB%E8%A1%A3%E3%81%AE%E8%99%AB%E3%81%90%E3%82%89%E3%81%97%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-manga">
-<h3><a href="/work/doubutsuno-kuni/">どうぶつの<wbr>国</a></h3>
-<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">本<wbr>（講談社、<wbr>別冊少年マガジン、<wbr>全14巻）。<wbr>作：雷句誠。<wbr>2013年 講談社漫画賞</p>
-<p class="warn"><span class="lb">注意</span><span class="wt">こわい・つらい</span><span class="wt">暴力・戦い</span>動物が<wbr>食べられる<wbr>場面、<wbr>残酷な<wbr>戦いが<wbr>ある</p>
-<p class="q"><span class="lb">話してみよう</span>食べる<wbr>動物と<wbr>食べられる<wbr>動物は、<wbr>友だちに<wbr>なれる？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%81%AE%E5%9B%BD%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%81%AE%E5%9B%BD%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
-</li>
 </ul></section>
-<section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">44作品</span></h2>
+<section class="kg" id="g-film"><h2>アニメ・映画・ドラマ<span class="n">42作品</span></h2>
 <ul class="works">
 <li class="w k-film">
 <h3><a href="/work/our-planet-watashitachi-no-chikyuu/">OUR PLANET <wbr>私たちの<wbr>地球</a></h3>
@@ -867,25 +824,8 @@ footer a { display: inline-block; }
 <p class="q"><span class="lb">話してみよう</span>本物の<wbr>雲は、<wbr>何で<wbr>できていて、<wbr>なぜ<wbr>浮かんでいる？</p>
 <p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93%20%E3%81%AE%E3%81%B3%E5%A4%AA%E3%81%A8%E9%9B%B2%E3%81%AE%E7%8E%8B%E5%9B%BD%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
-<li class="w k-film">
-<h3><a href="/work/cheishingu-aisu/">チェイシング・アイス</a></h3>
-<p class="meta"><span class="kd">映画</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">見られる所</span>配信・レンタル<wbr>（時期で<wbr>変わります）</p>
-<p class="meta">2012年米国ドキュメンタリー<wbr>（原題 Chasing Ice、<wbr>写真家ジェームズ・<wbr>バログ）</p>
-<p class="q"><span class="lb">話してみよう</span>氷河がとけると、<wbr>地球に<wbr>どんな<wbr>ことが<wbr>起きる？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%81%E3%82%A7%E3%82%A4%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%A2%E3%82%A4%E3%82%B9%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
-</li>
-<li class="w k-film">
-<h3><a href="/work/7seeds/">7SEEDS<wbr>（アニメ）</a></h3>
-<p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">見られる所</span>Netflixで<wbr>見放題</p>
-<p class="meta">テレビアニメ<wbr>（2019年、<wbr>Netflix）</p>
-<p class="warn"><span class="lb">注意</span><span class="wt">死・別れ</span><span class="wt">暴力・戦い</span>暴力・死の<wbr>描写が<wbr>ある</p>
-<p class="q"><span class="lb">話してみよう</span>人類が<wbr>いなくなった<wbr>後、<wbr>生き物の<wbr>世界は<wbr>どう<wbr>変わる？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=7SEEDS%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
-</li>
 </ul></section>
-<section class="kg" id="g-book"><h2>本・小説<span class="n">27作品</span></h2>
+<section class="kg" id="g-book"><h2>本・小説<span class="n">20作品</span></h2>
 <ul class="works">
 <li class="w k-book">
 <h3><a href="/work/sensu-obu-wandaa/">センス・オブ・ワンダー</a></h3>
@@ -1051,65 +991,8 @@ footer a { display: inline-block; }
 <p class="q"><span class="lb">話してみよう</span>生き物が<wbr>絶滅する<wbr>理由には、<wbr>どんな<wbr>種類が<wbr>ある？</p>
 <p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%8F%E3%81%91%E3%81%82%E3%81%A3%E3%81%A6%E7%B5%B6%E6%BB%85%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%8F%E3%81%91%E3%81%82%E3%81%A3%E3%81%A6%E7%B5%B6%E6%BB%85%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F" rel="noopener">図書館で借りる</a></p>
 </li>
-<li class="w k-book">
-<h3><a href="/work/chinmoku-no-haru/">沈黙の<wbr>春</a></h3>
-<p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">新潮文庫、<wbr>レイチェル・カーソン</p>
-<p class="q"><span class="lb">話してみよう</span>畑に<wbr>まいた<wbr>農薬は、<wbr>食物連鎖で<wbr>どこまで<wbr>広がる？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%B2%88%E9%BB%99%E3%81%AE%E6%98%A5%20%E6%96%B0%E6%BD%AE%E6%96%87%E5%BA%AB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%B2%88%E9%BB%99%E3%81%AE%E6%98%A5%20%E6%96%B0%E6%BD%AE%E6%96%87%E5%BA%AB" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-book">
-<h3><a href="/work/uootaashippu-daun-no-usagi-tachi/">ウォーターシップ・ダウンの<wbr>ウサギたち</a></h3>
-<p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">評論社、<wbr>リチャード・アダムズ<wbr>（神宮輝夫 訳）<wbr>上下巻。<wbr>1978年に<wbr>アニメ映画化</p>
-<p class="warn"><span class="lb">注意</span><span class="wt">死・別れ</span><span class="wt">暴力・戦い</span>動物どうしの<wbr>争いで<wbr>死ぬ<wbr>場面が<wbr>ある</p>
-<p class="q"><span class="lb">話してみよう</span>人が<wbr>土地を<wbr>開発すると、<wbr>そこに<wbr>すむ<wbr>動物は<wbr>どうなる？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%83%BB%E3%83%80%E3%82%A6%E3%83%B3%E3%81%AE%E3%82%A6%E3%82%B5%E3%82%AE%E3%81%9F%E3%81%A1&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%83%BB%E3%83%80%E3%82%A6%E3%83%B3%E3%81%AE%E3%82%A6%E3%82%B5%E3%82%AE%E3%81%9F%E3%81%A1" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-book">
-<h3><a href="/work/kami-kyo-naanaa-nichijou/">神去なあなあ日常</a></h3>
-<p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">徳間書店<wbr>（徳間文庫）、<wbr>三浦しをん。<wbr>林業の<wbr>村で<wbr>働く<wbr>若者の<wbr>物語。<wbr>続編『神去なあなあ夜話』。<wbr>2014年映画『WOOD JOB!〜神去なあなあ日常〜』</p>
-<p class="q"><span class="lb">話してみよう</span>森を<wbr>育てるのに、<wbr>なぜ<wbr>百年も<wbr>かかるの？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E7%A5%9E%E5%8E%BB%E3%81%AA%E3%81%82%E3%81%AA%E3%81%82%E6%97%A5%E5%B8%B8&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E7%A5%9E%E5%8E%BB%E3%81%AA%E3%81%82%E3%81%AA%E3%81%82%E6%97%A5%E5%B8%B8" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-book">
-<h3><a href="/work/haru-no-kazoe-kata/">春の<wbr>数えかた</a></h3>
-<p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">新潮文庫、<wbr>日高敏隆。<wbr>季節と<wbr>生き物を<wbr>めぐる<wbr>エッセイ。<wbr>日本エッセイスト・クラブ賞</p>
-<p class="q"><span class="lb">話してみよう</span>虫や<wbr>花は、<wbr>どうやって<wbr>春が<wbr>来た<wbr>ことを<wbr>知るの？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%98%A5%E3%81%AE%E6%95%B0%E3%81%88%E3%81%8B%E3%81%9F%20%E6%97%A5%E9%AB%98%E6%95%8F%E9%9A%86&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%98%A5%E3%81%AE%E6%95%B0%E3%81%88%E3%81%8B%E3%81%9F%20%E6%97%A5%E9%AB%98%E6%95%8F%E9%9A%86" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-book">
-<h3><a href="/work/tabi-wosuru-ki/">旅を<wbr>する<wbr>木</a></h3>
-<p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">文春文庫、<wbr>星野道夫。<wbr>アラスカに<wbr>暮らした<wbr>写真家の<wbr>エッセイ集</p>
-<p class="q"><span class="lb">話してみよう</span>アラスカの<wbr>大自然で、<wbr>生き物は<wbr>どう<wbr>つながっているの？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%97%85%E3%82%92%E3%81%99%E3%82%8B%E6%9C%A8%20%E6%98%9F%E9%87%8E%E9%81%93%E5%A4%AB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%97%85%E3%82%92%E3%81%99%E3%82%8B%E6%9C%A8%20%E6%98%9F%E9%87%8E%E9%81%93%E5%A4%AB" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-book">
-<h3><a href="/work/shokubutsu-hanaze-ugoka-nainoka-yowaku-t/">植物はなぜ<wbr>動かないのか<wbr> 弱くて<wbr>強い<wbr>植物のは<wbr>なし</a></h3>
-<p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">筑摩書房 ちくまプリマー新書、<wbr>稲垣栄洋<wbr>（2016年）</p>
-<p class="q"><span class="lb">話してみよう</span>動けない<wbr>植物は、<wbr>光や<wbr>水を<wbr>どうやって<wbr>手に<wbr>入れる？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%A4%8D%E7%89%A9%E3%81%AF%E3%81%AA%E3%81%9C%E5%8B%95%E3%81%8B%E3%81%AA%E3%81%84%E3%81%AE%E3%81%8B%20%E7%A8%B2%E5%9E%A3%E6%A0%84%E6%B4%8B&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%A4%8D%E7%89%A9%E3%81%AF%E3%81%AA%E3%81%9C%E5%8B%95%E3%81%8B%E3%81%AA%E3%81%84%E3%81%AE%E3%81%8B%20%E7%A8%B2%E5%9E%A3%E6%A0%84%E6%B4%8B" rel="noopener">図書館で借りる</a></p>
-</li>
-<li class="w k-book">
-<h3><a href="/work/chourui-gakusha-dakaratte-tori-ga-suki-d/">鳥類学者だからって、<wbr>鳥が<wbr>好きだと<wbr>思うなよ。</a></h3>
-<p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">読める所</span>本屋・図書館</p>
-<p class="meta">新潮社<wbr>（新潮文庫）、<wbr>川上和人</p>
-<p class="q"><span class="lb">話してみよう</span>研究者は<wbr>無人島で<wbr>どうやって<wbr>鳥を<wbr>調べる？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E9%B3%A5%E9%A1%9E%E5%AD%A6%E8%80%85%E3%81%A0%E3%81%8B%E3%82%89%E3%81%A3%E3%81%A6%E3%80%81%E9%B3%A5%E3%81%8C%E5%A5%BD%E3%81%8D%E3%81%A0%E3%81%A8%E6%80%9D%E3%81%86%E3%81%AA%E3%82%88&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E9%B3%A5%E9%A1%9E%E5%AD%A6%E8%80%85%E3%81%A0%E3%81%8B%E3%82%89%E3%81%A3%E3%81%A6%E3%80%81%E9%B3%A5%E3%81%8C%E5%A5%BD%E3%81%8D%E3%81%A0%E3%81%A8%E6%80%9D%E3%81%86%E3%81%AA%E3%82%88" rel="noopener">図書館で借りる</a></p>
-</li>
 </ul></section>
-<section class="kg" id="g-game"><h2>ゲーム<span class="n">10作品</span></h2>
+<section class="kg" id="g-game"><h2>ゲーム<span class="n">9作品</span></h2>
 <ul class="works">
 <li class="w k-game">
 <h3><a href="/work/alba-a-wildlife-adventure-aruba-wairudor/">Alba: A Wildlife Adventure<wbr>（アルバ ワイルドライフ・アドベンチャー）</a></h3>
@@ -1189,14 +1072,6 @@ footer a { display: inline-block; }
 <p class="q"><span class="lb">話してみよう</span>砂漠や<wbr>雪山に<wbr>いた<wbr>ポケモンは、<wbr>すむ<wbr>場所に<wbr>合わせて<wbr>体が<wbr>どうなっていた？</p>
 <p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%AC%E3%83%83%E3%83%88%20Switch&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
 </li>
-<li class="w k-game">
-<h3><a href="/work/shimuaasu/">シムアース</a></h3>
-<p class="meta"><span class="kd">ゲーム</span> <span>おすすめ：中学から</span></p>
-<p><span class="lb">遊べる所</span>ファミコンなど<wbr>（家の<wbr>Switchでは<wbr>遊べません）</p>
-<p class="meta">1990年 マクシス<wbr>（ウィル・ライト）。<wbr>パソコン版、<wbr>のちスーパーファミコン版<wbr>（イマジニア）。<wbr>ガイア理論を<wbr>もとに<wbr>した<wbr>惑星シミュレーション</p>
-<p class="q"><span class="lb">話してみよう</span>大気や<wbr>海や<wbr>生き物は、<wbr>地球の<wbr>中で<wbr>どうつながっているの？</p>
-<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%A0%E3%82%A2%E3%83%BC%E3%82%B9%20%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
-</li>
 </ul></section>
 <section class="kg" id="g-tv"><h2>番組・動画<span class="n">7作品</span></h2>
 <ul class="works">
@@ -1251,6 +1126,136 @@ footer a { display: inline-block; }
 <p><span class="lb">見られる所</span>Netflixで<wbr>見放題</p>
 <p class="meta">Netflixドキュメンタリー<wbr>（2021年）</p>
 <p class="q"><span class="lb">話してみよう</span>サンゴ礁には、<wbr>なぜたくさんの<wbr>生き物が<wbr>集まる？</p>
+</li>
+</ul></section>
+<section class="kg" id="g-later"><h2>中学生からが<wbr>目安の<wbr>作品<span class="n">15作品</span></h2>
+<p class="note">この<wbr>サイトの<wbr>目安では、<wbr>小学生には<wbr>まだ<wbr>早めの<wbr>作品です。<wbr>お子さんにすすめる<wbr>ときは、<wbr>保護者の<wbr>方が<wbr>先に<wbr>内容を<wbr>確かめてください。</p>
+<ul class="works">
+<li class="w k-book">
+<h3><a href="/work/chinmoku-no-haru/">沈黙の<wbr>春</a></h3>
+<p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">新潮文庫、<wbr>レイチェル・カーソン</p>
+<p class="q"><span class="lb">話してみよう</span>畑に<wbr>まいた<wbr>農薬は、<wbr>食物連鎖で<wbr>どこまで<wbr>広がる？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%B2%88%E9%BB%99%E3%81%AE%E6%98%A5%20%E6%96%B0%E6%BD%AE%E6%96%87%E5%BA%AB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%B2%88%E9%BB%99%E3%81%AE%E6%98%A5%20%E6%96%B0%E6%BD%AE%E6%96%87%E5%BA%AB" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-film">
+<h3><a href="/work/cheishingu-aisu/">チェイシング・アイス</a></h3>
+<p class="meta"><span class="kd">映画</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">見られる所</span>配信・レンタル<wbr>（時期で<wbr>変わります）</p>
+<p class="meta">2012年米国ドキュメンタリー<wbr>（原題 Chasing Ice、<wbr>写真家ジェームズ・<wbr>バログ）</p>
+<p class="q"><span class="lb">話してみよう</span>氷河がとけると、<wbr>地球に<wbr>どんな<wbr>ことが<wbr>起きる？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%83%81%E3%82%A7%E3%82%A4%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%A2%E3%82%A4%E3%82%B9%20DVD&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+</li>
+<li class="w k-manga">
+<h3><a href="/work/kuma-uchi-no-onna/">クマ撃ちの<wbr>女</a></h3>
+<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">新潮社<wbr>「くらげバンチ」、<wbr>安島薮太</p>
+<p class="warn"><span class="lb">注意</span><span class="wt">こわい・つらい</span><span class="wt">暴力・戦い</span>クマに<wbr>よる<wbr>襲撃・解体など<wbr>残酷な<wbr>描写が<wbr>ある</p>
+<p class="q"><span class="lb">話してみよう</span>クマが<wbr>人の<wbr>住む<wbr>所に<wbr>出てくるのは、<wbr>どんな<wbr>とき？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%9E%E6%92%83%E3%81%A1%E3%81%AE%E5%A5%B3%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%AF%E3%83%9E%E6%92%83%E3%81%A1%E3%81%AE%E5%A5%B3%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-manga">
+<h3><a href="/work/7seeds/">7SEEDS<wbr>（漫画）</a></h3>
+<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">小学館<wbr>「別冊少女コミック」<wbr>ほか、<wbr>田村由美、<wbr>全35巻</p>
+<p class="warn"><span class="lb">注意</span><span class="wt">死・別れ</span><span class="wt">暴力・戦い</span>暴力・死の<wbr>描写が<wbr>ある</p>
+<p class="q"><span class="lb">話してみよう</span>人類が<wbr>いなくなった<wbr>後、<wbr>生き物の<wbr>世界は<wbr>どう<wbr>変わる？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=7SEEDS%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=7SEEDS%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-manga">
+<h3><a href="/work/hyouryuu-kyoushitsu/">漂流教室</a></h3>
+<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span>　<span>全11巻</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">小学館<wbr>「週刊少年サンデー」、<wbr>楳図かず<wbr>お</p>
+<p class="warn"><span class="lb">注意</span><span class="wt">こわい・つらい</span><span class="wt">暴力・戦い</span>暴力・恐怖の<wbr>描写が<wbr>多い</p>
+<p class="q"><span class="lb">話してみよう</span>汚染で<wbr>荒れはてた<wbr>未来の<wbr>地球に、<wbr>何が<wbr>残る？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%BC%82%E6%B5%81%E6%95%99%E5%AE%A4%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%BC%82%E6%B5%81%E6%95%99%E5%AE%A4%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-film">
+<h3><a href="/work/7seeds/">7SEEDS<wbr>（アニメ）</a></h3>
+<p class="meta"><span class="kd">アニメ</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">見られる所</span>Netflixで<wbr>見放題</p>
+<p class="meta">テレビアニメ<wbr>（2019年、<wbr>Netflix）</p>
+<p class="warn"><span class="lb">注意</span><span class="wt">死・別れ</span><span class="wt">暴力・戦い</span>暴力・死の<wbr>描写が<wbr>ある</p>
+<p class="q"><span class="lb">話してみよう</span>人類が<wbr>いなくなった<wbr>後、<wbr>生き物の<wbr>世界は<wbr>どう<wbr>変わる？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=7SEEDS%20%E3%82%A2%E3%83%8B%E3%83%A1&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+</li>
+<li class="w k-book">
+<h3><a href="/work/uootaashippu-daun-no-usagi-tachi/">ウォーターシップ・ダウンの<wbr>ウサギたち</a></h3>
+<p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">評論社、<wbr>リチャード・アダムズ<wbr>（神宮輝夫 訳）<wbr>上下巻。<wbr>1978年に<wbr>アニメ映画化</p>
+<p class="warn"><span class="lb">注意</span><span class="wt">死・別れ</span><span class="wt">暴力・戦い</span>動物どうしの<wbr>争いで<wbr>死ぬ<wbr>場面が<wbr>ある</p>
+<p class="q"><span class="lb">話してみよう</span>人が<wbr>土地を<wbr>開発すると、<wbr>そこに<wbr>すむ<wbr>動物は<wbr>どうなる？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%83%BB%E3%83%80%E3%82%A6%E3%83%B3%E3%81%AE%E3%82%A6%E3%82%B5%E3%82%AE%E3%81%9F%E3%81%A1&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%83%BB%E3%83%80%E3%82%A6%E3%83%B3%E3%81%AE%E3%82%A6%E3%82%B5%E3%82%AE%E3%81%9F%E3%81%A1" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-book">
+<h3><a href="/work/kami-kyo-naanaa-nichijou/">神去なあなあ日常</a></h3>
+<p class="meta"><span class="kd">小説</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">徳間書店<wbr>（徳間文庫）、<wbr>三浦しをん。<wbr>林業の<wbr>村で<wbr>働く<wbr>若者の<wbr>物語。<wbr>続編『神去なあなあ夜話』。<wbr>2014年映画『WOOD JOB!〜神去なあなあ日常〜』</p>
+<p class="q"><span class="lb">話してみよう</span>森を<wbr>育てるのに、<wbr>なぜ<wbr>百年も<wbr>かかるの？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E7%A5%9E%E5%8E%BB%E3%81%AA%E3%81%82%E3%81%AA%E3%81%82%E6%97%A5%E5%B8%B8&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E7%A5%9E%E5%8E%BB%E3%81%AA%E3%81%82%E3%81%AA%E3%81%82%E6%97%A5%E5%B8%B8" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-book">
+<h3><a href="/work/haru-no-kazoe-kata/">春の<wbr>数えかた</a></h3>
+<p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">新潮文庫、<wbr>日高敏隆。<wbr>季節と<wbr>生き物を<wbr>めぐる<wbr>エッセイ。<wbr>日本エッセイスト・クラブ賞</p>
+<p class="q"><span class="lb">話してみよう</span>虫や<wbr>花は、<wbr>どうやって<wbr>春が<wbr>来た<wbr>ことを<wbr>知るの？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%98%A5%E3%81%AE%E6%95%B0%E3%81%88%E3%81%8B%E3%81%9F%20%E6%97%A5%E9%AB%98%E6%95%8F%E9%9A%86&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%98%A5%E3%81%AE%E6%95%B0%E3%81%88%E3%81%8B%E3%81%9F%20%E6%97%A5%E9%AB%98%E6%95%8F%E9%9A%86" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-book">
+<h3><a href="/work/tabi-wosuru-ki/">旅を<wbr>する<wbr>木</a></h3>
+<p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">文春文庫、<wbr>星野道夫。<wbr>アラスカに<wbr>暮らした<wbr>写真家の<wbr>エッセイ集</p>
+<p class="q"><span class="lb">話してみよう</span>アラスカの<wbr>大自然で、<wbr>生き物は<wbr>どう<wbr>つながっているの？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%97%85%E3%82%92%E3%81%99%E3%82%8B%E6%9C%A8%20%E6%98%9F%E9%87%8E%E9%81%93%E5%A4%AB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%97%85%E3%82%92%E3%81%99%E3%82%8B%E6%9C%A8%20%E6%98%9F%E9%87%8E%E9%81%93%E5%A4%AB" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-game">
+<h3><a href="/work/shimuaasu/">シムアース</a></h3>
+<p class="meta"><span class="kd">ゲーム</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">遊べる所</span>ファミコンなど<wbr>（家の<wbr>Switchでは<wbr>遊べません）</p>
+<p class="meta">1990年 マクシス<wbr>（ウィル・ライト）。<wbr>パソコン版、<wbr>のちスーパーファミコン版<wbr>（イマジニア）。<wbr>ガイア理論を<wbr>もとに<wbr>した<wbr>惑星シミュレーション</p>
+<p class="q"><span class="lb">話してみよう</span>大気や<wbr>海や<wbr>生き物は、<wbr>地球の<wbr>中で<wbr>どうつながっているの？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%A0%E3%82%A2%E3%83%BC%E3%82%B9%20%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a></p>
+</li>
+<li class="w k-book">
+<h3><a href="/work/shokubutsu-hanaze-ugoka-nainoka-yowaku-t/">植物はなぜ<wbr>動かないのか<wbr> 弱くて<wbr>強い<wbr>植物のは<wbr>なし</a></h3>
+<p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">筑摩書房 ちくまプリマー新書、<wbr>稲垣栄洋<wbr>（2016年）</p>
+<p class="q"><span class="lb">話してみよう</span>動けない<wbr>植物は、<wbr>光や<wbr>水を<wbr>どうやって<wbr>手に<wbr>入れる？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E6%A4%8D%E7%89%A9%E3%81%AF%E3%81%AA%E3%81%9C%E5%8B%95%E3%81%8B%E3%81%AA%E3%81%84%E3%81%AE%E3%81%8B%20%E7%A8%B2%E5%9E%A3%E6%A0%84%E6%B4%8B&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E6%A4%8D%E7%89%A9%E3%81%AF%E3%81%AA%E3%81%9C%E5%8B%95%E3%81%8B%E3%81%AA%E3%81%84%E3%81%AE%E3%81%8B%20%E7%A8%B2%E5%9E%A3%E6%A0%84%E6%B4%8B" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-manga">
+<h3><a href="/work/mai-no-mushi-gurashi/">麻衣の<wbr>虫ぐらし</a></h3>
+<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から一人で</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">竹書房<wbr>（まんがくらぶ）、<wbr>本編2巻＋特別編、<wbr>雨がっぱ少女群</p>
+<p class="q"><span class="lb">話してみよう</span>畑の<wbr>虫は、<wbr>作物に<wbr>とって<wbr>敵？<wbr>味方？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E9%BA%BB%E8%A1%A3%E3%81%AE%E8%99%AB%E3%81%90%E3%82%89%E3%81%97%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E9%BA%BB%E8%A1%A3%E3%81%AE%E8%99%AB%E3%81%90%E3%82%89%E3%81%97%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-book">
+<h3><a href="/work/chourui-gakusha-dakaratte-tori-ga-suki-d/">鳥類学者だからって、<wbr>鳥が<wbr>好きだと<wbr>思うなよ。</a></h3>
+<p class="meta"><span class="kd">本</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">新潮社<wbr>（新潮文庫）、<wbr>川上和人</p>
+<p class="q"><span class="lb">話してみよう</span>研究者は<wbr>無人島で<wbr>どうやって<wbr>鳥を<wbr>調べる？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E9%B3%A5%E9%A1%9E%E5%AD%A6%E8%80%85%E3%81%A0%E3%81%8B%E3%82%89%E3%81%A3%E3%81%A6%E3%80%81%E9%B3%A5%E3%81%8C%E5%A5%BD%E3%81%8D%E3%81%A0%E3%81%A8%E6%80%9D%E3%81%86%E3%81%AA%E3%82%88&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E9%B3%A5%E9%A1%9E%E5%AD%A6%E8%80%85%E3%81%A0%E3%81%8B%E3%82%89%E3%81%A3%E3%81%A6%E3%80%81%E9%B3%A5%E3%81%8C%E5%A5%BD%E3%81%8D%E3%81%A0%E3%81%A8%E6%80%9D%E3%81%86%E3%81%AA%E3%82%88" rel="noopener">図書館で借りる</a></p>
+</li>
+<li class="w k-manga">
+<h3><a href="/work/doubutsuno-kuni/">どうぶつの<wbr>国</a></h3>
+<p class="meta"><span class="kd">漫画</span> <span>おすすめ：中学から</span></p>
+<p><span class="lb">読める所</span>本屋・図書館</p>
+<p class="meta">本<wbr>（講談社、<wbr>別冊少年マガジン、<wbr>全14巻）。<wbr>作：雷句誠。<wbr>2013年 講談社漫画賞</p>
+<p class="warn"><span class="lb">注意</span><span class="wt">こわい・つらい</span><span class="wt">暴力・戦い</span>動物が<wbr>食べられる<wbr>場面、<wbr>残酷な<wbr>戦いが<wbr>ある</p>
+<p class="q"><span class="lb">話してみよう</span>食べる<wbr>動物と<wbr>食べられる<wbr>動物は、<wbr>友だちに<wbr>なれる？</p>
+<p class="go"><a class="ab" href="https://www.amazon.co.jp/s?k=%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%81%AE%E5%9B%BD%20%E6%BC%AB%E7%94%BB&amp;i=stripbooks&amp;tag=kyominotane-22" rel="sponsored noopener">Amazonで探す<small>（広告）</small></a><a href="https://calil.jp/search?q=%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%81%AE%E5%9B%BD%20%E6%BC%AB%E7%94%BB" rel="noopener">図書館で借りる</a></p>
 </li>
 </ul></section><nav class="rel" aria-label="キャラクターから選ぶ"><h2 class="sm">好きなキャラクターから選ぶ</h2><ul class="chips"><li><a href="/chara/doraemon/#shakai">ドラえもん</a></li><li><a href="/chara/conan/#rika">名探偵コナン</a></li><li><a href="/chara/ryotsu/#rika">こち亀（両さん）</a></li><li><a href="/chara/pokemon/#rika">ポケモン</a></li><li><a href="/chara/">すべてのキャラクター</a></li></ul></nav><nav class="rel" aria-label="小5・6のおすすめ一覧"><h2>小5・6のおすすめ一覧</h2><ul class="chips"><li><a href="/pick/e56-manga/">漫画</a></li><li><a href="/pick/e56-film/">アニメ・映画</a></li><li><a href="/pick/e56-book/">本</a></li><li><a href="/pick/e56-game/">ゲーム</a></li></ul></nav><section class="rel"><h2>小5・6 理科のほかの単元</h2><ul class="chips"><li><a href="/unit/r5-tenki/">小5・6 理科「天気の変化」</a></li><li><a href="/unit/r5-seimei/">小5・6 理科「生命のつながり（発芽・メダカ・人の誕生）」</a></li><li><a href="/unit/r5-tokekata/">小5・6 理科「もののとけ方」</a></li><li><a href="/unit/r5-nagare/">小5・6 理科「流れる水のはたらき」</a></li><li><a href="/unit/r5-denjishaku/">小5・6 理科「電磁石」</a></li><li><a href="/unit/r6-nensho/">小5・6 理科「ものの燃え方」</a></li><li><a href="/unit/r6-suiyoeki/">小5・6 理科「水溶液の性質」</a></li><li><a href="/unit/r6-tsuki/">小5・6 理科「月と太陽」</a></li><li><a href="/unit/r6-karada/">小5・6 理科「人の体のはたらき」</a></li><li><a href="/unit/r6-kaseki/">小5・6 理科「土地のつくりと化石」</a></li><li><a href="/unit/r5-furiko/">小5・6 理科「ふりこの運動」</a></li><li><a href="/unit/r6-teko/">小5・6 理科「てこのはたらき」</a></li><li><a href="/unit/r6-hatsuden/">小5・6 理科「電気の利用（発電・蓄電）」</a></li><li><a href="/unit/r6-shokubutsu/">小5・6 理科「植物の養分と水の通り道」</a></li></ul></section><section class="rel"><h2>この単元の作品があるテーマ</h2><ul class="chips"><li><a href="/theme/fushigi/">ふしぎを見つける</a></li><li><a href="/theme/mushi-ikimono/">虫と生き物</a></li><li><a href="/theme/shizen-kankyo/">地球の自然と環境</a></li><li><a href="/theme/kyoryu-shinka/">恐竜と進化</a></li><li><a href="/theme/uchu/">月と星と宇宙</a></li><li><a href="/theme/tenki-bosai/">天気と地震と防災</a></li><li><a href="/theme/inochi-kin/">命と菌のふしぎ</a></li><li><a href="/theme/sekai-chiri/">世界の地理とくらし</a></li><li><a href="/theme/mangashou-no-ninki-saku/">漫画賞の人気作</a></li></ul></section>
 </main>
