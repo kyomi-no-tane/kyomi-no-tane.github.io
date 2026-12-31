@@ -109,6 +109,13 @@
     document.querySelector(".slb").hidden = q.hidden; // 検索しているときは出さない
   }
 
+  // 漫画のおすすめ一覧に、読み放題の案内を1つだけ。はじめの段（広告の説明がある所）のすぐ後ろ
+  const PLUS = "https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=kyominotane-22";
+  function plus() {
+    const a = PLUS && /^\/pick\/[\w-]+-manga\/$/.test(location.pathname) && document.querySelector("main .adline")?.closest("section");
+    if (a && !document.querySelector(".slp")) a.insertAdjacentHTML("afterend", `<section class="rel slp"><h2>漫画を読み放題で読む</h2><p>Kindle+<wbr>（前の名前は<wbr><span>Kindle Unlimited</span>）は、<wbr>毎月<wbr>決まった<wbr>料金で、<wbr>対象の<wbr>本と<wbr>漫画を<wbr>読める<wbr>Amazonの<wbr>サービスです。<wbr>対象の<wbr>作品は<wbr>入れかわるので、<wbr>読みたい<wbr>漫画が<wbr>入っているかを<wbr>先に<wbr>見てください。<wbr>申し込むと<wbr>自動で<wbr>続き、<wbr>やめるときは<wbr>手続きが<wbr>いります。</p><p class="go"><a class="ab" href="${PLUS}" rel="sponsored noopener">Kindle+の<wbr>案内を<wbr>見る<small>（広告）</small></a></p></section>`);
+  }
+
   // スマホの Amazon のアプリでは Kindle 本を買えない（iPhone も Android も）。サイトからアプリを開かせないことはできず、
   // 自動で切りかえるページは Amazon の決まりで使えないので、押したら、ブラウザで開くやり方をその場に出す（2026-12-31）
   const UA = navigator.userAgent, IOS = /iPhone|iPad|iPod/.test(UA) || (navigator.maxTouchPoints > 1 && !/Android|Windows|CrOS|Linux/.test(UA));
@@ -126,13 +133,14 @@
     const d = document.createElement("div"), at = a.closest(".bk") || a.closest("p, li") || a, b = document.createElement("a"), here = new URL(location.href);
     here.searchParams.set("openExternalBrowser", "1"); // LINE の公式の決まり。この印を付けた住所は、LINE の外のブラウザで開く
     d.className = "kp"; d.tabIndex = -1; d.setAttribute("role", "group"); d.setAttribute("aria-labelledby", "kp-t");
-    const no = `<p class="kp-t" id="kp-t">Amazonの<wbr>アプリでは、<wbr>Kindle本を<wbr>買えません</p>`, end = `<p class="kp-x"><button type="button">とじる</button></p>`;
+    const J = a.href.includes("/hz/signup"), BUY = J ? "申し込めます" : "買えます"; // 読み放題は、買うのではなく申し込む
+    const no = `<p class="kp-t" id="kp-t">Amazonの<wbr>アプリでは、<wbr>${J ? "申し込めない<wbr>ことが<wbr>あります" : "Kindle本を<wbr>買えません"}</p>`, end = `<p class="kp-x"><button type="button">とじる</button></p>`;
     d.innerHTML = INAPP
-      ? `${no}<p>この<wbr>ページを、<wbr>いつもの<wbr>ブラウザで<wbr>開くと<wbr>買えます。</p><ol>`
+      ? `${no}<p>この<wbr>ページを、<wbr>いつもの<wbr>ブラウザで<wbr>開くと<wbr>${BUY}。</p><ol>`
         + (LINE ? `<li>下の<wbr>ボタンを<wbr>押す<span class="kp-a"><a href="${here.pathname + here.search}">いつもの<wbr>ブラウザで<wbr>開く</a></span></li>`
           : `<li>この<wbr>アプリの<wbr>メニュー<wbr><span class="kp-i">（「…」や</span><wbr>共有の<wbr>マーク）から、<wbr><span class="kp-i"><b>「ブラウザで<wbr>開く」</b>か</span><wbr><span class="kp-i"><b>「${BR}で<wbr>開く」</b>を</span><wbr>えらぶ<span class="kp-m" aria-hidden="true"><i>${BR}で開く</i><i></i></span></li>`)
-        + `<li>開いた<wbr>ページで、<wbr>もう一度<wbr>Kindleの<wbr>ボタンを<wbr>押す</li></ol><p class="kp-f">Amazonの<wbr>アプリを<wbr>入れて<wbr>いない<wbr>ときは、<wbr>ここからでも<wbr>買えます。</p><p class="kp-a kp-b"></p>${end}`
-      : `${no}<p>次のように<wbr>開くと、<wbr>ブラウザで<wbr>買えます。</p>`
+        + `<li>開いた<wbr>ページで、<wbr>もう一度<wbr>Kindleの<wbr>ボタンを<wbr>押す</li></ol><p class="kp-f">Amazonの<wbr>アプリを<wbr>入れて<wbr>いない<wbr>ときは、<wbr>ここからでも<wbr>${BUY}。</p><p class="kp-a kp-b"></p>${end}`
+      : `${no}<p>次のように<wbr>開くと、<wbr>ブラウザで<wbr>${BUY}。</p>`
         + `<ol><li>下の<wbr>ボタンを、<wbr>指で<wbr>長押しする<span class="kp-a kp-b"><svg viewBox="0 0 32 40" aria-hidden="true"><path d="M11 23V6.500a3 3 0 0 1 6 0V18l8.600 2.200a4 4 0 0 1 2.900 4.500l-1.300 8.300a6 6 0 0 1-5.900 5h-6a6 6 0 0 1-5-2.700L3.900 26.500a2.500 2.500 0 0 1 3.800-3.200z"/></svg></span></li>`
         + `<li>出てきた<wbr>一覧の<wbr><span class="kp-i"><b>「${TAB}」</b>を<wbr>えらぶ</span><span class="kp-m" aria-hidden="true"><i>${TAB}</i><i></i></span></li>`
         + (SAFARI ? "" : `<li>画面の<wbr>${/iPhone.*CriOS/.test(UA) ? "下" : "はし"}に<wbr>ある、<wbr>数字の<wbr>入った<wbr><span class="kp-i">四角<span class="kp-n" aria-hidden="true">2</span>を</span><wbr>押して、<wbr>Amazonの<wbr>ページに<wbr>うつる</li>`)
@@ -174,6 +182,8 @@
 .sl-b button[aria-pressed="true"] > :first-child { color: #c46a00; }
 .sl-b small { font-size: .8125rem; color: #5f5f5f; word-break: keep-all; overflow-wrap: anywhere; }
 .slt { display: block; justify-self: start; inline-size: fit-content; background: #fdf1e0; color: #7a4205; border-radius: 4px; padding: 0 7px; font-size: .75rem; font-weight: 700; line-height: 1.8; }
+.slp p { word-break: keep-all; overflow-wrap: anywhere; }
+.slp p > span { white-space: nowrap; }
 .kp { flex: 1 1 100%; grid-column: 1 / -1; box-sizing: border-box; margin: 8px 0 12px; padding: 14px 14px 4px; background: #fff; border: 2px solid #1f6b4a; border-radius: 10px; color: #333; font-size: .9375rem; font-weight: 400; line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere; }
 .kp:focus { outline: none; }
 .kp p { margin: 0; }
@@ -214,6 +224,7 @@
     work();
     cards();
     strip();
+    plus();
     // 開いたままのページでも、次の始まりか終わりの時刻に出し直す
     const n = Date.now(), ts = [];
     for (const k in S) ts.push(t0(S[k].s), t1(S[k].e));
