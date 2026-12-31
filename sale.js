@@ -112,6 +112,39 @@
     document.querySelector(".slb").hidden = q.hidden; // 検索しているときは出さない
   }
 
+  // スマホの Amazon のアプリでは Kindle 本を買えない（iPhone も Android も）。サイトからアプリを開かせないことはできず、
+  // 自動で切りかえるページは Amazon の決まりで使えないので、押したら、ブラウザで開くやり方をその場に出す（2026-12-31）
+  const UA = navigator.userAgent, IOS = /iPhone|iPad|iPod/.test(UA) || (navigator.maxTouchPoints > 1 && !/Android|Windows|CrOS|Linux/.test(UA));
+  const KW = "kyomi-amazon-web", SAFARI = IOS && /Version\/.*Safari\//.test(UA) && !/CriOS|FxiOS|EdgiOS|Line\//.test(UA);
+  // この端末では押すとブラウザのまま開く（アプリが入っていない）と分かったら覚えて、次からは案内を出さない
+  const web = (v) => { try { if (v === undefined) return localStorage.getItem(KW) === "1"; if (v) localStorage.setItem(KW, "1"); else localStorage.removeItem(KW); } catch (e) { /* 保存できない設定 */ } return false; };
+  let gone = null; // いま押して開いたボタン。ページが切りかわればブラウザ、画面がかくれただけならアプリ
+  addEventListener("pagehide", () => { if (gone) web(true); gone = null; });
+  document.addEventListener("visibilitychange", () => { if (document.hidden || !gone) return; const a = gone; gone = null; web(false); if (!a.closest(".kp")) how(a); });
+  function how(a) {
+    document.querySelector(".kp")?.remove();
+    const d = document.createElement("div"), at = a.closest(".bk") || a.closest("p, li") || a, b = document.createElement("a"), tab = SAFARI ? "新規タブで開く" : "新しいタブで開く";
+    d.className = "kp"; d.tabIndex = -1; d.setAttribute("role", "group"); d.setAttribute("aria-labelledby", "kp-t");
+    d.innerHTML = `<p class="kp-t" id="kp-t">Amazonの<wbr>アプリでは、<wbr>Kindle本を<wbr>買えません</p><p>次のように<wbr>開くと、<wbr>ブラウザで<wbr>買えます。</p>`
+      + `<ol><li>下の<wbr>ボタンを、<wbr>指で<wbr>長押しする<span class="kp-a"><svg viewBox="0 0 32 40" aria-hidden="true"><path d="M11 23V6.500a3 3 0 0 1 6 0V18l8.600 2.200a4 4 0 0 1 2.900 4.500l-1.300 8.300a6 6 0 0 1-5.900 5h-6a6 6 0 0 1-5-2.700L3.900 26.500a2.500 2.500 0 0 1 3.800-3.200z"/></svg></span></li>`
+      + `<li>出てきた<wbr>一覧の<wbr><span class="kp-i"><b>「${tab}」</b>を<wbr>えらぶ</span><span class="kp-m" aria-hidden="true"><i>${tab}</i><i></i></span></li>`
+      + (SAFARI ? "" : `<li>画面の<wbr>${/iPhone.*CriOS/.test(UA) ? "下" : "はし"}に<wbr>ある、<wbr>数字の<wbr>入った<wbr><span class="kp-i">四角<span class="kp-n" aria-hidden="true">2</span>を</span><wbr>押して、<wbr>Amazonの<wbr>ページに<wbr>うつる</li>`)
+      + `</ol><p class="kp-f">Amazonの<wbr>アプリを<wbr>入れて<wbr>いない<wbr>ときは、<wbr>ボタンを<wbr>ふつうに<wbr>押しても<wbr>開きます。</p><p class="kp-x"><button type="button">とじる</button></p>`;
+    b.href = a.getAttribute("href"); b.rel = "sponsored noopener"; b.innerHTML = a.innerHTML; if (a.target) b.target = a.target;
+    d.querySelector(".kp-a").prepend(b);
+    d.querySelector("button").addEventListener("click", () => { d.remove(); a.focus({ preventScroll: true }); });
+    if (at.matches("li")) at.append(d); else at.after(d);
+    d.focus({ preventScroll: true });
+    d.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  }
+  if (IOS || /Android/.test(UA)) document.addEventListener("click", (e) => {
+    const a = e.target.closest?.("a[href]");
+    if (!a || !/amazon\.co\.jp\/(?:s\?.*digital-text|kindle-dbs\/|b\?node=)/.test(a.href)) return;
+    if (a.closest(".kp") || web()) { gone = a.target ? null : a; return; } // 別のタブで開く形は、見分けられないので覚えない
+    e.preventDefault();
+    how(a);
+  });
+
   const css = document.createElement("style");
   css.textContent = `
 .sl { background: #fdf1e0; border: 1px solid #f0cf9f; border-radius: 8px; padding: 10px 12px 6px; margin-block-end: 10px; }
@@ -131,6 +164,26 @@
 .sl-b button[aria-pressed="true"] > :first-child { color: #c46a00; }
 .sl-b small { font-size: .8125rem; color: #5f5f5f; word-break: keep-all; overflow-wrap: anywhere; }
 .slt { display: block; justify-self: start; inline-size: fit-content; background: #fdf1e0; color: #7a4205; border-radius: 4px; padding: 0 7px; font-size: .75rem; font-weight: 700; line-height: 1.8; }
+.kp { flex: 1 1 100%; grid-column: 1 / -1; box-sizing: border-box; margin: 8px 0 12px; padding: 14px 14px 4px; background: #fff; border: 2px solid #1f6b4a; border-radius: 10px; color: #333; font-size: .9375rem; font-weight: 400; line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere; }
+.kp:focus { outline: none; }
+.kp p { margin: 0; }
+.kp .kp-t { font-size: 1.0625rem; font-weight: 700; line-height: 1.5; }
+.kp ol { list-style: none; counter-reset: kp; display: grid; gap: 14px; margin: 12px 0; padding: 0; }
+.kp li { counter-increment: kp; position: relative; display: block; padding: 0 0 0 34px; border: 0; }
+.kp li::before { content: counter(kp); position: absolute; inset: 1px auto auto 0; inline-size: 24px; block-size: 24px; border-radius: 50%; background: #1f6b4a; color: #fff; font-size: .875rem; font-weight: 700; line-height: 24px; text-align: center; }
+.kp-a { position: relative; display: block; inline-size: fit-content; margin-block: 8px 14px; }
+.kp-a a { display: block; min-block-size: 0; padding: 12px 34px 12px 16px; border: 2px solid #1f6b4a; border-radius: 26px; background: #fff; color: #1f6b4a; font-size: .9375rem; font-weight: 700; line-height: 1.6; text-decoration: none; }
+.kp-a a small { font-weight: 400; white-space: nowrap; }
+.kp-i { display: inline-block; }
+.kp-a svg { position: absolute; inset: 22px 0 auto auto; inline-size: 34px; pointer-events: none; fill: #fde9cf; stroke: #7a4205; stroke-width: 2; stroke-linejoin: round; }
+.kp-m { display: block; max-inline-size: 230px; margin-block-start: 8px; border: 1px solid #d5d0c4; border-radius: 12px; background: #f6f4ef; overflow: hidden; }
+.kp-m i { display: block; min-block-size: 36px; padding: 4px 14px; font-style: normal; line-height: 28px; }
+.kp-m i:first-child { background: #fdf1e0; color: #7a4205; font-weight: 700; box-shadow: inset 0 0 0 2px #e8892b; border-radius: 12px 12px 0 0; }
+.kp-m i:empty { border-block-start: 1px solid #e4e1da; background: linear-gradient(#d5d0c4, #d5d0c4) 14px 50% / 90px 8px no-repeat; }
+.kp-n { display: inline-grid; place-items: center; inline-size: 26px; block-size: 26px; margin-inline: 6px; border: 2px solid #333; border-radius: 6px; font-size: .875rem; font-weight: 700; line-height: 1; vertical-align: -4px; }
+.kp .kp-f { font-size: .8125rem; color: #5f5f5f; line-height: 1.6; }
+.kp .kp-x { text-align: end; }
+.kp-x button { min-block-size: 44px; padding: 0 6px; border: 0; background: none; color: #1f6b4a; font: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .slb { background: #fdf1e0; border-radius: 8px; padding: 12px 14px 4px; margin-block: 4px 14px; min-inline-size: 0; }
 .slb h2 { margin: 0 0 6px; padding: 0; border: 0; background: none; font-size: 15px; line-height: 1.5; }
 .slb-n { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 8px; margin: 0 0 6px; }
