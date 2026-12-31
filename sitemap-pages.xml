@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kyomi-no-tane.github.io/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://kyomi-no-tane.github.io/theme/fushigi/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://kyomi-no-tane.github.io/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://kyomi-no-tane.github.io/theme/fushigi/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/theme/machi-anzen/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/theme/mushi-ikimono/konchuu/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/theme/mushi-ikimono/doubutsu-petto/</loc><lastmod>2026-12-30</lastmod></url>
@@ -63,7 +63,7 @@
   <url><loc>https://kyomi-no-tane.github.io/theme/sekaishi/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/theme/sansu/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/theme/sugaku/suugaku-no-monogatari/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://kyomi-no-tane.github.io/theme/sugaku/nazotoki-suiri/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://kyomi-no-tane.github.io/theme/sugaku/nazotoki-suiri/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/theme/sugaku/shougi-igo-boodogeemu/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/theme/sugaku/tetsugaku/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/theme/sugaku/</loc><lastmod>2026-12-30</lastmod></url>
@@ -160,13 +160,13 @@
   <url><loc>https://kyomi-no-tane.github.io/unit/r3-hikari/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/r3-oto/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/r3-jishaku/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://kyomi-no-tane.github.io/unit/r3-denki/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://kyomi-no-tane.github.io/unit/r3-denki/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/r4-kisetsu/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/r4-hone/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/r4-tsuki/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/r4-mizu/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/r4-tenki/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://kyomi-no-tane.github.io/unit/r4-denryu/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://kyomi-no-tane.github.io/unit/r4-denryu/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/r4-kuki/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/r4-amamizu/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/s3-machi/</loc><lastmod>2026-12-31</lastmod></url>
@@ -210,7 +210,7 @@
   <url><loc>https://kyomi-no-tane.github.io/unit/r6-kankyo/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/r5-furiko/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/r6-teko/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://kyomi-no-tane.github.io/unit/r6-hatsuden/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://kyomi-no-tane.github.io/unit/r6-hatsuden/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/r6-shokubutsu/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/s5-kokudo/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/unit/s5-nougyou/</loc><lastmod>2026-12-31</lastmod></url>
@@ -332,5 +332,5 @@
   <url><loc>https://kyomi-no-tane.github.io/list/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/about/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://kyomi-no-tane.github.io/policy/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://kyomi-no-tane.github.io/privacy/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://kyomi-no-tane.github.io/privacy/</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>

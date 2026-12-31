@@ -97,6 +97,10 @@ footer a { display: inline-block; }
 .intro h3 { font-size: 1rem; margin-block: 14px 4px; }
 .intro p { max-inline-size: 40em; word-break: keep-all; overflow-wrap: anywhere; }
 .forms-line { display: flex; flex-wrap: wrap; gap: 6px; margin-block: 4px 16px; padding: 0; list-style: none; }
+.fl-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 14px; margin-block: 0 8px; max-inline-size: 50em; }
+.fl-row .forms-line { margin-block: 0; }
+.jump a { display: inline-flex; align-items: center; gap: 4px; min-block-size: 44px; font-size: .9375rem; font-weight: 700; white-space: nowrap; }
+.gobox[id] { scroll-margin-block-start: 12px; }
 .ans { border: 2px solid var(--accent); border-radius: 8px; padding: 14px 16px; margin-block-end: 16px; max-inline-size: 50em; }
 .ans-age strong { font-family: var(--display); font-size: clamp(1.25rem, 6.2vw, 1.5rem); line-height: 1.4; margin-inline-end: 6px; white-space: nowrap; }
 .ans-age.each { display: grid; grid-template-columns: 4em 1fr; gap: 0 8px; align-items: baseline; }
@@ -160,7 +164,7 @@ h1 .h1-a { display: block; font-size: .72em; line-height: 1.45; margin-block-sta
 <footer><div class="wrap">
 <p><a href="/">トップページ</a>　<a href="/list/">テーマと学年から探す</a>　<a href="/nansai/">何歳から？ 早見表</a>　<a href="/haishin/netflix/">Netflixで選ぶ</a>　<a href="/haishin/prime/">プライムで選ぶ</a>　<a href="/chara/">キャラクターで選ぶ</a>　<a href="/sale/">Kindleのセール</a>　<a href="/about/">このサイトについて</a>　<a href="/policy/">編集方針</a>　<a href="/privacy/">プライバシー</a></p>
 <p>配信の状況は時期で変わります。<wbr>見る前に<wbr>アプリで<wbr>確かめてください。</p>
-<p class="amznote">Amazonのアソシエイトとして、興味のたねは適格販売により収入を得ています。「Amazonで探す」と「Kindle版を探す」はアソシエイトのリンクです。</p>
+<p class="amznote">Amazonのアソシエイトとして、興味のたねは適格販売により収入を得ています。「（広告）」と書いたAmazonへのリンクは、すべてアソシエイトのリンクです。</p>
 </div></footer>
 </body>
 </html>
