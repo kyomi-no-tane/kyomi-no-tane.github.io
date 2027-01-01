@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-kd-shinkan12-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20270101T051600Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜値引き：『ざつ旅 -That's Journey-』4〜5
+ 巻など2作品（KADOKAWAのセール）
+DESCRIPTION:KADOKAWAの12月の新刊に合わせたセール\n『ざつ旅
+  -That's Journey-』値引き 4〜5巻\n『北欧女子オーサが見つ
+ けた日本の不思議』値引き 1巻\nくわしく: https://kyomi-no-
+ tane.github.io/sale/#kd-shinkan12
+URL:https://kyomi-no-tane.github.io/sale/#kd-shinkan12
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜値引き：『ざつ旅 -That's Journey-』4
+ 〜5巻など2作品（KADOKAWAのセール）
+END:VALARM
+END:VEVENT
+END:VCALENDAR

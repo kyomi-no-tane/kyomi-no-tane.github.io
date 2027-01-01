@@ -9,19 +9,19 @@ DTSTAMP:20261231T042000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:きょうまで｜値引き：『ふしぎの国のバード』1〜
- 14巻など4作品（『ハルタ』のセール）
+ 5巻など4作品（『ハルタ』のセール）
 DESCRIPTION:KADOKAWA 年末年始ハルタ尽くしフェア 第1弾\n『
- ふしぎの国のバード』値引き 1〜14巻\n『本なら売るほ
- ど』値引き 1〜3巻\n『碧いホルスの瞳 -男装の女王の物
- 語-』値引き 全9巻\n『ウスズミの果て』値引き 1冊\nく
- わしく: https://kyomi-no-tane.github.io/sale/#kd-haruta
+ ふしぎの国のバード』値引き 1〜5巻\n『本なら売るほど
+ 』値引き 1巻\n『碧いホルスの瞳 -男装の女王の物語-』
+ 値引き 1冊\n『ウスズミの果て』値引き 1〜3巻\nくわし
+ く: https://kyomi-no-tane.github.io/sale/#kd-haruta
 URL:https://kyomi-no-tane.github.io/sale/#kd-haruta
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT5H
 DESCRIPTION:きょうまで｜値引き：『ふしぎの国のバード』
- 1〜14巻など4作品（『ハルタ』のセール）
+ 1〜5巻など4作品（『ハルタ』のセール）
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -8,19 +8,19 @@ UID:one-end-kiwami-gappon-2027-01-06@kyomi-no-tane.github.io
 DTSTAMP:20270101T040000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:きょうまで｜値引き：『将太の寿司』1〜7巻など3
+SUMMARY:きょうまで｜値引き：『将太の寿司』1〜7巻など4
  作品（「極！合本シリーズ」のセール）
 DESCRIPTION:「極！合本シリーズ」のセール\n『将太の寿司
  』値引き 1〜7巻\n『ミスター味っ子』値引き 1〜5巻\n『
- 喰いタン』値引き 1〜6巻\nくわしく: https://kyomi-no-tane.git
- hub.io/sale/#kiwami-gappon
+ 喰いタン』値引き 1〜6巻\n『押忍!!空手部』値引き 合本
+ 版\nくわしく: https://kyomi-no-tane.github.io/sale/#kiwami-gappon
 URL:https://kyomi-no-tane.github.io/sale/#kiwami-gappon
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT5H
 DESCRIPTION:きょうまで｜値引き：『将太の寿司』1〜7巻な
- ど3作品（「極！合本シリーズ」のセール）
+ ど4作品（「極！合本シリーズ」のセール）
 END:VALARM
 END:VEVENT
 END:VCALENDAR

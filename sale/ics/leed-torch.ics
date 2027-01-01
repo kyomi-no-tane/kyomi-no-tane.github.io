@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-leed-torch-2027-01-10@kyomi-no-tane.github.io
+DTSTAMP:20270101T051600Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:きょうまで｜無料・値引き：『宙に参る』など3作
+ 品（リイド社のフェア）
+DESCRIPTION:リイド社『宙に参る』完結記念のフェア\n『宙
+ に参る』無料 1巻、値引き 2〜5巻\n『サザンと彗星の少
+ 女』値引き 上下巻\n『大きい犬』値引き この1冊\nくわ
+ しく: https://kyomi-no-tane.github.io/sale/#leed-torch
+URL:https://kyomi-no-tane.github.io/sale/#leed-torch
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜無料・値引き：『宙に参る』など
+ 3作品（リイド社のフェア）
+END:VALARM
+END:VEVENT
+END:VCALENDAR

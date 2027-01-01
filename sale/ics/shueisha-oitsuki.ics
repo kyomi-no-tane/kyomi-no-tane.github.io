@@ -8,18 +8,19 @@ UID:one-end-shueisha-oitsuki-2027-01-11@kyomi-no-tane.github.io
 DTSTAMP:20270101T040000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:きょうまで｜『ラジエーションハウス』値引き 1
- 〜4巻
+SUMMARY:きょうまで｜『ラジエーションハウス』無料 1〜3
+ 巻、値引き 4巻
 DESCRIPTION:集英社「年末年始に追いつこう！ 未完結ロン
- グセラー特集」\n『ラジエーションハウス』値引き 1〜4
- 巻\nくわしく: https://kyomi-no-tane.github.io/sale/#shueisha-oitsuki
+ グセラー特集」\n『ラジエーションハウス』無料 1〜3巻
+ 、値引き 4巻\nくわしく: https://kyomi-no-tane.github.io/sale/#shu
+ eisha-oitsuki
 URL:https://kyomi-no-tane.github.io/sale/#shueisha-oitsuki
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT5H
-DESCRIPTION:きょうまで｜『ラジエーションハウス』値引き
-  1〜4巻
+DESCRIPTION:きょうまで｜『ラジエーションハウス』無料 1
+ 〜3巻、値引き 4巻
 END:VALARM
 END:VEVENT
 END:VCALENDAR

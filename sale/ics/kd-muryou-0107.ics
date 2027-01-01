@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-kd-muryou-0107-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20270101T051600Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜無料：『シャングリラ・フロンティ
+ ア〜クソゲーハンター、神ゲーに挑まんとす〜』1〜2巻
+ など3作品
+DESCRIPTION:講談社の漫画の無料（1月7日まで）\n『シャン
+ グリラ・フロンティア〜クソゲーハンター、神ゲーに
+ 挑まんとす〜』無料 1〜2巻\n『とんがり帽子のアトリエ
+ 』無料 1巻\n『望郷太郎』無料 1〜3巻\nくわしく: https://k
+ yomi-no-tane.github.io/sale/#kd-muryou-0107
+URL:https://kyomi-no-tane.github.io/sale/#kd-muryou-0107
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜無料：『シャングリラ・フロンテ
+ ィア〜クソゲーハンター、神ゲーに挑まんとす〜』1〜2
+ 巻など3作品
+END:VALARM
+END:VEVENT
+END:VCALENDAR

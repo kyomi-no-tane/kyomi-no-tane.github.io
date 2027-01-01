@@ -8,16 +8,18 @@ UID:one-end-hakusensha-lala-2027-01-11@kyomi-no-tane.github.io
 DTSTAMP:20270101T040000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:きょうまで｜『彼方から』値引き この1冊
+SUMMARY:きょうまで｜値引き：『彼方から』全14巻など2作
+ 品（白泉社のセール）
 DESCRIPTION:白泉社『LaLa』50周年のセール\n『彼方から』値
- 引き 1冊\nくわしく: https://kyomi-no-tane.github.io/sale/#hakusensh
- a-lala
+ 引き 全14巻\n『ラストゲーム』値引き 6〜11巻\nくわしく
+ : https://kyomi-no-tane.github.io/sale/#hakusensha-lala
 URL:https://kyomi-no-tane.github.io/sale/#hakusensha-lala
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT5H
-DESCRIPTION:きょうまで｜『彼方から』値引き この1冊
+DESCRIPTION:きょうまで｜値引き：『彼方から』全14巻など2
+ 作品（白泉社のセール）
 END:VALARM
 END:VEVENT
 END:VCALENDAR

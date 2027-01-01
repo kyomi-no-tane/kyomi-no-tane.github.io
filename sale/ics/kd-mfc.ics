@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-kd-mfc-2027-01-06@kyomi-no-tane.github.io
+DTSTAMP:20270101T051600Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:きょうまで｜『じいさんばあさん若返る』無料 1
+ 巻、値引き 2〜3巻
+DESCRIPTION:KADOKAWA「MFC」の12月の新刊に合わせたセール\n『
+ じいさんばあさん若返る』無料 1巻、値引き 2〜3巻\nく
+ わしく: https://kyomi-no-tane.github.io/sale/#kd-mfc
+URL:https://kyomi-no-tane.github.io/sale/#kd-mfc
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜『じいさんばあさん若返る』無料
+  1巻、値引き 2〜3巻
+END:VALARM
+END:VEVENT
+END:VCALENDAR

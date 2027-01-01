@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-kd-muryou-0105-2027-01-05@kyomi-no-tane.github.io
+DTSTAMP:20270101T051600Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:きょうまで｜無料：『亜人』1〜3巻など4作品
+DESCRIPTION:講談社の漫画の無料（1月5日まで）\n『亜人』
+ 無料 1〜3巻\n『平和の国の島崎へ』無料 1〜3巻\n『転生
+ したら第七王子だったので、気ままに魔術を極めます
+ 』無料 1〜2巻\n『GIANT KILLING』無料 1〜3巻\nくわしく: http
+ s://kyomi-no-tane.github.io/sale/#kd-muryou-0105
+URL:https://kyomi-no-tane.github.io/sale/#kd-muryou-0105
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜無料：『亜人』1〜3巻など4作品
+END:VALARM
+END:VEVENT
+END:VCALENDAR

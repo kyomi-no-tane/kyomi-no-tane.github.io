@@ -8,25 +8,25 @@ UID:one-end-afternoon-2027-01-04@kyomi-no-tane.github.io
 DTSTAMP:20261231T030500Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:きょうまで｜値引き：『メダリスト』1〜3巻など28
- 作品（講談社『アフタヌーン』のフェア）
+SUMMARY:きょうまで｜無料・値引き：『メダリスト』など2
+ 6作品（講談社『アフタヌーン』のフェア）
 DESCRIPTION:アフタヌーン40周年ありがとうフェア\n『メダ
- リスト』値引き 1〜3巻\n『宝石の国』値引き 1〜3巻\n『
- ブルーピリオド』値引き 1〜2巻\n『スキップとローファ
- ー』値引き 1〜2巻\n『おおきく振りかぶって』値引き 1
- 〜2巻\n『ヒストリエ』値引き 1〜3巻\n『寄生獣』値引き
-  1〜3巻\n『ヴィンランド・サガ』値引き 1〜3巻\n『ダー
- ウィン事変』値引き 1〜3巻\n『ワンダンス』値引き 1〜3
- 巻\n『波よ聞いてくれ』値引き 1〜3巻\n『宙のまにまに
- 』値引き 1〜3巻\nほか16作品\nくわしく: https://kyomi-no-tane
+ リスト』無料 1〜3巻\n『宝石の国』無料 1〜2巻、値引き
+  3巻\n『ブルーピリオド』無料 1〜2巻\n『スキップとロ
+ ーファー』無料 1〜2巻\n『おおきく振りかぶって』無料
+  1〜2巻\n『ヒストリエ』値引き 1〜3巻\n『寄生獣』無料 
+ 1〜3巻\n『ヴィンランド・サガ』無料 1〜2巻\n『ダーウ
+ ィン事変』無料 1〜3巻\n『ワンダンス』無料 1〜3巻\n『
+ 波よ聞いてくれ』無料 1〜3巻\n『ヨコハマ買い出し紀行
+ 』値引き 1〜2巻\nほか14作品\nくわしく: https://kyomi-no-tane
  .github.io/sale/#afternoon
 URL:https://kyomi-no-tane.github.io/sale/#afternoon
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT5H
-DESCRIPTION:きょうまで｜値引き：『メダリスト』1〜3巻な
- ど28作品（講談社『アフタヌーン』のフェア）
+DESCRIPTION:きょうまで｜無料・値引き：『メダリスト』な
+ ど26作品（講談社『アフタヌーン』のフェア）
 END:VALARM
 END:VEVENT
 END:VCALENDAR

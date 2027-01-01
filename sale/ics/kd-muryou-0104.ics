@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-kd-muryou-0104-2027-01-04@kyomi-no-tane.github.io
+DTSTAMP:20270101T051600Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:きょうまで｜無料：『図書館の大魔術師』1〜2巻
+ など5作品
+DESCRIPTION:講談社の漫画の無料（1月4日まで）\n『図書館
+ の大魔術師』無料 1〜2巻\n『だんドーン』無料 1〜3巻\n
+ 『出禁のモグラ』無料 1〜3巻\n『バトルスタディーズ』
+ 無料 1〜3巻\n『ブスなんて言わないで』無料 1巻\nくわ
+ しく: https://kyomi-no-tane.github.io/sale/#kd-muryou-0104
+URL:https://kyomi-no-tane.github.io/sale/#kd-muryou-0104
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜無料：『図書館の大魔術師』1〜2
+ 巻など5作品
+END:VALARM
+END:VEVENT
+END:VCALENDAR

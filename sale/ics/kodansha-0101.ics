@@ -8,26 +8,25 @@ UID:one-end-kodansha-0101-2027-01-14@kyomi-no-tane.github.io
 DTSTAMP:20270101T040000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:きょうまで｜値引き：『ザ・ファブル』はじめの
- 巻など21作品（講談社の新春セール）
+SUMMARY:きょうまで｜値引き：『ザ・ファブル』1〜3巻な
+ ど22作品（講談社の新春セール）
 DESCRIPTION:講談社「冬電書2027」新春初売りセール\n『ザ・
- ファブル』値引き はじめの巻\n『妹は知っている』値
- 引き はじめの巻\n『きのう何食べた?』値引き はじめの
- 巻\n『ふたりソロキャンプ』値引き はじめの巻\n『平和
- の国の島崎へ』値引き はじめの巻\n『亜人』値引き は
- じめの巻\n『宇宙兄弟』値引き はじめの巻\n『図書館の
- 大魔術師』値引き はじめの巻\n『とんがり帽子のアト
- リエ』値引き はじめの巻\n『1日外出録ハンチョウ』値
- 引き はじめの巻\n『だんドーン』値引き はじめの巻\n
- 『ひゃくえむ。』値引き はじめの巻\nほか9作品\nくわ
- しく: https://kyomi-no-tane.github.io/sale/#kodansha-0101
+ ファブル』値引き 1〜3巻\n『妹は知っている』値引き 1
+ 〜2巻\n『きのう何食べた?』値引き 1〜3巻\n『ふたりソ
+ ロキャンプ』値引き 1〜3巻\n『平和の国の島崎へ』値引
+ き 1〜3巻\n『亜人』値引き 1〜3巻\n『宇宙兄弟』値引き 
+ 1〜3巻\n『図書館の大魔術師』値引き 1〜3巻\n『とんが
+ り帽子のアトリエ』値引き 1巻\n『1日外出録ハンチョウ
+ 』値引き 1〜3巻\n『だんドーン』値引き 1〜3巻\n『ひゃ
+ くえむ。』値引き 1巻\nほか10作品\nくわしく: https://kyomi
+ -no-tane.github.io/sale/#kodansha-0101
 URL:https://kyomi-no-tane.github.io/sale/#kodansha-0101
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT5H
-DESCRIPTION:きょうまで｜値引き：『ザ・ファブル』はじめ
- の巻など21作品（講談社の新春セール）
+DESCRIPTION:きょうまで｜値引き：『ザ・ファブル』1〜3巻
+ など22作品（講談社の新春セール）
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-kd-muryou-0110-2027-01-10@kyomi-no-tane.github.io
+DTSTAMP:20270101T051600Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:きょうまで｜無料：『デキる猫は今日も憂鬱』1〜
+ 3巻など3作品
+DESCRIPTION:講談社の漫画の無料（1月10日まで）\n『デキる
+ 猫は今日も憂鬱』無料 1〜3巻\n『1日外出録ハンチョウ
+ 』無料 1〜3巻\n『妹は知っている』無料 1巻\nくわしく: 
+ https://kyomi-no-tane.github.io/sale/#kd-muryou-0110
+URL:https://kyomi-no-tane.github.io/sale/#kd-muryou-0110
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜無料：『デキる猫は今日も憂鬱』
+ 1〜3巻など3作品
+END:VALARM
+END:VEVENT
+END:VCALENDAR
