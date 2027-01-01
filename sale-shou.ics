@@ -10,38 +10,37 @@ X-WR-CALDESC:漫画・学習漫画・児童書の、Kindleのセールが
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:end-kodansha-2026-12-31@kyomi-no-tane.github.io
-DTSTAMP:20261231T085000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:きょうまで｜値引き：『ちはやふる』1〜3巻など4
- 作品（講談社の年末セール）
-DESCRIPTION:講談社「冬電書2027」年末読み納めセール\n『ち
- はやふる』値引き 1〜3巻\n『ダイヤのA』値引き 1〜3巻
- と『act2』1〜3巻\n『DAYS』値引き 1〜3巻\n『盤上のオリオ
- ン』値引き 1〜3巻\nくわしく: https://kyomi-no-tane.github.io/sa
- le/#kodansha
-URL:https://kyomi-no-tane.github.io/sale/#kodansha
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:end-afternoon-2027-01-04@kyomi-no-tane.github.io
-DTSTAMP:20261231T085000Z
+DTSTAMP:20270101T001600Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:きょうまで｜値引き：『メダリスト』1〜4巻など4
+SUMMARY:きょうまで｜値引き：『メダリスト』1〜3巻など4
  作品（講談社『アフタヌーン』のフェア）
 DESCRIPTION:アフタヌーン40周年ありがとうフェア\n『メダ
- リスト』値引き 1〜4巻\n『おおきく振りかぶって』値引
- き 1〜3巻\n『宙のまにまに』値引き 1〜3巻\n『ぼくらの
+ リスト』値引き 1〜3巻\n『おおきく振りかぶって』値引
+ き 1〜2巻\n『宙のまにまに』値引き 1〜3巻\n『ぼくらの
  よあけ』値引き 1巻\nくわしく: https://kyomi-no-tane.github.io/
  sale/#afternoon
 URL:https://kyomi-no-tane.github.io/sale/#afternoon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:end-kadokawa-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20270101T001600Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜値引き：『となりの関くん』全10巻
+ など3作品（KADOKAWAのセール）
+DESCRIPTION:カドカワ祭ニューイヤー2027 第1弾\n『となりの
+ 関くん』値引き 全10巻\n『ケロロ軍曹』値引き 1〜3巻\n
+ 『映画大好きポンポさん』値引き 1巻\nくわしく: https://
+ kyomi-no-tane.github.io/sale/#kadokawa
+URL:https://kyomi-no-tane.github.io/sale/#kadokawa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:end-hatsuuri-2027-01-07@kyomi-no-tane.github.io
-DTSTAMP:20261231T085000Z
+DTSTAMP:20270101T001600Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:きょうまで｜Amazonの初売り
@@ -52,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:start-hatsuuri-2027-01-03@kyomi-no-tane.github.io
-DTSTAMP:20261231T085000Z
+DTSTAMP:20270101T001600Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:きょうから｜Amazonの初売り
@@ -63,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:end-kd-haruta-2027-01-05@kyomi-no-tane.github.io
-DTSTAMP:20261231T085000Z
+DTSTAMP:20270101T001600Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:きょうまで｜『ふしぎの国のバード』値引き 1〜14

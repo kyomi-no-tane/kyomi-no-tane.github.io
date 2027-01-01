@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-haratetsuo-2027-01-03@kyomi-no-tane.github.io
+DTSTAMP:20270101T001600Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:きょうまで｜『花の慶次 -雲のかなたに-』値引き 
+ 1〜3巻
+DESCRIPTION:年末年始に読みたい 原哲夫作品フェア\n『花の
+ 慶次 -雲のかなたに-』値引き 1〜3巻\nくわしく: https://ky
+ omi-no-tane.github.io/sale/#haratetsuo
+URL:https://kyomi-no-tane.github.io/sale/#haratetsuo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜『花の慶次 -雲のかなたに-』値引
+ き 1〜3巻
+END:VALARM
+END:VEVENT
+END:VCALENDAR
