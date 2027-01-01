@@ -62,6 +62,7 @@
     if (kd && kd.dataset.x) { kd.remove(); kd = null; }
     if (kd && kd.closest(".sl")) { first.after(kd); kd.querySelectorAll("a").forEach((a) => { a.classList.remove("ab"); a.style.display = ""; }); }
     box.querySelectorAll(".sl, .sl-f").forEach((x) => x.remove());
+    document.querySelectorAll(".slu").forEach((x) => x.remove());
     const r = window.kyomiSale(s, !box.querySelector(".sv"));
     if (r.box) {
       const d = document.createElement("div");
@@ -75,6 +76,10 @@
       if (kd) { const e = keys(s).filter((k) => S[k].b), p = e.length && e.every((k) => S[k].pt); kd.querySelectorAll('a[href*="bbn="]').forEach((a) => { a.style.display = p ? "none" : ""; }); }
       if (kd && r.kindle) { kd.querySelectorAll("a").forEach((a) => a.classList.add("ab")); d.insertBefore(kd, d.querySelector(".sl-n, .sl-s")); }
       box.querySelector("h2").after(d);
+      // 最初の画面の種類の札（.forms-line）のとなりにも、一覧と同じ言葉の短い札を出す（2027-01-02）。押すと、この箱へ飛ぶ。
+      // cards() が .slt を全部消すので、札の名前は .slu にしてある。「読む・見るには↓」の行に置くと、スマホで1行ふえて、年齢の答えが50px下がる
+      const fl = document.querySelector(".fl-row .forms-line"), c = keys(s).filter(isBox).map((k) => S[k].c).find(Boolean);
+      if (fl && c && box.id) { const e = document.createElement("li"); e.className = "slu"; e.innerHTML = '<a><b><span></span><span aria-hidden="true"> ↓</span></b></a>'; e.querySelector("a").href = "#" + box.id; e.querySelector("span").textContent = c; fl.append(e); }
     }
     if (r.rest) {
       const g = [...box.querySelectorAll(".go")].filter((x) => !x.closest(".sl, nav")).pop() || first;
@@ -185,6 +190,11 @@
 .sl-b button[aria-pressed="true"] > :first-child { color: #c46a00; }
 .sl-b small { font-size: .8125rem; color: #5f5f5f; word-break: keep-all; overflow-wrap: anywhere; }
 .slt { display: block; justify-self: start; inline-size: fit-content; background: #fdf1e0; color: #7a4205; border-radius: 4px; padding: 0 7px; font-size: .75rem; font-weight: 700; line-height: 1.8; }
+.slu { align-self: center; }
+.slu a { display: block; text-decoration: none; }
+.slu b { display: block; background: #fdf1e0; color: #7a4205; border-radius: 4px; padding: 0 7px; font-size: .75rem; line-height: 1.8; white-space: nowrap; }
+.slu a:hover b { background: #fbe3c3; }
+@media (any-pointer: coarse) { .slu a { padding-block: 11px; margin-block: -11px; } }
 .slp p { word-break: keep-all; overflow-wrap: anywhere; }
 .slp p > span { white-space: nowrap; }
 .kp { flex: 1 1 100%; grid-column: 1 / -1; box-sizing: border-box; margin: 8px 0 12px; padding: 14px 14px 4px; background: #fff; border: 2px solid #1f6b4a; border-radius: 10px; color: #333; font-size: .9375rem; font-weight: 400; line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere; }
