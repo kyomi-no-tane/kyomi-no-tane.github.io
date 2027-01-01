@@ -399,10 +399,14 @@ body { font-size: 15px; line-height: 1.7; }
 .grades button { min-block-size: 44px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); font-family: var(--body); font-size: 15px; }
 .grades button[aria-pressed="true"], .chips button[aria-pressed="true"], .uchips [data-u][aria-pressed="true"], .forms button[aria-pressed="true"] { background: var(--soft); border-color: var(--accent); color: var(--soft-ink); }
 .uchips [data-u][aria-pressed="true"] .un { color: var(--soft-ink); }
+/* 選んだ印は、線と「✓」でも分かるようにする（2027-01-01）。✓ は var(--body) で出す（見出し用の大きいファイルを読ませないため） */
+.grades button[aria-pressed="true"], .chips button[aria-pressed="true"], .uchips [data-u][aria-pressed="true"], .forms button[aria-pressed="true"], .myhome .only[aria-pressed="true"], .mine button[aria-pressed="true"] { border-color: var(--soft-ink); box-shadow: inset 0 0 0 1px var(--soft-ink); }
+.grades button[aria-pressed="true"]::before, .chips button[aria-pressed="true"]::before, .uchips [data-u][aria-pressed="true"]::before, .forms button[aria-pressed="true"]::before { content: "✓"; font-family: var(--body); font-weight: 700; }
+.grades button[aria-pressed="true"]::before, .uchips [data-u][aria-pressed="true"]::before, .forms button[aria-pressed="true"]::before { margin-inline-end: 4px; }
 .chips button { font-family: var(--body); border: 1px solid var(--line); background: var(--paper); font-size: 14px; display: inline-flex; align-items: center; gap: 6px; }
 .si { inline-size: 20px; block-size: 20px; flex: none; color: var(--accent); }
 .uchips [data-u] { border: 1px solid var(--line); background: var(--paper); border-radius: 8px; }
-.myhome .only[aria-pressed="true"] { background: var(--soft); border-color: var(--accent); }
+.myhome .only[aria-pressed="true"] { background: var(--soft); border-color: var(--soft-ink); }
 .more { border-block: 1px solid var(--line); }
 .countbar { padding-block: 18px 2px; border-block-end: 1px solid var(--line); }
 #count strong { font-family: var(--body); font-weight: 700; }
