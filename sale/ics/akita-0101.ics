@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-akita-0101-2027-01-03@kyomi-no-tane.github.io
+DTSTAMP:20270101T040000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:きょうまで｜ポイント還元：『弱虫ペダル』など1
+ 5作品（秋田書店の週末セール）
+DESCRIPTION:Amazonマンガ毎週末セール（秋田書店）\n『弱虫
+ ペダル』ポイント還元 1冊\n『BEASTARS』ポイント還元 1冊
+ \n『僕の心のヤバイやつ』ポイント還元 1冊\n『覚悟の
+ ススメ』ポイント還元 1冊\n『ブラック・ジャック創作
+ 秘話〜手塚治虫の仕事場から〜』ポイント還元 1冊\n『
+ 片田舎のおっさん、剣聖になる 〜ただの田舎の剣術師
+ 範だったのに、大成した弟子たちが俺を放ってくれな
+ い件〜』ポイント還元 1冊\n『放課後ていぼう日誌』ポ
+ イント還元 1冊\n『天幕のジャードゥーガル』ポイント
+ 還元 1冊\n『クジラの子らは砂上に歌う』ポイント還元 
+ 1冊\n『海が走るエンドロール』ポイント還元 1冊\n『凪
+ のお暇』ポイント還元 1冊\n『ラーメン大好き小泉さん
+ 』ポイント還元 秋田書店版\nほか3作品\nくわしく: https:
+ //kyomi-no-tane.github.io/sale/#akita-0101
+URL:https://kyomi-no-tane.github.io/sale/#akita-0101
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜ポイント還元：『弱虫ペダル』な
+ ど15作品（秋田書店の週末セール）
+END:VALARM
+END:VEVENT
+END:VCALENDAR

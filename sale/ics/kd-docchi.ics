@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-kd-docchi-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20270101T040000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜『どっちが強い!?』値引き はじめの2
+ 0冊
+DESCRIPTION:『どっちが強い!?』10周年フェア\n『どっちが強
+ い!?』値引き はじめの20冊\nくわしく: https://kyomi-no-tane.g
+ ithub.io/sale/#kd-docchi
+URL:https://kyomi-no-tane.github.io/sale/#kd-docchi
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜『どっちが強い!?』値引き はじめ
+ の20冊
+END:VALARM
+END:VEVENT
+END:VCALENDAR

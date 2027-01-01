@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-dampier-2027-01-11@kyomi-no-tane.github.io
+DTSTAMP:20270101T040000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:きょうまで｜『ダンピアのおいしい冒険』値引き 
+ 1〜3巻
+DESCRIPTION:『ダンピアのおいしい冒険』のセール\n『ダン
+ ピアのおいしい冒険』値引き 1〜3巻\nくわしく: https://ky
+ omi-no-tane.github.io/sale/#dampier
+URL:https://kyomi-no-tane.github.io/sale/#dampier
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜『ダンピアのおいしい冒険』値引
+ き 1〜3巻
+END:VALARM
+END:VEVENT
+END:VCALENDAR

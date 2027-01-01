@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-shueisha-100nen-2027-01-15@kyomi-no-tane.github.io
+DTSTAMP:20270101T040000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:きょうまで｜値引き：『ゴールデンカムイ』1〜4
+ 巻など65作品（集英社の100周年セール）
+DESCRIPTION:集英社創業100周年記念「次の100年に残したい珠
+ 玉のマンガ特集」\n『ゴールデンカムイ』値引き 1〜4巻
+ \n『ここは今から倫理です。』値引き 1〜3巻\n『かぐや
+ 様は告らせたい〜天才たちの恋愛頭脳戦〜』値引き 1〜
+ 5巻\n『東京喰種トーキョーグール』値引き 1巻\n『東京
+ 喰種トーキョーグール：re』値引き 1巻\n『のあ先輩は
+ ともだち。』値引き 1〜3巻\n『Shrink〜精神科医ヨワイ〜
+ 』値引き 1〜5巻\n『久保さんは僕を許さない』値引き 1
+ 〜3巻\n『神々の山嶺』値引き 1巻\n『テラフォーマーズ
+ 』値引き 1〜5巻\n『九龍ジェネリックロマンス』値引き
+  1〜3巻\n『明日ちゃんのセーラー服』値引き 1〜3巻\nほ
+ か53作品\nくわしく: https://kyomi-no-tane.github.io/sale/#shueisha-
+ 100nen
+URL:https://kyomi-no-tane.github.io/sale/#shueisha-100nen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜値引き：『ゴールデンカムイ』1
+ 〜4巻など65作品（集英社の100周年セール）
+END:VALARM
+END:VEVENT
+END:VCALENDAR

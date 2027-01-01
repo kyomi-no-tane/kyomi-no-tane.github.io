@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-shueisha-oitsuki-2027-01-11@kyomi-no-tane.github.io
+DTSTAMP:20270101T040000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:きょうまで｜『ラジエーションハウス』値引き 1
+ 〜4巻
+DESCRIPTION:集英社「年末年始に追いつこう！ 未完結ロン
+ グセラー特集」\n『ラジエーションハウス』値引き 1〜4
+ 巻\nくわしく: https://kyomi-no-tane.github.io/sale/#shueisha-oitsuki
+URL:https://kyomi-no-tane.github.io/sale/#shueisha-oitsuki
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜『ラジエーションハウス』値引き
+  1〜4巻
+END:VALARM
+END:VEVENT
+END:VCALENDAR

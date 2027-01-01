@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kyomi-no-tane//sale//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:one-end-comic-ryu-2027-01-28@kyomi-no-tane.github.io
+DTSTAMP:20270101T040000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:きょうまで｜値引き：『推しが武道館いってくれ
+ たら死ぬ』1〜11巻など2作品（『COMICリュウ』のセール
+ ）
+DESCRIPTION:COMICリュウ20周年 年末年始大感謝祭\n『推しが
+ 武道館いってくれたら死ぬ』値引き 1〜11巻\n『アステ
+ ロイド・マイナーズ』値引き 1〜2巻\nくわしく: https://ky
+ omi-no-tane.github.io/sale/#comic-ryu
+URL:https://kyomi-no-tane.github.io/sale/#comic-ryu
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5H
+DESCRIPTION:きょうまで｜値引き：『推しが武道館いってく
+ れたら死ぬ』1〜11巻など2作品（『COMICリュウ』のセー
+ ル）
+END:VALARM
+END:VEVENT
+END:VCALENDAR

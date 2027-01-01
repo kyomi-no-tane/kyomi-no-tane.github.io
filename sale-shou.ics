@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:end-afternoon-2027-01-04@kyomi-no-tane.github.io
-DTSTAMP:20270101T001600Z
+DTSTAMP:20270101T040300Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:きょうまで｜値引き：『メダリスト』1〜3巻など4
@@ -26,21 +26,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:end-kadokawa-2027-01-07@kyomi-no-tane.github.io
-DTSTAMP:20270101T001600Z
+DTSTAMP:20270101T040300Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:きょうまで｜値引き：『となりの関くん』全10巻
  など3作品（KADOKAWAのセール）
 DESCRIPTION:カドカワ祭ニューイヤー2027 第1弾\n『となりの
  関くん』値引き 全10巻\n『ケロロ軍曹』値引き 1〜3巻\n
- 『映画大好きポンポさん』値引き 1巻\nくわしく: https://
- kyomi-no-tane.github.io/sale/#kadokawa
+ 『映画大好きポンポさん』値引き 1〜3巻\nくわしく: http
+ s://kyomi-no-tane.github.io/sale/#kadokawa
 URL:https://kyomi-no-tane.github.io/sale/#kadokawa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:end-hatsuuri-2027-01-07@kyomi-no-tane.github.io
-DTSTAMP:20270101T001600Z
+DTSTAMP:20270101T040300Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:きょうまで｜Amazonの初売り
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:start-hatsuuri-2027-01-03@kyomi-no-tane.github.io
-DTSTAMP:20270101T001600Z
+DTSTAMP:20270101T040300Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:きょうから｜Amazonの初売り
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:end-kd-haruta-2027-01-05@kyomi-no-tane.github.io
-DTSTAMP:20270101T001600Z
+DTSTAMP:20270101T040300Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:きょうまで｜『ふしぎの国のバード』値引き 1〜14
@@ -71,6 +71,125 @@ DESCRIPTION:KADOKAWA 年末年始ハルタ尽くしフェア 第1弾\n『
  ふしぎの国のバード』値引き 1〜14巻\nくわしく: https://k
  yomi-no-tane.github.io/sale/#kd-haruta
 URL:https://kyomi-no-tane.github.io/sale/#kd-haruta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-shueisha-100nen-2027-01-15@kyomi-no-tane.github.io
+DTSTAMP:20270101T040300Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:きょうまで｜値引き：『久保さんは僕を許さない
+ 』1〜3巻など15作品（集英社の100周年セール）
+DESCRIPTION:集英社創業100周年記念「次の100年に残したい珠
+ 玉のマンガ特集」\n『久保さんは僕を許さない』値引き
+  1〜3巻\n『ヤンキー君と科学ごはん』値引き 1〜2巻\n『
+ キン肉マン』値引き 1〜10巻\n『BUNGO -ブンゴ-』値引き 1
+ 〜10巻\n『キャプテン翼』値引き 1〜3巻\n『ライジング
+ インパクト』値引き 1〜2巻\n『俺物語!!』値引き 1〜5巻\
+ n『アシガール』値引き 1〜5巻\n『氷の城壁』値引き 1〜
+ 2巻\n『消えた初恋』値引き 1〜3巻\n『太陽よりも眩しい
+ 星』値引き 1〜4巻\n『椿町ロンリープラネット』値引き
+  1〜4巻\nほか3作品\nくわしく: https://kyomi-no-tane.github.io/sa
+ le/#shueisha-100nen
+URL:https://kyomi-no-tane.github.io/sale/#shueisha-100nen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-kodansha-0101-2027-01-14@kyomi-no-tane.github.io
+DTSTAMP:20270101T040300Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:きょうまで｜値引き：『宇宙兄弟』はじめの巻な
+ ど5作品（講談社の新春セール）
+DESCRIPTION:講談社「冬電書2027」新春初売りセール\n『宇宙
+ 兄弟』値引き はじめの巻\n『図書館の大魔術師』値引
+ き はじめの巻\n『とんがり帽子のアトリエ』値引き は
+ じめの巻\n『転生したら第七王子だったので、気ままに
+ 魔術を極めます』値引き はじめの巻\n『デキる猫は今
+ 日も憂鬱』値引き はじめの巻\nくわしく: https://kyomi-no-t
+ ane.github.io/sale/#kodansha-0101
+URL:https://kyomi-no-tane.github.io/sale/#kodansha-0101
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-akita-0101-2027-01-03@kyomi-no-tane.github.io
+DTSTAMP:20270101T040300Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:きょうまで｜ポイント還元：『弱虫ペダル』など5
+ 作品（秋田書店の週末セール）
+DESCRIPTION:Amazonマンガ毎週末セール（秋田書店）\n『弱虫
+ ペダル』ポイント還元 1冊\n『片田舎のおっさん、剣聖
+ になる 〜ただの田舎の剣術師範だったのに、大成した
+ 弟子たちが俺を放ってくれない件〜』ポイント還元 1冊
+ \n『放課後ていぼう日誌』ポイント還元 1冊\n『ラーメ
+ ン大好き小泉さん』ポイント還元 秋田書店版\n『名探
+ 偵マーニー』ポイント還元 1冊\nくわしく: https://kyomi-no-
+ tane.github.io/sale/#akita-0101
+URL:https://kyomi-no-tane.github.io/sale/#akita-0101
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-kd-docchi-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20270101T040300Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜『どっちが強い!?』値引き はじめの2
+ 0冊
+DESCRIPTION:『どっちが強い!?』10周年フェア\n『どっちが強
+ い!?』値引き はじめの20冊\nくわしく: https://kyomi-no-tane.g
+ ithub.io/sale/#kd-docchi
+URL:https://kyomi-no-tane.github.io/sale/#kd-docchi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-kd-jidousho-2027-01-07@kyomi-no-tane.github.io
+DTSTAMP:20270101T040300Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:きょうまで｜値引き：『日本の歴史』全16巻と別
+ 巻5冊など29作品（KADOKAWAの児童書のセール）
+DESCRIPTION:KADOKAWA「かぞくで読もう！児童書ふゆまつり」\
+ n『日本の歴史』値引き 全16巻と別巻5冊\n『世界の歴史
+ 』値引き 全20巻と別巻2冊\n『恐竜キングダム』値引き 1
+ 〜5巻\n『空想科学学園』値引き 4冊\n『のびーる国語 こ
+ とわざ』値引き この1冊\n『のびーる国語 百人一首』値
+ 引き この1冊\n『のびーる国語 無敵の語彙力 分かると
+ 差がつく言葉1000』値引き この1冊\n『のびーる理科 化
+ 学 空気と水・燃焼・水溶液・気体』値引き この1冊\n『
+ のびーる社会 政治のしくみ 憲法・選挙・国際社会他』
+ 値引き この1冊\n『まんが人物伝 アラン・チューリング
+ 』値引き この1冊\n『ロウソクの科学』値引き この1冊\n
+ 『ロウソクの科学 世界一の先生が教える超おもしろい
+ 理科』値引き この1冊\nほか17作品\nくわしく: https://kyomi
+ -no-tane.github.io/sale/#kd-jidousho
+URL:https://kyomi-no-tane.github.io/sale/#kd-jidousho
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-hakusensha-lala-2027-01-11@kyomi-no-tane.github.io
+DTSTAMP:20270101T040300Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:きょうまで｜『彼方から』値引き この1冊
+DESCRIPTION:白泉社『LaLa』50周年のセール\n『彼方から』値
+ 引き 1冊\nくわしく: https://kyomi-no-tane.github.io/sale/#hakusensh
+ a-lala
+URL:https://kyomi-no-tane.github.io/sale/#hakusensha-lala
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:end-kiwami-gappon-2027-01-06@kyomi-no-tane.github.io
+DTSTAMP:20270101T040300Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:きょうまで｜値引き：『将太の寿司』1〜7巻など3
+ 作品（「極！合本シリーズ」のセール）
+DESCRIPTION:「極！合本シリーズ」のセール\n『将太の寿司
+ 』値引き 1〜7巻\n『ミスター味っ子』値引き 1〜5巻\n『
+ 喰いタン』値引き 1〜6巻\nくわしく: https://kyomi-no-tane.git
+ hub.io/sale/#kiwami-gappon
+URL:https://kyomi-no-tane.github.io/sale/#kiwami-gappon
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
