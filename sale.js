@@ -46,7 +46,7 @@
     const p = document.createElement("p");
     p.className = "sl-b";
     p.innerHTML = '<button type="button"><span aria-hidden="true">★</span><span></span></button><small></small>';
-    const b = p.firstChild, show = () => { const h = has(); b.setAttribute("aria-pressed", String(h)); b.lastChild.textContent = h ? "お気に入りに入れました" : "お気に入りに入れる"; p.lastChild.innerHTML = "Kindleの<wbr>セールに<wbr>入ると、<wbr>" + (h ? '<a href="/">トップページ</a>' : "トップページ") + "の<wbr>上に<wbr>出ます"; };
+    const b = p.firstChild, show = () => { const h = has(); b.setAttribute("aria-pressed", String(h)); b.lastChild.textContent = h ? "お気に入りに入れました" : "お気に入りに入れる"; p.lastChild.innerHTML = (h ? '<a href="/">トップページ</a>' : "トップページ") + "の<wbr>★から、<wbr>まとめて<wbr>見られます"; };
     b.addEventListener("click", () => { const o = marks(); o.fav = has() ? o.fav.filter((x) => base(x) !== base(n)) : [...o.fav, n]; try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) { /* 保存できない設定 */ } show(); });
     show();
     const q = [...box.querySelectorAll(".go")].filter((x) => !x.closest("nav")).pop();
@@ -114,16 +114,15 @@
     });
   }
 
-  // トップの段。1〜2行だけにして、学年をえらぶ所を最初の画面に残す（2026-12-31）。お気に入りの作品がセールに入ったときだけ、その行を上に足す
+  // トップの段。1〜2行だけにして、学年をえらぶ所を最初の画面に残す（2026-12-31）
   function strip() {
     const q = document.querySelector("ul.quick");
     document.querySelectorAll(".slb").forEach((x) => x.remove());
     const ks = Object.keys(T).filter(on);
     if (!q || !ks.length) return;
     const live = (b) => N[b] && !X.includes(N[b]) && keys(N[b]).some((k) => S[k].g !== "gift"), all = Object.keys(N).filter(live), nm = (b) => `『${b.replace(/（.*?）/g, "")}』`;
-    const my = [...new Set(marks().fav.map(base))].filter(live), pick = all.map(nm).reduce((a, x) => (a.length < 3 && (!a.length || (a.join("") + x).length < 18) ? [...a, x] : a), []);
+    const pick = all.map(nm).reduce((a, x) => (a.length < 3 && (!a.length || (a.join("") + x).length < 18) ? [...a, x] : a), []);
     q.insertAdjacentHTML("afterend", `<section class="slb" aria-label="いまのKindleセール">`
-      + (my.length ? `<a class="fa" href="/sale/#mark"><b aria-hidden="true">★</b>お気に入りの<wbr>作品が、<wbr>いま<wbr>Kindleで<wbr>セール中です：${my.slice(0, 3).map(nm).join("<wbr>")}${my.length > 3 ? `ほか${my.length - 3}作品` : ""}</a>` : "")
       + `<a class="slb-a" href="/sale/"><span class="slb-h">いまの<wbr>Kindleセール${all.length ? `<span><b>${all.length}</b>作品</span>` : ""}</span><small>${all.length ? pick.join("<wbr>") + (all.length > pick.length ? "など" : "") : T[ks[0]] + "、<wbr>" + until(ks[0])}</small><span class="slb-m">見る</span></a></section>`);
     document.querySelector(".slb").hidden = q.hidden; // 検索しているときは出さない
   }
@@ -241,8 +240,6 @@
 .slb-h b { font-size: 21px; line-height: 1.25; margin-inline-end: 1px; color: #1f6b4a; }
 .slb-a small { grid-column: 1; font-size: 13px; color: #7a4205; }
 .slb-m { grid-area: 1 / 2 / span 2; font-size: 14px; font-weight: 700; color: #1f6b4a; text-decoration: underline; text-underline-offset: 3px; }
-.slb .fa { display: block; padding: 10px 14px; border-block-end: 1px solid #f0cf9f; font-size: 15px; font-weight: 700; text-decoration-color: #d9a563; text-underline-offset: 3px; }
-.slb .fa b { display: inline-block; color: #c46a00; margin-inline-end: 5px; }
 @media (min-width: 1000px) { .slb { grid-area: sale; margin-block: 10px 0; } .slb-a { grid-template-columns: auto minmax(0, 1fr) auto; gap: 0 18px; padding-block: 9px 10px; } .slb-a small { grid-column: auto; font-size: 14px; } .slb-m { grid-area: auto; } }`;
   document.head.append(css);
 
