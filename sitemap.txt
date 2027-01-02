@@ -496,7 +496,6 @@ https://kyomi-no-tane.github.io/work/alba-a-wildlife-adventure-aruba-wairudor/
 https://kyomi-no-tane.github.io/work/eiga-dora-emon-nobi-ta-no-nankyoku-kachi/
 https://kyomi-no-tane.github.io/work/eiga-dora-emon-nobi-futoto-animaru-wakus/
 https://kyomi-no-tane.github.io/work/eiga-dora-emon-nobi-ta-no-kaitei-oniiwa/
-https://kyomi-no-tane.github.io/work/cheishingu-aisu/
 https://kyomi-no-tane.github.io/work/ooshanzu/
 https://kyomi-no-tane.github.io/work/aasu/
 https://kyomi-no-tane.github.io/work/diipu-buruu/
@@ -724,7 +723,6 @@ https://kyomi-no-tane.github.io/work/gatsu-to-raika-to-kyuuketsu-hime/
 https://kyomi-no-tane.github.io/work/eiga-dora-emon-shin-nobi-ta-no-uchuu-kai/
 https://kyomi-no-tane.github.io/work/zero-gurabitei/
 https://kyomi-no-tane.github.io/work/2001-nen-uchuu-no-tabi/
-https://kyomi-no-tane.github.io/work/aporo-10-gou-1-2-uchuu-jidai-no-adobench/
 https://kyomi-no-tane.github.io/work/uchuu-nanchara-kotetsukun/
 https://kyomi-no-tane.github.io/work/kun-ha-houkago-insomunia/
 https://kyomi-no-tane.github.io/work/hayabusa-hayabusa/
@@ -861,7 +859,6 @@ https://kyomi-no-tane.github.io/work/sabaibaru-saitou-takawo/
 https://kyomi-no-tane.github.io/work/bokurano-funka-matsuri/
 https://kyomi-no-tane.github.io/work/ano-nichi-karano-manga/
 https://kyomi-no-tane.github.io/work/fire-boys-me-kuno-daigo/
-https://kyomi-no-tane.github.io/work/me-kuno-daigo-kajiba-no-bakayaroo/
 https://kyomi-no-tane.github.io/work/ine-murano-hi/
 https://kyomi-no-tane.github.io/work/shito-nippon/
 https://kyomi-no-tane.github.io/work/m8-emueito/
@@ -2530,7 +2527,6 @@ https://kyomi-no-tane.github.io/work/news-tantei-conan/
 https://kyomi-no-tane.github.io/work/purin-shakai/
 https://kyomi-no-tane.github.io/work/rurubu-manga-seiji/
 https://kyomi-no-tane.github.io/work/rurubu-manga-sdgs/
-https://kyomi-no-tane.github.io/work/shikago-7-saiban/
 https://kyomi-no-tane.github.io/work/biriibu-mirai-heno-daigyakuten/
 https://kyomi-no-tane.github.io/work/hitei-to-koutei/
 https://kyomi-no-tane.github.io/work/jikken-kingu-jikken-taiketsu-shiizun-2-3/
@@ -3179,7 +3175,6 @@ https://kyomi-no-tane.github.io/work/hiruda-hilda/
 https://kyomi-no-tane.github.io/work/guriin-eggu-ando-hamu/
 https://kyomi-no-tane.github.io/work/machiruda-za-myuujikaru/
 https://kyomi-no-tane.github.io/work/kuroosu/
-https://kyomi-no-tane.github.io/work/reo/
 https://kyomi-no-tane.github.io/work/mai-fea-redi/
 https://kyomi-no-tane.github.io/work/merii-popinzu/
 https://kyomi-no-tane.github.io/work/arufaburokkusu-alphablocks/
@@ -3189,7 +3184,6 @@ https://kyomi-no-tane.github.io/work/shugaa-rasshu/
 https://kyomi-no-tane.github.io/work/zuutopia/
 https://kyomi-no-tane.github.io/work/ritoru-maameido/
 https://kyomi-no-tane.github.io/work/tomu-sooyaa-no-bouken/
-https://kyomi-no-tane.github.io/work/waadopaateii-word-party/
 https://kyomi-no-tane.github.io/work/kokomeron-cocomelon/
 https://kyomi-no-tane.github.io/work/biitobaguzu-beat-bugs/
 https://kyomi-no-tane.github.io/work/hei-dagii-hey-duggee/
