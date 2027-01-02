@@ -586,8 +586,8 @@ footer { background: var(--tint); }
 <button type="button" class="jump" id="jump" hidden>学年を変える</button>
 <dialog id="work"></dialog>
 
-<script src="/data-1.js?v=e8abf034b4" onerror="kyomiNG()"></script>
-<script src="/data-2.js?v=6a7113411f" onerror="kyomiNG()"></script>
+<script src="/data-1.js?v=aaa9385b73" onerror="kyomiNG()"></script>
+<script src="/data-2.js?v=19a0da3285" onerror="kyomiNG()"></script>
 <script>
 {
 const AMZ_TAG = "kyominotane-22";
@@ -675,6 +675,7 @@ function fillIntro(w) {
 const AMZ_SHOW = /番組|動画|ウェブ|映像/;
 const AMZ_GOODS = /DVD|Blu-ray|ブルーレイ|書籍|本『|本（|出版|購入|レンタル/;
 const amz = (w) => {
+  if (w.noaz) return ""; // スマホやブラウザーだけのゲーム。Amazon で買う物が無い（作品ページの amz と同じ決まり）
   if (/free|school/.test(w.h) && !/buy/.test(w.h)) return "";
   if (AMZ_SHOW.test(w.k) && !AMZ_GOODS.test(w.where || "")) return "";
   return "https://www.amazon.co.jp/s?k=" + encodeURIComponent(amzKw(w)) + (toBooks(w) ? "&i=stripbooks" : "") + (AMZ_TAG ? "&tag=" + encodeURIComponent(AMZ_TAG) : "");
