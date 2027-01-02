@@ -134,11 +134,13 @@ h2 .n { margin-inline-start: 10px; font-size: .875rem; font-weight: 400; color: 
 .how dd { margin: 0 0 12px; word-break: keep-all; overflow-wrap: anywhere; }
 
 .hero { display: grid; }
-.hero h1 { grid-area: 1 / 1; display: grid; align-content: center; margin: 0 -16px; padding: 12px 16px; min-block-size: min(172px, 46vw); background: #f4f0e4; }
+.hero h1 { grid-area: 1 / 1; display: grid; align-content: center; margin: 0 -16px; padding: 12px 16px; min-block-size: min(172px, 58vw - 54px); background: #f4f0e4; }
 .hero h1 > span { position: relative; z-index: 1; max-inline-size: 7em; }
-.hero img { grid-area: 1 / 1; justify-self: end; align-self: end; block-size: min(170px, 44vw); inline-size: auto; margin-inline-end: -16px; }
+.hero img { grid-area: 1 / 1; justify-self: end; align-self: end; block-size: min(170px, 58vw - 56px); inline-size: auto; margin-inline-end: -16px; }
 .hero .by { margin-block: 10px 6px; }
-@media (min-width: 720px) {
+@media (max-width: 559px) { .naga h1 { font-size: clamp(1.25rem, 5.75vw, 1.6rem); } .naga h1 > span { max-inline-size: 8.2em; } }
+@media (min-width: 560px) { .hero h1 > span { max-inline-size: calc(100% - 200px); } }
+@media (min-width: 1000px) {
   .hero { position: relative; align-content: center; min-block-size: 264px; padding: 16px 315px 16px 28px; background: #f4f0e4; border-radius: 6px; overflow: hidden; }
   .hero h1 { margin: 0; padding: 0; min-block-size: 0; background: none; }
   .hero h1 > span { max-inline-size: none; }

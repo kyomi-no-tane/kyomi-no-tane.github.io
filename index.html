@@ -389,8 +389,10 @@ body { font-size: 15px; line-height: 1.7; }
 .mc:nth-child(4) { inset: auto 2px 4px auto; rotate: -4deg; z-index: 2; }
 .mk { font-size: 9px; font-weight: 700; opacity: .85; }
 .mt { font-size: 11px; font-weight: 700; line-height: 1.35; word-break: normal; line-break: strict; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.slide.kisetsu { position: relative; overflow: hidden; grid-template-columns: minmax(0, 1fr); padding-inline-end: min(197px, 50vw); background: #f4f0e4; }
+.kisetsu img { position: absolute; inset: auto 0 0 auto; block-size: min(170px, 44vw); inline-size: auto; }
 .sarrow { display: none; }
-.dots { position: absolute; inset-inline: 0; inset-block-end: 6px; display: flex; justify-content: center; gap: 2px; }
+.dots { position: absolute; inset-inline: 0; inset-block-end: 6px; display: flex; padding-inline-start: 14px; gap: 2px; }
 .dots button { inline-size: 24px; block-size: 24px; border: 0; padding: 0; background: none; cursor: pointer; display: grid; place-items: center; }
 .dots button::before { content: ""; inline-size: 8px; block-size: 8px; border-radius: 50%; background: rgb(0 0 0 / 22%); }
 .dots button[aria-current="true"]::before { background: var(--accent); }
@@ -406,7 +408,12 @@ body { font-size: 15px; line-height: 1.7; }
 .grades button[aria-pressed="true"]::before, .chips button[aria-pressed="true"]::before, .uchips [data-u][aria-pressed="true"]::before, .forms button[aria-pressed="true"]::before { content: "✓"; font-family: var(--body); font-weight: 700; }
 .grades button[aria-pressed="true"]::before, .uchips [data-u][aria-pressed="true"]::before, .forms button[aria-pressed="true"]::before { margin-inline-end: 4px; }
 .chips button { font-family: var(--body); border: 1px solid var(--line); background: var(--paper); font-size: 14px; display: inline-flex; align-items: center; gap: 6px; }
-.si { inline-size: 20px; block-size: 20px; flex: none; color: var(--accent); }
+.subjbox .chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; margin-inline: 0; padding-inline: 0; }
+.subjbox .chips button { position: relative; flex-direction: column; justify-content: center; gap: 4px; min-block-size: 92px; padding: 8px 2px; border-radius: 8px; font-size: 12px; line-height: 1.35; }
+.subjbox .chips button[aria-pressed="true"]::before { position: absolute; inset: 4px auto auto 6px; }
+.subjbox img, .subjbox svg { inline-size: 52px; block-size: 52px; flex: none; }
+.subjbox svg { padding: 7px; }
+@media (min-width: 760px) { .subjbox .chips { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
 .uchips [data-u] { border: 1px solid var(--line); background: var(--paper); border-radius: 8px; }
 .myhome .only[aria-pressed="true"] { background: var(--soft); border-color: var(--soft-ink); }
 .more { border-block: 1px solid var(--line); }
@@ -480,6 +487,9 @@ footer { background: var(--tint); }
   .sarrow { display: grid; place-items: center; position: absolute; inset-block-start: calc(50% - 22px); inline-size: 44px; block-size: 44px; border-radius: 50%; border: 0; background: rgb(255 255 255 / 92%); box-shadow: 0 1px 6px rgb(0 0 0 / 15%); cursor: pointer; }
   .sarrow.prev { inset-inline-start: 8px; } .sarrow.next { inset-inline-end: 8px; }
   .slide { padding-inline-start: 64px; }
+  .slide.kisetsu { padding-inline-end: 306px; }
+  .kisetsu img { block-size: 260px; }
+  .dots { padding-inline-start: 56px; }
 }
 @media (min-width: 1000px) {
   .topin { grid-template-columns: auto minmax(0, 420px) auto; justify-content: space-between; padding-block: 12px; }
@@ -492,8 +502,10 @@ footer { background: var(--tint); }
   .side { grid-area: side; grid-row: 2 / span 4; padding-block-start: 0; }
   .grades .btns { grid-template-columns: repeat(2, minmax(0, 1fr)); max-inline-size: none; }
   .chips { flex-wrap: wrap; overflow: visible; margin-inline: 0; padding-inline: 0; }
-  .subjbox .chips { display: grid; gap: 0; }
-  .subjbox .chips button { justify-content: flex-start; inline-size: 100%; min-block-size: 50px; border: 0; border-block-end: 1px solid var(--line); border-radius: 0; padding-inline: 4px; background: none; font-size: 14px; }
+  .subjbox .chips { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .subjbox .chips button { flex-direction: row; justify-content: flex-start; gap: 10px; inline-size: 100%; min-block-size: 54px; border: 0; border-block-end: 1px solid var(--line); border-radius: 0; padding: 4px; background: none; font-size: 14px; }
+  .subjbox .chips button[aria-pressed="true"]::before { position: static; order: 1; }
+  .subjbox img, .subjbox svg { inline-size: 44px; block-size: 44px; }
   .subjbox .chips button[aria-pressed="true"] { background: var(--soft); }
   .uchips { display: grid; }
   .uchips [data-u] { inline-size: 100%; }
@@ -608,18 +620,9 @@ const P = {
   tv: '<rect x="3" y="8" width="18" height="11" rx="2"/><path d="M8 3.5l4 4.5 4-4.5"/>',
 };
 const icon = (g) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[g]}</svg>`;
-// 教科の絵（左の分類の一覧で使う）
-const SP = {
-  "すべて": '<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',
-  "理科": '<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/>',
-  "社会": '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.4 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.4-3.5-8.5s1-5.9 3.5-8.5z"/>',
-  "算数・数学": '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/>',
-  "国語": '<path d="M5 4h10l4 4v12H5z"/><path d="M9 9h6M9 13h6M9 17h4"/>',
-  "英語": '<path d="M4 5h11v8H9l-3 3v-3H4z"/><path d="M15 9h5v8h-2v3l-3-3h-4v-2"/>',
-  "情報": '<rect x="3.5" y="5" width="17" height="11" rx="1.5"/><path d="M8 20h8M12 16v4M9 9l-2 2 2 2M15 9l2 2-2 2"/>',
-  "芸術・体育・家庭": '<path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.8 1.8-1.7 0-1.2-1-1.6-1-2.6 0-.9.7-1.7 1.8-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="14.5" cy="7" r="1"/>',
-};
-const sIcon = (v) => SP[v] ? `<svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SP[v]}</svg>` : "";
+// 教科の絵（「すべて」はロゴの芽）
+const SP = { "理科": "rika", "社会": "shakai", "算数・数学": "sansu", "国語": "kokugo", "英語": "eigo", "情報": "joho", "芸術・体育・家庭": "geijutsu" };
+const sIcon = (v) => SP[v] ? `<img src="${IMG}kyouka-${SP[v]}.webp" width="128" height="128" alt="" loading="lazy">` : document.querySelector(".logo svg").outerHTML;
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const wb = (s) => esc(s).replace(/\|/g, "<wbr>");
 const plain = (s) => String(s).replace(/\|/g, "");
@@ -648,6 +651,7 @@ const lib = (w) => "https://calil.jp/search?q=" + encodeURIComponent(amzKw(w));
 // 作品の紹介（最初の2文）と作品ページの場所。公開版は works.json を初めて小窓を開いたときに読む
 let WJ = null;
 const WORK_BASE = "/work/";
+const IMG = WORK_BASE.replace("work/", "img/");
 let wjLoad = null;
 function loadWJ() {
   if (WJ) return Promise.resolve(WJ);
@@ -972,7 +976,7 @@ function renderIdx() {
 
 function chips(key, values) {
   const box = document.getElementById("f-" + key);
-  box.innerHTML = ["すべて", ...values].map((v) => `<button type="button" data-v="${esc(v)}" aria-pressed="false">${key === "subj" ? sIcon(v) : ""}${esc(v)}</button>`).join("");
+  box.innerHTML = ["すべて", ...values].map((v) => `<button type="button" data-v="${esc(v)}" aria-pressed="false">${key === "subj" ? `${sIcon(v)}<span>${esc(v).replace(/・/g, "・<wbr>")}</span>` : esc(v)}</button>`).join("");
   box.addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
@@ -1304,6 +1308,8 @@ const slides = document.getElementById("slides");
 const sideSeason = document.getElementById("side-season");
 const dots = document.getElementById("dots");
 let featKey = "";
+// 季節の絵（月ごと。無い月は、表紙をならべた絵のまま）
+const KISETSU = { 12: "fuyu", 1: "fuyu", 2: "fuyu", 3: "haru", 4: "haru", 7: "natsu", 8: "natsu", 10: "aki", 11: "aki" };
 function renderFeat() {
 if (!featReady || featKey === F.stage + older) return;
 featKey = F.stage + older;
@@ -1311,9 +1317,10 @@ FEAT = buildFeat();
 slides.innerHTML = FEAT.map((f, i) => {
   const seen = new Set(), pickW = [];
   for (const w of f.ws) { const b = baseOf(w); if (!seen.has(b) && pickW.length < 4) { seen.add(b); pickW.push(w); } }
-  return `<a class="slide c${i % 4}" href="#${f.go}" data-go="${f.go}" aria-label="${esc(f.t)}（${f.n}作品）"><span class="stext"><span class="sbadge">${esc(f.badge)}</span>`
+  const e = !i && f.go.startsWith("ss-") && KISETSU[new Date().getMonth() + 1];
+  return `<a class="slide c${i % 4}${e ? " kisetsu" : ""}" href="#${f.go}" data-go="${f.go}" aria-label="${esc(f.t)}（${f.n}作品）"><span class="stext"><span class="sbadge">${esc(f.badge)}</span>`
     + `<span class="stitle">${f.tw ? wb(f.tw) : esc(f.t)}</span><span class="ssub">${esc(f.sub)}</span><span class="smore">${f.n}作品を見る</span></span>`
-    + `<span class="collage" aria-hidden="true">${pickW.map((w) => `<span class="mc k-${kg(w.k)}"><span class="mk">${esc(w.k.split("・")[0])}</span><span class="mt">${esc(baseOf(w))}</span></span>`).join("")}</span></a>`;
+    + (e ? `<img src="${IMG}${e}.webp" width="770" height="680" alt="" fetchpriority="high"></a>` : `<span class="collage" aria-hidden="true">${pickW.map((w) => `<span class="mc k-${kg(w.k)}"><span class="mk">${esc(w.k.split("・")[0])}</span><span class="mt">${esc(baseOf(w))}</span></span>`).join("")}</span></a>`);
 }).join("");
 dots.innerHTML = FEAT.map((f, i) => `<button type="button" data-i="${i}" aria-label="${i + 1}つめの特集" aria-current="${i === 0}"></button>`).join("");
 sideSeason.innerHTML = FEAT.filter((f) => f.go.startsWith("ss-")).map((f) => `<li><a href="#${f.go}" data-go="${f.go}"><span class="rt">${esc(f.t)}<small>${f.n}作品</small></span></a></li>`).join("");
