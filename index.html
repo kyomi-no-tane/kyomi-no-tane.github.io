@@ -586,8 +586,8 @@ footer { background: var(--tint); }
 <button type="button" class="jump" id="jump" hidden>学年を変える</button>
 <dialog id="work"></dialog>
 
-<script src="/data-1.js?v=5a7f999915" onerror="kyomiNG()"></script>
-<script src="/data-2.js?v=fc48f3a5a5" onerror="kyomiNG()"></script>
+<script src="/data-1.js?v=52d169dedf" onerror="kyomiNG()"></script>
+<script src="/data-2.js?v=4949039e89" onerror="kyomiNG()"></script>
 <script>
 {
 const AMZ_TAG = "kyominotane-22";
@@ -812,7 +812,7 @@ function coverOf(ti, wi, w, grp) {
     : w.also ? `<span class="tag t-also">${esc(w.also).replace(/・/g, "・<wbr>")}もあり</span>` : "";
   const own = w.h.split(" ").filter((x) => TAG[x]), via = new Map();
   if (grp) for (const [x] of grp.slice(1)) if (ageOk(x)) for (const h of x.h.split(" ")) if (TAG[h] && !own.includes(h) && !via.has(h)) via.set(h, formOf(x));
-  const tags = own.map((x) => `<span class="tag t-${x}">${TAG[x]}</span>`).join("") + [...via].map(([x, f]) => `<span class="tag t-${x}">${esc(f)}は${TAG[x]}</span>`).join("");
+  const tags = (w.s2o ? '<span class="tag t-switch">Switch 2だけ</span>' : "") + own.map((x) => `<span class="tag t-${x}">${TAG[x]}</span>`).join("") + [...via].map(([x, f]) => `<span class="tag t-${x}">${esc(f)}は${TAG[x]}</span>`).join("");
   const kl = esc(w.k.split("・")[0]);
   return `<li><button type="button" class="cover k-${g}" data-t="${ti}" data-w="${wi}"${grp ? ` data-g="${grp.map((x) => x[1]).join(",")}"` : ""} aria-haspopup="dialog">`
     + `<span class="thumb" aria-hidden="true"><span class="tk">${kl}</span></span>`
