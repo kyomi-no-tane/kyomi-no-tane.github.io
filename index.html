@@ -586,8 +586,8 @@ footer { background: var(--tint); }
 <button type="button" class="jump" id="jump" hidden>学年を変える</button>
 <dialog id="work"></dialog>
 
-<script src="/data-1.js?v=aaa9385b73" onerror="kyomiNG()"></script>
-<script src="/data-2.js?v=19a0da3285" onerror="kyomiNG()"></script>
+<script src="/data-1.js?v=5a7f999915" onerror="kyomiNG()"></script>
+<script src="/data-2.js?v=fc48f3a5a5" onerror="kyomiNG()"></script>
 <script>
 {
 const AMZ_TAG = "kyominotane-22";
@@ -1183,7 +1183,7 @@ function openWork(c, pickW) {
   const members = c.dataset.g ? c.dataset.g.split(",").map(Number) : null;
   const forms = members ? `<div class="forms" role="group" aria-label="形を選ぶ"><span>この作品の形</span>${members.map((i) => `<button type="button" data-form="${i}" aria-pressed="${i === cur}">${esc(formOf(th.w[i]))}</button>`).join("")}</div>` : "";
   const g = kg(w.k);
-  const a = amz(w);
+  const a = amz(w), a2 = w.s2 ? amz({ ...w, az: w.s2 }) : ""; // a2: Switch 2版もあるゲームの、Switch 2版（作品ページの s2 と同じ決まり）
   const age = w.age && w.age !== "未確認" ? `<div><dt>年齢区分</dt><dd>${esc(w.age)}</dd></div>` : "";
   const warn = w.warn ? `<div class="warn"><dt>注意</dt><dd>${(w.wt || []).map((t) => `<span class="wt">${esc(t)}</span>`).join("")}${wb(w.wb || w.warn)}</dd></div>` : "";
   const units = [...w.u].sort((a, b) => (UM[b][1] === F.stage) - (UM[a][1] === F.stage)).map((id) => { const u = UM[id]; return `<li><small>${esc(u[1] + " " + u[2])}</small><button type="button" class="ub" data-u="${id}">${wb(u[4] || u[3])}</button></li>`; }).join("");
@@ -1203,7 +1203,8 @@ function openWork(c, pickW) {
     + `<div class="acts">`
     + (isBook(w.k) ? `<a class="lib" href="${esc(lib(w))}" rel="noopener" target="_blank">図書館で借りる（カーリル）</a>` : "")
     + `<a class="wlink" id="w-link" hidden>作品ページを見る</a>`
-    + (a ? `<a class="amz" href="${esc(a)}" rel="sponsored noopener" target="_blank">${amzLabel(w)}${AMZ_TAG ? "<small>（広告）</small>" : ""}</a>` : "")
+    + (a2 ? `<a class="amz" href="${esc(a2)}" rel="sponsored noopener" target="_blank">AmazonでSwitch 2版を探す${AMZ_TAG ? "<small>（広告）</small>" : ""}</a>` : "")
+    + (a ? `<a class="amz" href="${esc(a)}" rel="sponsored noopener" target="_blank">${a2 ? "AmazonでSwitch版を探す" : amzLabel(w)}${AMZ_TAG ? "<small>（広告）</small>" : ""}</a>` : "")
     + (a && AMZ_TAG ? `<p class="adnote">Amazonへのリンクは広告です。<wbr>買い物があると、<wbr>売上の一部が<wbr>このサイトの<wbr>運営費になります。</p>` : "")
     + `</div><form method="dialog"><button class="closewide">とじる</button></form></div>`;
   dlg.dataset.n = w.n;
