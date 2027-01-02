@@ -1321,6 +1321,7 @@ https://kyomi-no-tane.github.io/work/city-manga/
 https://kyomi-no-tane.github.io/work/doraemon-shakai-machizukuri/
 https://kyomi-no-tane.github.io/work/shuuden-chan/
 https://kyomi-no-tane.github.io/work/doraemon-kagaku-norimono/
+https://kyomi-no-tane.github.io/work/pokemon-local-acts/
 https://kyomi-no-tane.github.io/work/oosaka-mame-gohan/
 https://kyomi-no-tane.github.io/work/faindaa-kyouto-jogakuin-monogatari/
 https://kyomi-no-tane.github.io/work/chibimaru-ko-chan/
@@ -2249,6 +2250,11 @@ https://kyomi-no-tane.github.io/work/puyo-puyo-tetris-2s/
 https://kyomi-no-tane.github.io/work/smash-bros-special/
 https://kyomi-no-tane.github.io/work/suika-game/
 https://kyomi-no-tane.github.io/work/sugosugiru-kazu/
+https://kyomi-no-tane.github.io/work/pokemon-zukan-drill-1/
+https://kyomi-no-tane.github.io/work/pokemon-zukan-drill-2/
+https://kyomi-no-tane.github.io/work/pokemon-zukan-drill-3/
+https://kyomi-no-tane.github.io/work/pokemon-zukan-drill-4/
+https://kyomi-no-tane.github.io/work/pokemon-kuraberu-zukan/
 https://kyomi-no-tane.github.io/work/sekai-no-asobi-taizen-51/
 https://kyomi-no-tane.github.io/work/oshiritantei/
 https://kyomi-no-tane.github.io/work/hajime-arugorizumu/
@@ -2393,12 +2399,14 @@ https://kyomi-no-tane.github.io/work/souchou-shihatsu-no-sappuukei/
 https://kyomi-no-tane.github.io/work/doraemon-manabi-puzzle/
 https://kyomi-no-tane.github.io/work/ou-kari/
 https://kyomi-no-tane.github.io/work/super-mario-party-jamboree/
+https://kyomi-no-tane.github.io/work/pokemon-card-logical/
 https://kyomi-no-tane.github.io/work/mitarai/
 https://kyomi-no-tane.github.io/work/layton-jouki-no-shinsekai/
 https://kyomi-no-tane.github.io/work/zelda-chie-no-karimono/
 https://kyomi-no-tane.github.io/work/pico-park/
 https://kyomi-no-tane.github.io/work/8-ban-deguchi/
 https://kyomi-no-tane.github.io/work/among-us/
+https://kyomi-no-tane.github.io/work/pokemon-pokenazo/
 https://kyomi-no-tane.github.io/work/muu-tachi/
 https://kyomi-no-tane.github.io/work/undertale/
 https://kyomi-no-tane.github.io/work/inbesutaa-z/
@@ -2980,6 +2988,8 @@ https://kyomi-no-tane.github.io/work/doraemon-tankyuu-kanji/
 https://kyomi-no-tane.github.io/work/pilo-and-the-holobook/
 https://kyomi-no-tane.github.io/work/sekai-kotowaza/
 https://kyomi-no-tane.github.io/work/iikae-zukan/
+https://kyomi-no-tane.github.io/work/pokemon-kotoba-quiz/
+https://kyomi-no-tane.github.io/work/pokemon-dajare/
 https://kyomi-no-tane.github.io/work/honya-sanno-daiana/
 https://kyomi-no-tane.github.io/work/kono-hon-wo-nusumu-mono-ha/
 https://kyomi-no-tane.github.io/work/sakura-kaze-dou-monogatari/
@@ -3054,6 +3064,7 @@ https://kyomi-no-tane.github.io/work/sanrio-kanji-card/
 https://kyomi-no-tane.github.io/work/reikai-kanji-jiten-doraemon/
 https://kyomi-no-tane.github.io/work/sumikko-kanji-jiten/
 https://kyomi-no-tane.github.io/work/shinchan-kanji-puzzle/
+https://kyomi-no-tane.github.io/work/pokemon-zukan-drill-kanji/
 https://kyomi-no-tane.github.io/work/chihayafuru/
 https://kyomi-no-tane.github.io/work/chihayafuru-meguri-2025-nen/
 https://kyomi-no-tane.github.io/work/kaguya-hime-no-monogatari/
@@ -3301,6 +3312,8 @@ https://kyomi-no-tane.github.io/work/mickey-eigo-nikki/
 https://kyomi-no-tane.github.io/work/sumikko-eitango-drill/
 https://kyomi-no-tane.github.io/work/oubunsha-taisetsu-20/
 https://kyomi-no-tane.github.io/work/rurubu-manga-eigo/
+https://kyomi-no-tane.github.io/work/pokemon-zukan-drill-abc/
+https://kyomi-no-tane.github.io/work/pokemon-eigo-jiten/
 https://kyomi-no-tane.github.io/work/eiga-dora-emon-nobi-ta-no-chikyuu-koukyo/
 https://kyomi-no-tane.github.io/work/nodame-kantaabire/
 https://kyomi-no-tane.github.io/work/piano-no-mori/
@@ -3551,6 +3564,7 @@ https://kyomi-no-tane.github.io/work/futatsuboshi/
 https://kyomi-no-tane.github.io/work/doraemon-kagaku-iro/
 https://kyomi-no-tane.github.io/work/doraemon-tankyuu-mark/
 https://kyomi-no-tane.github.io/work/sugosugiru-iro/
+https://kyomi-no-tane.github.io/work/pokemon-kougei/
 https://kyomi-no-tane.github.io/work/haikyuu/
 https://kyomi-no-tane.github.io/work/slam-dunk/
 https://kyomi-no-tane.github.io/work/nintendo-switch-sports/
@@ -5294,11 +5308,11 @@ https://kyomi-no-tane.github.io/chara/spy/
 https://kyomi-no-tane.github.io/chara/tensura/
 https://kyomi-no-tane.github.io/chara/zorori/
 https://kyomi-no-tane.github.io/chara/hataraku/
+https://kyomi-no-tane.github.io/chara/pokemon/
 https://kyomi-no-tane.github.io/chara/minecraft/
 https://kyomi-no-tane.github.io/chara/nyanko/
 https://kyomi-no-tane.github.io/chara/momotetsu/
 https://kyomi-no-tane.github.io/chara/maizen/
-https://kyomi-no-tane.github.io/chara/pokemon/
 https://kyomi-no-tane.github.io/chara/kirby/
 https://kyomi-no-tane.github.io/chara/monst/
 https://kyomi-no-tane.github.io/chara/sanrio/
