@@ -5356,6 +5356,7 @@ https://kyomi-no-tane.github.io/haishin/prime/
 https://kyomi-no-tane.github.io/haishin/prime-chukou/
 https://kyomi-no-tane.github.io/pick/e-manga/
 https://kyomi-no-tane.github.io/pick/nihon-no-rekishi/
+https://kyomi-no-tane.github.io/pick/omocha/
 https://kyomi-no-tane.github.io/sale/
 https://kyomi-no-tane.github.io/list/
 https://kyomi-no-tane.github.io/about/
