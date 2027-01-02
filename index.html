@@ -442,8 +442,7 @@ body { font-size: 15px; line-height: 1.7; }
 .thumb img { display: block; inline-size: 60px; block-size: 60px; margin: 10px auto 0; }
 .tk { position: absolute; inset-inline: 0; inset-block-end: 7px; text-align: center; color: var(--ink); font-size: 11px; font-weight: 700; }
 .meta { display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; }
-.tagk { display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--line); border-radius: 4px; padding: 0 8px 0 6px; font-size: 11px; font-weight: 700; line-height: 1.9; color: var(--sub); }
-.tagk svg { inline-size: 14px; block-size: 14px; color: var(--kc); }
+.tagk { border: 1px solid var(--line); border-radius: 4px; padding: 0 8px; font-size: 11px; font-weight: 700; line-height: 1.9; color: var(--sub); }
 .tagg { background: var(--tint); border-radius: 4px; padding: 0 8px; font-size: 11px; font-weight: 700; line-height: 1.9; color: var(--sub); }
 .row .ttl { padding: 0; margin: 0; font-family: var(--body); font-weight: 700; font-size: 16px; line-height: 1.55; }
 .row .csub { padding: 0; margin: 0; font-size: 12px; color: var(--sub); font-weight: 400; }
@@ -606,15 +605,6 @@ const KINDS = ["漫画・本", "ゲーム", "アニメ・映画", "番組・動�
 const HOMES = ["すぐ見られる", "Netflix", "プライム", "Switch", "無料"];
 const HOME_KEY = { "Netflix": "netflix", "プライム": "prime", "Switch": "switch", "無料": "free" };
 const TAG = { netflix: "Netflix", prime: "プライム", switch: "Switch", free: "無料", school: "学校" };
-const P = {
-  game: '<rect x="3" y="8" width="18" height="9" rx="4.5"/><path d="M7.5 11v3M6 12.5h3"/><path d="M15.5 11.5h.01M17.8 13.6h.01"/>',
-  manga: '<path d="M4 5h16v10H11l-4 4v-4H4z"/><path d="M8 9h8M8 12h5"/>',
-  book: '<path d="M12 6.5c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z"/><path d="M12 6.5v13"/>',
-  film: '<rect x="3" y="5" width="18" height="13" rx="2"/><path d="M10 9v5l4.5-2.5z"/><path d="M8 21h8"/>',
-  movie: '<path d="M4 10h16v9H4z"/><path d="M4 10l-.6-3.4 15.8-2.8.6 3.4z"/><path d="M8 5.8l1.6 3.4M12.6 5l1.6 3.4"/>',
-  tv: '<rect x="3" y="8" width="18" height="11" rx="2"/><path d="M8 3.5l4 4.5 4-4.5"/>',
-};
-const icon = (g) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[g]}</svg>`;
 // 教科の絵（「すべて」はロゴの芽）
 const SP = { "理科": "rika", "社会": "shakai", "算数・数学": "sansu", "国語": "kokugo", "英語": "eigo", "情報": "joho", "芸術・体育・家庭": "geijutsu" };
 const sIcon = (v) => SP[v] ? `<img src="${IMG}kyouka-${SP[v]}.webp" width="128" height="128" alt="" loading="lazy">` : document.querySelector(".logo svg").outerHTML;
@@ -816,7 +806,7 @@ function coverOf(ti, wi, w, grp) {
   const kl = esc(w.k.split("・")[0]);
   return `<li><button type="button" class="cover k-${g}" data-t="${ti}" data-w="${wi}"${grp ? ` data-g="${grp.map((x) => x[1]).join(",")}"` : ""} aria-haspopup="dialog">`
     + `<span class="thumb" aria-hidden="true">${sImg(g)}<span class="tk">${kl}</span></span>`
-    + `<span class="meta"><span class="tagk">${icon(g)}${kl}</span><span class="tagg">${esc(gShort(w.g))}</span></span>`
+    + `<span class="meta"><span class="tagk">${kl}</span><span class="tagg">${esc(gShort(w.g))}</span></span>`
     + `<span class="ttl ${size}">${wb(t)}</span>${w.cs && !grp ? `<span class="csub">${wb(w.cs)}</span>` : ""}`
     + `<span class="foot">${tags}${alsoTag}${w.warn ? '<span class="tag t-warn">注意あり</span>' : ""}</span>`
     + marksOf(grp ? grp.map(([x]) => x.n) : [w.n])
