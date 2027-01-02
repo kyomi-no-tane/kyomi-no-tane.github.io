@@ -1540,6 +1540,7 @@ https://kyomi-no-tane.github.io/work/tamagotchi-omisecchi/
 https://kyomi-no-tane.github.io/work/purachina/
 https://kyomi-no-tane.github.io/work/isshokenmei-hajime-kun/
 https://kyomi-no-tane.github.io/work/shinsotsu-nanafushigi/
+https://kyomi-no-tane.github.io/work/mondays/
 https://kyomi-no-tane.github.io/work/nekoneko-nihonshi/
 https://kyomi-no-tane.github.io/work/kadokawa-manga-gakushuu-shiriizu-nippon/
 https://kyomi-no-tane.github.io/work/shougakukan-han-gakushuu-manga-nippon-no/
@@ -3072,6 +3073,7 @@ https://kyomi-no-tane.github.io/work/moshimo-dragon/
 https://kyomi-no-tane.github.io/work/moshimo-genju/
 https://kyomi-no-tane.github.io/work/momotaro-nusubito/
 https://kyomi-no-tane.github.io/work/yojouhan-time-machine-blues/
+https://kyomi-no-tane.github.io/work/charlie-chocolate/
 https://kyomi-no-tane.github.io/work/gekidou/
 https://kyomi-no-tane.github.io/work/princess-peach-showtime/
 https://kyomi-no-tane.github.io/work/summer-time-machine-blues/
@@ -3506,6 +3508,7 @@ https://kyomi-no-tane.github.io/work/bokuha-biitoruzu/
 https://kyomi-no-tane.github.io/work/madomoazeru-mootsuaruto/
 https://kyomi-no-tane.github.io/work/sugosugiru-ongaku/
 https://kyomi-no-tane.github.io/work/sekennohatemade/
+https://kyomi-no-tane.github.io/work/linda-linda-linda/
 https://kyomi-no-tane.github.io/work/shuukan-hajimeteno-hatsune-miku/
 https://kyomi-no-tane.github.io/work/zelda-no-densetsu-toki-no-ocarina/
 https://kyomi-no-tane.github.io/work/eiga-dora-emon-nobi-ta-no-e-sekai-monoga/
