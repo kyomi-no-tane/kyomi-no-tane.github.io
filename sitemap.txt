@@ -127,7 +127,6 @@ https://kyomi-no-tane.github.io/work/shirabe-you-watashitachinomachino-shiset/
 https://kyomi-no-tane.github.io/work/porii-tomanabu-koutsuuanzen-traffic-safe/
 https://kyomi-no-tane.github.io/work/hakozume-kouban-joshi-no-gyakushuu/
 https://kyomi-no-tane.github.io/work/tokkyuu/
-https://kyomi-no-tane.github.io/work/hajimetenootsukai/
 https://kyomi-no-tane.github.io/work/kochira-katsushikaku-kameari-kouenmae-ha/
 https://kyomi-no-tane.github.io/work/danchi-tomoo/
 https://kyomi-no-tane.github.io/work/hakozume-tatakau-kouban-joshi/
@@ -155,7 +154,6 @@ https://kyomi-no-tane.github.io/work/cities-skylines/
 https://kyomi-no-tane.github.io/work/bokuha-koukuu-kanseikan/
 https://kyomi-no-tane.github.io/work/kaijin-nijuumensou-shounentanteidan-shir/
 https://kyomi-no-tane.github.io/work/pok-e-mon-legends-z-a/
-https://kyomi-no-tane.github.io/work/nhk-for-school-kiki-to-kanri/
 https://kyomi-no-tane.github.io/work/conan-bouhan-hakase/
 https://kyomi-no-tane.github.io/work/shinchan-abunai/
 https://kyomi-no-tane.github.io/work/maruko-manner/
@@ -169,7 +167,6 @@ https://kyomi-no-tane.github.io/work/oubunsha-taisetsu-10/
 https://kyomi-no-tane.github.io/work/mikata-kiken/
 https://kyomi-no-tane.github.io/work/atsumare-doubutsuno-mori/
 https://kyomi-no-tane.github.io/work/natsumon-20-seiki-no-natsuyasumi/
-https://kyomi-no-tane.github.io/work/nhk-for-school-monosugoi-zukan/
 https://kyomi-no-tane.github.io/work/konchuu-sekai-no-sabaibaru-zen-3-kan/
 https://kyomi-no-tane.github.io/work/zannennaikimono-jiten/
 https://kyomi-no-tane.github.io/work/doubutsu-noo-isha-san/
@@ -191,14 +188,12 @@ https://kyomi-no-tane.github.io/work/shokubutsu-byourigaku-ha-ashita-no-kun-w/
 https://kyomi-no-tane.github.io/work/kagaku-no-arubamu-medaka-nokurashi/
 https://kyomi-no-tane.github.io/work/kagaku-no-arubamu-ine-no-isshou/
 https://kyomi-no-tane.github.io/work/shokubutsu-hanaze-ugoka-nainoka-yowaku-t/
-https://kyomi-no-tane.github.io/work/guriin-puranetto/
 https://kyomi-no-tane.github.io/work/hennamonomikke/
 https://kyomi-no-tane.github.io/work/shiroi-suna-no-akuatoopu/
 https://kyomi-no-tane.github.io/work/houkago-teibou-nisshi/
 https://kyomi-no-tane.github.io/work/eiga-dora-emon-nobi-futoto-kiseki-no-shi/
 https://kyomi-no-tane.github.io/work/okutopasu-no-shinpi-umi-no-kenja-ha-kata/
 https://kyomi-no-tane.github.io/work/shirokuma-kafe/
-https://kyomi-no-tane.github.io/work/puff-wonders-of-the-reef-pafu-sango-shou/
 https://kyomi-no-tane.github.io/work/tsuri-supirittsu-tsutsu-te-asobe-ru-suiz/
 https://kyomi-no-tane.github.io/work/wairudoraifu/
 https://kyomi-no-tane.github.io/work/magumeru-shinkai-suizokukan/
@@ -481,7 +476,6 @@ https://kyomi-no-tane.github.io/work/yuruyuru-kiken/
 https://kyomi-no-tane.github.io/work/our-planet-watashitachi-no-chikyuu/
 https://kyomi-no-tane.github.io/work/deviddo-attenboroo-chikyuu-ni-kura-su-se/
 https://kyomi-no-tane.github.io/work/mononoke-hime/
-https://kyomi-no-tane.github.io/work/nhk-for-school-chikyuu-ha-houchi-shitete/
 https://kyomi-no-tane.github.io/work/eiga-dora-emon-nobi-futoto-midori-no-kyo/
 https://kyomi-no-tane.github.io/work/pikumin-4/
 https://kyomi-no-tane.github.io/work/muumin-tani-no-fuyu/
@@ -545,7 +539,6 @@ https://kyomi-no-tane.github.io/work/tsumikinoie/
 https://kyomi-no-tane.github.io/work/hokkyoku-no-nanuu/
 https://kyomi-no-tane.github.io/work/miraishounen-konan/
 https://kyomi-no-tane.github.io/work/hokkyoku-no-muushikamiishika/
-https://kyomi-no-tane.github.io/work/chikyuu-doramachikku/
 https://kyomi-no-tane.github.io/work/sawayaka-shizen-hyakkei/
 https://kyomi-no-tane.github.io/work/nhk-supesharu-retsu-shima-tanjou-jio-jap/
 https://kyomi-no-tane.github.io/work/shimuaasu/
@@ -600,7 +593,6 @@ https://kyomi-no-tane.github.io/work/doraemon-tankyuu-sdgs/
 https://kyomi-no-tane.github.io/work/poco-a-pokemon/
 https://kyomi-no-tane.github.io/work/snufkin-melody-of-moominvalley/
 https://kyomi-no-tane.github.io/work/yuruyuru-gairai/
-https://kyomi-no-tane.github.io/work/pengin-taun/
 https://kyomi-no-tane.github.io/work/koutei-pengin-tadaima/
 https://kyomi-no-tane.github.io/work/soredemoganbaru-donmaina-pengin-zukan/
 https://kyomi-no-tane.github.io/work/doraemon-kagaku-nankyoku/
@@ -1166,7 +1158,6 @@ https://kyomi-no-tane.github.io/work/harurokku/
 https://kyomi-no-tane.github.io/work/toaru-kagaku-no-choudenji-hou/
 https://kyomi-no-tane.github.io/work/kagaku-tantei-nazo-no-shinjitsu-shiriizu/
 https://kyomi-no-tane.github.io/work/junia-kuusou-kagaku-dokuhon/
-https://kyomi-no-tane.github.io/work/emirii-no-wandaarabo/
 https://kyomi-no-tane.github.io/work/saiensu-zero/
 https://kyomi-no-tane.github.io/work/kou-no-renkinjutsushi-fullmetal-alchemis/
 https://kyomi-no-tane.github.io/work/c-m-b-shinra-hakubutsukan-no-jiken-mokur/
@@ -1217,9 +1208,6 @@ https://kyomi-no-tane.github.io/work/momotaroudentetsu-2-anatano-machi-mo-kit/
 https://kyomi-no-tane.github.io/work/yuru-kyan/
 https://kyomi-no-tane.github.io/work/yamanosusume/
 https://kyomi-no-tane.github.io/work/otsu-yome-katari/
-https://kyomi-no-tane.github.io/work/nhk-for-school-konomachi-risaachi/
-https://kyomi-no-tane.github.io/work/nhk-for-school-yoroshiku-fanfan/
-https://kyomi-no-tane.github.io/work/nhk-for-school-zuumujapan/
 https://kyomi-no-tane.github.io/work/momotaroudentetsu-waarudo-chikyuu-ha-kib/
 https://kyomi-no-tane.github.io/work/nhk-for-school-10min-bokkusu-chiri/
 https://kyomi-no-tane.github.io/work/47-todou-fu-inu/
@@ -1274,8 +1262,6 @@ https://kyomi-no-tane.github.io/work/ahouressha/
 https://kyomi-no-tane.github.io/work/okunohoso-michi/
 https://kyomi-no-tane.github.io/work/nippon-okuchi-kikou/
 https://kyomi-no-tane.github.io/work/tsurube-no-kazoku-ni-kanpai/
-https://kyomi-no-tane.github.io/work/potsun-to-ikkenya/
-https://kyomi-no-tane.github.io/work/shinnihon-fudoki/
 https://kyomi-no-tane.github.io/work/rookaru-rosen-basu-noritsugi-no-tabi/
 https://kyomi-no-tane.github.io/work/degawa-tetsurou-no-juuden-sasetemoraemas/
 https://kyomi-no-tane.github.io/work/gureetotorabaasu/
@@ -1421,7 +1407,6 @@ https://kyomi-no-tane.github.io/work/derashinema/
 https://kyomi-no-tane.github.io/work/shinchan-sumi-no-machi/
 https://kyomi-no-tane.github.io/work/dora-emonnodora-yaki-ya-san-monogatari/
 https://kyomi-no-tane.github.io/work/gin-no-saji-silver-spoon/
-https://kyomi-no-tane.github.io/work/gakken-manga-himitsu-bunko-suidou-nohimi/
 https://kyomi-no-tane.github.io/work/kukkingupapa/
 https://kyomi-no-tane.github.io/work/oishinbo/
 https://kyomi-no-tane.github.io/work/tsukiji-uogashi-sandaime/
@@ -1504,7 +1489,6 @@ https://kyomi-no-tane.github.io/work/tamakomaaketto/
 https://kyomi-no-tane.github.io/work/working/
 https://kyomi-no-tane.github.io/work/stardew-valley/
 https://kyomi-no-tane.github.io/work/manten-aozora-resutoran/
-https://kyomi-no-tane.github.io/work/tanken-fakutorii/
 https://kyomi-no-tane.github.io/work/gaia-no-yoake/
 https://kyomi-no-tane.github.io/work/fuben-na-konbini/
 https://kyomi-no-tane.github.io/work/nanimono/
@@ -1567,7 +1551,6 @@ https://kyomi-no-tane.github.io/work/sengoku/
 https://kyomi-no-tane.github.io/work/hinode-tokoro-no-tenshi/
 https://kyomi-no-tane.github.io/work/goorudenkamui/
 https://kyomi-no-tane.github.io/work/nhk-for-school-rekishi-ni-dokiri/
-https://kyomi-no-tane.github.io/work/nhk-for-school-akuteibu-10-rekideri/
 https://kyomi-no-tane.github.io/work/choukousoku-sankinkoutai/
 https://kyomi-no-tane.github.io/work/dono-risoku-degozaru/
 https://kyomi-no-tane.github.io/work/nobunaga-kyousoukyoku/
@@ -2176,11 +2159,7 @@ https://kyomi-no-tane.github.io/work/kenka-zukan/
 https://kyomi-no-tane.github.io/work/shitazumi-zukan/
 https://kyomi-no-tane.github.io/work/meigen-meigen/
 https://kyomi-no-tane.github.io/work/bonmiss-zukan/
-https://kyomi-no-tane.github.io/work/dainippon-tosho-sansuu-imeeji-douga/
-https://kyomi-no-tane.github.io/work/nhk-for-school-sansuu-inu-wan/
 https://kyomi-no-tane.github.io/work/dora-emonno-sansuu-omoshiro-kouryaku-san/
-https://kyomi-no-tane.github.io/work/nhk-for-school-sansuu-resukyuu/
-https://kyomi-no-tane.github.io/work/nhk-for-school-sansuu-batoru-masumasutaa/
 https://kyomi-no-tane.github.io/work/dora-emonno-sansuu-omoshiro-kouryaku-bun/
 https://kyomi-no-tane.github.io/work/dora-emonno-sansuu-omoshiro-kouryaku-zuk/
 https://kyomi-no-tane.github.io/work/dora-emonno-sansuu-omoshiro-kouryaku-men/
@@ -2277,7 +2256,6 @@ https://kyomi-no-tane.github.io/work/meitantei-konan/
 https://kyomi-no-tane.github.io/work/hikaru-no-go/
 https://kyomi-no-tane.github.io/work/3-gatsu-no-raion/
 https://kyomi-no-tane.github.io/work/suugaku-gaaru/
-https://kyomi-no-tane.github.io/work/nhk-for-school-akuteibu-10-masu-to/
 https://kyomi-no-tane.github.io/work/nhk-for-school-q-kodomonotameno-tetsugak/
 https://kyomi-no-tane.github.io/work/sofii-no-sekai/
 https://kyomi-no-tane.github.io/work/sanpou-shoujo/
@@ -2593,11 +2571,7 @@ https://kyomi-no-tane.github.io/work/doraemon-shakai-keizai/
 https://kyomi-no-tane.github.io/work/raikansuroopu-bouken-hoken/
 https://kyomi-no-tane.github.io/work/nabi-tsuki-tsukuttewakaru-hajimete-geemu/
 https://kyomi-no-tane.github.io/work/ai-no-i-denshi/
-https://kyomi-no-tane.github.io/work/nhk-for-school-why-puroguramingu/
-https://kyomi-no-tane.github.io/work/nhk-for-school-tekishikoo/
 https://kyomi-no-tane.github.io/work/nhk-for-school-atsu-to-media-media/
-https://kyomi-no-tane.github.io/work/nhk-for-school-shimatta-jouhou-katsuyou/
-https://kyomi-no-tane.github.io/work/nhk-for-school-teikutekku-2-0/
 https://kyomi-no-tane.github.io/work/hyuuman-risoosu-mashiin/
 https://kyomi-no-tane.github.io/work/nintendo-labo-toy-con-01-variety-kit/
 https://kyomi-no-tane.github.io/work/minecraft-mainkurafuto/
@@ -2739,11 +2713,7 @@ https://kyomi-no-tane.github.io/work/algo/
 https://kyomi-no-tane.github.io/work/fushigi-dagashiya-sen-tendou/
 https://kyomi-no-tane.github.io/work/kaiketsu-zorori/
 https://kyomi-no-tane.github.io/work/kyou-shousetsuka-ninaru-houhou/
-https://kyomi-no-tane.github.io/work/nhk-for-school-kotoba-doriru/
 https://kyomi-no-tane.github.io/work/unko-kanji-doriru/
-https://kyomi-no-tane.github.io/work/nhk-for-school-ohanashinokuni/
-https://kyomi-no-tane.github.io/work/nhk-for-school-o-tsutato-den-jirou/
-https://kyomi-no-tane.github.io/work/nhk-for-school-herumesu-bungaku-dou/
 https://kyomi-no-tane.github.io/work/manga-nihonmukashi-banashi/
 https://kyomi-no-tane.github.io/work/furusato-saisei-nippon-no-mukashi-banash/
 https://kyomi-no-tane.github.io/work/futarihatomodachi/
@@ -3187,13 +3157,10 @@ https://kyomi-no-tane.github.io/work/gakken-manga-taketori/
 https://kyomi-no-tane.github.io/work/shougakukan-fujiwara-michinaga/
 https://kyomi-no-tane.github.io/work/rurubu-manga-genji/
 https://kyomi-no-tane.github.io/work/peppapiggu/
-https://kyomi-no-tane.github.io/work/nhk-for-school-eigodegankochan/
-https://kyomi-no-tane.github.io/work/nhk-for-school-eigobiito-2/
 https://kyomi-no-tane.github.io/work/shougakusei-no-kisoeigo-terebi-rajio/
 https://kyomi-no-tane.github.io/work/rajio-eikaiwa/
 https://kyomi-no-tane.github.io/work/harii-pottaa-to-kenja-no-ishi/
 https://kyomi-no-tane.github.io/work/kurieiteibu-gyarakushii/
-https://kyomi-no-tane.github.io/work/my-sesame-street-friends-mai-sesamisutor/
 https://kyomi-no-tane.github.io/work/eigodeasobo-with-orton/
 https://kyomi-no-tane.github.io/work/padinton/
 https://kyomi-no-tane.github.io/work/ask-the-storybots-sutooriibottsu/
@@ -3245,7 +3212,6 @@ https://kyomi-no-tane.github.io/work/bijo-to-yajuu/
 https://kyomi-no-tane.github.io/work/kikansha-toomasu/
 https://kyomi-no-tane.github.io/work/furuhausu/
 https://kyomi-no-tane.github.io/work/ritoru-charo/
-https://kyomi-no-tane.github.io/work/eiei-go/
 https://kyomi-no-tane.github.io/work/eigo-ga-nigate-na-otona-no-ds-toreeningu/
 https://kyomi-no-tane.github.io/work/sayounara-orenji/
 https://kyomi-no-tane.github.io/work/amerikan-sukuuru/
@@ -3340,7 +3306,6 @@ https://kyomi-no-tane.github.io/work/nodame-kantaabire/
 https://kyomi-no-tane.github.io/work/piano-no-mori/
 https://kyomi-no-tane.github.io/work/ao-no-ookesutora/
 https://kyomi-no-tane.github.io/work/shigatsu-ha-kun-no-uso/
-https://kyomi-no-tane.github.io/work/nhk-for-school-ongaku-buraboo/
 https://kyomi-no-tane.github.io/work/mujika-pikkoriino/
 https://kyomi-no-tane.github.io/work/taiko-no-tatsujin-dondafurufesuteibaru/
 https://kyomi-no-tane.github.io/work/tanoshii-ookesutora-zukan/
@@ -3430,8 +3395,6 @@ https://kyomi-no-tane.github.io/work/tari-tari/
 https://kyomi-no-tane.github.io/work/gaaruzubandokurai/
 https://kyomi-no-tane.github.io/work/ribaasaruookesutora/
 https://kyomi-no-tane.github.io/work/omotesandou-koukou-gasshou-bu/
-https://kyomi-no-tane.github.io/work/daimei-nonai-ongakukai/
-https://kyomi-no-tane.github.io/work/rarara-kurashikku/
 https://kyomi-no-tane.github.io/work/hatchipotchisuteeshon/
 https://kyomi-no-tane.github.io/work/dai-gassou-bandoburazaazu/
 https://kyomi-no-tane.github.io/work/wii-music/
@@ -3466,8 +3429,6 @@ https://kyomi-no-tane.github.io/work/zelda-no-densetsu-toki-no-ocarina/
 https://kyomi-no-tane.github.io/work/eiga-dora-emon-nobi-ta-no-e-sekai-monoga/
 https://kyomi-no-tane.github.io/work/buruupiriodo/
 https://kyomi-no-tane.github.io/work/kakukakushikajika/
-https://kyomi-no-tane.github.io/work/nhk-for-school-kimi-nara-nantsu-kuru/
-https://kyomi-no-tane.github.io/work/nhk-for-school-aato-no-mikata-i-am-who-i/
 https://kyomi-no-tane.github.io/work/noojii-nohirameki-koubou/
 https://kyomi-no-tane.github.io/work/biju-chuun/
 https://kyomi-no-tane.github.io/work/nichiyoubijutsukan/
@@ -3901,7 +3862,6 @@ https://kyomi-no-tane.github.io/work/puresuteeji/
 https://kyomi-no-tane.github.io/work/bakku-tou-za-fuyuuchaa/
 https://kyomi-no-tane.github.io/work/suchiimubooi/
 https://kyomi-no-tane.github.io/work/erekutoropurankuton/
-https://kyomi-no-tane.github.io/work/ayashii-densetsu/
 https://kyomi-no-tane.github.io/work/butsurigaku-haikani-tsukura-retaka/
 https://kyomi-no-tane.github.io/work/makkusuueru-no-akuma/
 https://kyomi-no-tane.github.io/work/soutaiseiriron-wo-tanoshi-mu-hon/
@@ -4204,7 +4164,6 @@ https://kyomi-no-tane.github.io/work/mare/
 https://kyomi-no-tane.github.io/work/haken-no-hinkaku/
 https://kyomi-no-tane.github.io/work/jimi-ni-sugoi-kouetsu-gaaru-kouno-etsuko/
 https://kyomi-no-tane.github.io/work/sakurakuesuto/
-https://kyomi-no-tane.github.io/work/dokyumento-72-jikan/
 https://kyomi-no-tane.github.io/work/13-toshi-no-haroowaaku/
 https://kyomi-no-tane.github.io/work/shokuba-taiken-kanzen-gaido/
 https://kyomi-no-tane.github.io/work/kyaria-kyouiku-ni-iki-ru-shigoto-fairu/
