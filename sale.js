@@ -90,7 +90,7 @@
 
   // 一覧のカードの短い札
   function cards() {
-    document.querySelectorAll(".slt").forEach((x) => x.remove());
+    document.querySelectorAll(".slt, .slk").forEach((x) => x.remove());
     document.querySelectorAll('.rel-works li > a[href^="/work/"], .sers li > h3 a[href^="/work/"], .works .w h3 a[href^="/work/"]').forEach((a) => {
       const h = a.closest("h3"), kd = (h ? h.parentNode.querySelector(".kd") : a.querySelector(".meta"))?.textContent || "";
       // 同じ作品でも、本のセールはアニメや映画のカードに付けない。アニメの無料配信は、アニメのカードにだけ付ける
@@ -100,6 +100,17 @@
       e.className = "slt";
       e.textContent = S[k].c;
       if (h) h.after(e); else (a.querySelector("strong") || a).after(e);
+      // Kindle のセールの札が付いたカードには、ボタンの行に Kindle の売り場へ行くリンクも足す（2027-01-02。デザインの点検の15番）。
+      // 前は、札を見て押しても、紙の本の売り場か作品ページの上にしか行けなかった。行き先は、本のボタンの売り場を Kindle に変えた物（作品ページの「Kindle版を探す」と同じ作り）。
+      // 本の売り場のボタン（i=stripbooks）が無いカードには足さない。シリーズのセットを探すカード（.sers）にも足さない
+      const g = S[k].b && !a.closest(".sers") && a.closest("li").querySelector('.go > a.ab[href*="i=stripbooks"]');
+      if (g) {
+        // 読み上げでは、どの作品のリンクかも伝える（おすすめ一覧のカードは Amazon のボタンの名前から、単元のカードは題名から）
+        const x = document.createElement("a"), m = /^(.*)をAmazonで/.exec(g.getAttribute("aria-label") || ""), name = m ? m[1] : h ? a.textContent.trim() : "";
+        x.className = "slk"; x.rel = "sponsored noopener"; x.href = g.getAttribute("href").replace("i=stripbooks", "i=digital-text"); x.innerHTML = "Kindle版を探す<small>（広告）</small>";
+        if (name) x.setAttribute("aria-label", name + "のKindle版を探す（広告）");
+        g.after(x);
+      }
     });
   }
 
@@ -189,6 +200,8 @@
 .sl-b button > :last-child { text-decoration: underline; text-underline-offset: 3px; }
 .sl-b button[aria-pressed="true"] > :first-child { color: #c46a00; }
 .sl-b small { font-size: .8125rem; color: #5f5f5f; word-break: keep-all; overflow-wrap: anywhere; }
+.go .slk small { font-size: 1em; white-space: nowrap; }
+.rel-works .hasgo > .kp { margin: 0 8px 10px; }
 .slt { display: block; justify-self: start; inline-size: fit-content; background: #fdf1e0; color: #7a4205; border-radius: 4px; padding: 0 7px; font-size: .75rem; font-weight: 700; line-height: 1.8; }
 .slu { align-self: center; }
 .slu a { display: block; text-decoration: none; }
