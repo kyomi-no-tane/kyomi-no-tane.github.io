@@ -260,3 +260,91 @@
   if (document.readyState === "loading" && !document.querySelector("ul.quick")) document.addEventListener("DOMContentLoaded", draw);
   else draw();
 })();
+
+/* 興味のたね: ページが開かれた回数と、Amazonなどのボタンが押された回数を数えます。Cookie は使わず、だれが見たかを見分ける情報は送りません。くわしくは /privacy/ に書いています。 */
+(() => {
+  "use strict";
+  const U = "https://kyomi-kazu.kyomi-no-tane.workers.dev/c", K = "kyomi-kazoenai", nv = navigator;
+  let off = null;
+  try {
+    const m = /[?&]kazoenai=([01])/.exec(location.search);
+    if (m) {
+      if (m[1] === "1") localStorage.setItem(K, "1");
+      else localStorage.removeItem(K);
+    }
+    off = localStorage.getItem(K);
+  } catch (e) {}
+  const sw = () => {
+    const a = document.querySelector("a.kzn");
+    if (!a) return;
+    a.textContent = off ? "このブラウザでは数えていません（数えるように戻す）" : "このブラウザでは数えないようにする";
+    a.href = "?kazoenai=" + (off ? 0 : 1) + "#kazoeru";
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", sw);
+  else sw();
+  if (off || !U || !nv.sendBeacon || nv.webdriver || /bot|crawl|spider|headless|lighthouse|inspection/i.test(nv.userAgent)) return;
+
+  const w = innerWidth < 600 ? "s" : innerWidth < 1000 ? "m" : "l";
+  const cut = (s, n) => String(s == null ? "" : s).replace(/\s+/g, " ").trim().slice(0, n);
+  const send = (ev, d) => {
+    try { nv.sendBeacon(U, [ev, location.pathname, w].concat(d).join("\t")); } catch (e) {}
+  };
+
+  // 開かれた回数。見えている時に1回だけ
+  let seen = 0;
+  const pv = () => {
+    if (seen || document.visibilityState !== "visible") return;
+    seen = 1;
+    const m = /^https?:\/\/([^/:]+)/.exec(document.referrer || "");
+    const h = m ? m[1] : "";
+    const src = !h ? "direct" : h === location.hostname ? "in" : /(^|\.)google\./.test(h) ? "google" : /(^|\.)yahoo\.co/.test(h) ? "yahoo" : /(^|\.)bing\.com$/.test(h) ? "bing" : cut(h, 40);
+    let t = "";
+    try { t = performance.getEntriesByType("navigation")[0].type; } catch (e) {}
+    send("pv", [src, cut(t, 12)]);
+  };
+  pv();
+  document.addEventListener("visibilitychange", pv);
+
+  // 押された回数。リンクそのものには手を入れない。
+  // am: 押して移った / ap: 押したが、ページが案内を出した（スマホの Kindle） / cm: 右クリックや長押しのメニュー / lp: 長押し（iPhone の目安） / ex: ほかの外のリンク
+  const AM = /(^|\.)amazon\.co\.jp$/;
+  const rec = (ev, a) => {
+    const all = document.querySelectorAll('a[href*="amazon.co.jp/"]');
+    let ord = 0;
+    for (let i = 0; i < all.length; i++) if (all[i] === a) ord = i + 1;
+    const ch = [a.classList[0] || "-"];
+    for (let p = a.parentElement; p && p !== document.body && ch.length < 4; p = p.parentElement) {
+      const c = p.id ? "#" + p.id : p.classList[0] || "";
+      if (c) ch.push(cut(c, 24));
+    }
+    let q = null;
+    try { q = new URLSearchParams(a.search); } catch (e) {}
+    const y = Math.round((a.getBoundingClientRect().top + (window.pageYOffset || 0)) / 100);
+    send(ev, [cut(a.textContent, 30), ch.join("<"), ord, y, cut(q && q.get("i"), 20), cut((q && q.get("k")) || a.pathname, 60)]);
+  };
+  const link = (e) => {
+    const a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    return a && a.hostname && a.hostname !== location.hostname && /^https?:$/.test(a.protocol) ? a : null;
+  };
+  let menu = 0;
+  const on = (e) => {
+    const a = link(e);
+    if (!a || (e.type === "auxclick" && e.button !== 1)) return;
+    const cm = e.type === "contextmenu";
+    if (!AM.test(a.hostname)) {
+      if (!cm && !e.defaultPrevented) send("ex", [cut(a.hostname, 40), cut(a.textContent, 30)]);
+      return;
+    }
+    if (cm) menu = Date.now();
+    rec(cm ? "cm" : e.defaultPrevented ? "ap" : "am", a);
+  };
+  addEventListener("click", on);
+  addEventListener("auxclick", on);
+  addEventListener("contextmenu", on);
+  // iPhone は長押しのメニューを知らせてこないので、指を置いたまま取り消された時を、長押しの目安にする
+  let held = null, t0 = 0;
+  addEventListener("touchstart", (e) => { const a = link(e); held = a && AM.test(a.hostname) ? a : null; t0 = Date.now(); }, { passive: true });
+  addEventListener("touchend", () => { held = null; }, { passive: true });
+  addEventListener("touchmove", () => { held = null; }, { passive: true });
+  addEventListener("touchcancel", () => { const n = Date.now(); if (held && n - t0 > 350 && n - menu > 1500) rec("lp", held); held = null; }, { passive: true });
+})();
